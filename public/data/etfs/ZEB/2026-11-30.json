@@ -1,0 +1,73 @@
+{
+  "id": 9,
+  "as_of_date": "2026-11-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZEB_20261130.xlsx",
+  "created_at": "2026-12-01T22:35:56.129Z",
+  "partial": false,
+  "content_hash": "d8756c55b5a795f270dbc0eda4515683bf5affb3f23fac0ab8fcdaf1a8adb8eb",
+  "holdings": [
+    {
+      "t": "BMO",
+      "n": "Bank of Montreal",
+      "weight": 16.68,
+      "isin": "CA0636711016",
+      "sector": "FINANCIALS",
+      "mv": 1332708322.15,
+      "shares": 5868635
+    },
+    {
+      "t": "BNS",
+      "n": "The Bank Of Nova Scotia",
+      "weight": 16.63,
+      "isin": "CA0641491075",
+      "sector": "FINANCIALS",
+      "mv": 1328426481.69,
+      "shares": 10988721
+    },
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -0.11,
+      "sector": "-",
+      "mv": -8666984.22,
+      "shares": 1
+    },
+    {
+      "t": "CM",
+      "n": "Canadian Imperial Bank Of Commerce",
+      "weight": 16.31,
+      "isin": "CA1360691010",
+      "sector": "FINANCIALS",
+      "mv": 1303442755.7,
+      "shares": 8753813
+    },
+    {
+      "t": "NA",
+      "n": "National Bank of Canada",
+      "weight": 16.49,
+      "isin": "CA6330671034",
+      "sector": "FINANCIALS",
+      "mv": 1317125938.38,
+      "shares": 6537903
+    },
+    {
+      "t": "RY",
+      "n": "Royal Bank of Canada",
+      "weight": 16.44,
+      "isin": "CA7800871021",
+      "sector": "FINANCIALS",
+      "mv": 1313539309.8,
+      "shares": 4887770
+    },
+    {
+      "t": "TD",
+      "n": "The Toronto-Dominion Bank",
+      "weight": 17.56,
+      "isin": "CA8911605092",
+      "sector": "FINANCIALS",
+      "mv": 1403176431.8,
+      "shares": 8468174
+    }
+  ]
+}

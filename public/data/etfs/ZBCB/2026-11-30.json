@@ -1,0 +1,577 @@
+{
+  "id": 9,
+  "as_of_date": "2026-11-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZBCB_20261130.xlsx",
+  "created_at": "2026-12-01T22:35:56.129Z",
+  "partial": false,
+  "content_hash": "621ba0b0f085f74d3cc2db8489014adb240533d0f41619f3be4a5016abb2769f",
+  "holdings": [
+    {
+      "t": "AAPL",
+      "n": "Apple Inc.",
+      "weight": 2.54,
+      "isin": "US0378331005",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 312614.25,
+      "shares": 618
+    },
+    {
+      "t": "ABX",
+      "n": "Barrick Mining Corporation",
+      "weight": 1.59,
+      "isin": "CA06849F1080",
+      "sector": "MATERIALS",
+      "mv": 195011,
+      "shares": 3820
+    },
+    {
+      "t": "AEM",
+      "n": "Agnico Eagle Mines Limited",
+      "weight": 2,
+      "isin": "CA0084741085",
+      "sector": "MATERIALS",
+      "mv": 245924.9,
+      "shares": 1010
+    },
+    {
+      "t": "AMD",
+      "n": "Advanced Micro Devices, Inc.",
+      "weight": 0.81,
+      "isin": "US0079031078",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 99638.03,
+      "shares": 163
+    },
+    {
+      "t": "ATD",
+      "n": "Alimentation Couche-Tard Inc.",
+      "weight": 0.91,
+      "isin": "CA01626P1484",
+      "sector": "CONSUMER STAPLES",
+      "mv": 112234.32,
+      "shares": 1332
+    },
+    {
+      "t": "ATZ",
+      "n": "Aritzia Inc.",
+      "weight": 1.05,
+      "isin": "CA04045U1021",
+      "sector": "CONSUMER DISCRETIONARY",
+      "mv": 129328.5,
+      "shares": 791
+    },
+    {
+      "t": "BAC",
+      "n": "Bank of America Corporation",
+      "weight": 1.89,
+      "isin": "US0605051046",
+      "sector": "FINANCIALS",
+      "mv": 232074.28,
+      "shares": 3339
+    },
+    {
+      "t": "BN",
+      "n": "Brookfield Corporation",
+      "weight": 1.28,
+      "isin": "CA11271J1075",
+      "sector": "FINANCIALS",
+      "mv": 157434.18,
+      "shares": 2634
+    },
+    {
+      "t": "BRK/B",
+      "n": "Berkshire Hathaway Inc.",
+      "weight": 1.49,
+      "isin": "US0846707026",
+      "sector": "FINANCIALS",
+      "mv": 182946.7,
+      "shares": 223
+    },
+    {
+      "t": "C",
+      "n": "Citigroup Inc.",
+      "weight": 0.76,
+      "isin": "US1729674242",
+      "sector": "FINANCIALS",
+      "mv": 92884.04,
+      "shares": 555
+    },
+    {
+      "t": "CA05571K1030",
+      "n": "BMO Mid Corporate Bond Index ETF",
+      "weight": 7.25,
+      "isin": "CA05571K1030",
+      "sector": "-",
+      "mv": 890213.7,
+      "shares": 58135
+    },
+    {
+      "t": "CA05576Q1054",
+      "n": "BMO Mid Provincial Bond Index ETF",
+      "weight": 6.92,
+      "isin": "CA05576Q1054",
+      "sector": "-",
+      "mv": 850487.09,
+      "shares": 61006
+    },
+    {
+      "t": "CA05579D1015",
+      "n": "BMO Short-Term US IG Corporate Bond Hedged to CAD Index ETF",
+      "weight": 5.98,
+      "isin": "CA05579D1015",
+      "sector": "-",
+      "mv": 734579.34,
+      "shares": 57541
+    },
+    {
+      "t": "CA0559751064",
+      "n": "BMO Short Provincial Bond Index ETF",
+      "weight": 6.63,
+      "isin": "CA0559751064",
+      "sector": "-",
+      "mv": 814637.95,
+      "shares": 66283
+    },
+    {
+      "t": "CA0559761048",
+      "n": "BMO Short Corporate Bond Index ETF",
+      "weight": 7.34,
+      "isin": "CA0559761048",
+      "sector": "-",
+      "mv": 902314.84,
+      "shares": 65626
+    },
+    {
+      "t": "CA0559821024",
+      "n": "BMO Canadian Bank Income Index ETF",
+      "weight": 1.62,
+      "isin": "CA0559821024",
+      "sector": "-",
+      "mv": 198691.69,
+      "shares": 6552
+    },
+    {
+      "t": "CA05600Q3035",
+      "n": "BMO Short-Term US TIPS Index ETF",
+      "weight": 2.01,
+      "isin": "CA05600Q3035",
+      "sector": "-",
+      "mv": 247371.32,
+      "shares": 8918
+    },
+    {
+      "t": "CA05614V2075",
+      "n": "BMO AAA CLO ETF",
+      "weight": 1.99,
+      "isin": "CA05614V2075",
+      "sector": "-",
+      "mv": 244544.6,
+      "shares": 8378
+    },
+    {
+      "t": "CA1249003098",
+      "n": "CCL Industries Inc.",
+      "weight": 0.63,
+      "isin": "CA1249003098",
+      "sector": "MATERIALS",
+      "mv": 77338.8,
+      "shares": 744
+    },
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": 1,
+      "sector": "-",
+      "mv": 122530.31,
+      "shares": 1
+    },
+    {
+      "t": "CCO",
+      "n": "Cameco Corporation",
+      "weight": 0.32,
+      "isin": "CA13321L1085",
+      "sector": "ENERGY",
+      "mv": 38707.98,
+      "shares": 411
+    },
+    {
+      "t": "CHP-U",
+      "n": "Choice Properties Real Estate Investment Trust",
+      "weight": 0.56,
+      "isin": "CA17039A1066",
+      "sector": "REAL ESTATE",
+      "mv": 68897.25,
+      "shares": 4325
+    },
+    {
+      "t": "CNQ",
+      "n": "Canadian Natural Resources Limited",
+      "weight": 1.79,
+      "isin": "CA1363851017",
+      "sector": "ENERGY",
+      "mv": 220083.32,
+      "shares": 3277
+    },
+    {
+      "t": "CNR",
+      "n": "Canadian National Railway Company",
+      "weight": 0.67,
+      "isin": "CA1363751027",
+      "sector": "INDUSTRIALS",
+      "mv": 82464.2,
+      "shares": 455
+    },
+    {
+      "t": "CPX",
+      "n": "Capital Power Corporation",
+      "weight": 0.86,
+      "isin": "CA14042M1023",
+      "sector": "UTILITIES",
+      "mv": 106172.22,
+      "shares": 1617
+    },
+    {
+      "t": "DOL",
+      "n": "Dollarama Inc.",
+      "weight": 0.86,
+      "isin": "CA25675T1075",
+      "sector": "CONSUMER DISCRETIONARY",
+      "mv": 105207.75,
+      "shares": 475
+    },
+    {
+      "t": "EFN",
+      "n": "Element Fleet Management Corp.",
+      "weight": 0.21,
+      "isin": "CA2861812014",
+      "sector": "INDUSTRIALS",
+      "mv": 25689.6,
+      "shares": 1280
+    },
+    {
+      "t": "EMA",
+      "n": "Emera Incorporated",
+      "weight": 0.57,
+      "isin": "CA2908761018",
+      "sector": "UTILITIES",
+      "mv": 70314.16,
+      "shares": 964
+    },
+    {
+      "t": "ENB",
+      "n": "Enbridge Inc.",
+      "weight": 0.98,
+      "isin": "CA29250N1050",
+      "sector": "ENERGY",
+      "mv": 120306.9,
+      "shares": 1770
+    },
+    {
+      "t": "FCX",
+      "n": "Freeport-McMoRan Inc.",
+      "weight": 0.54,
+      "isin": "US35671D8570",
+      "sector": "MATERIALS",
+      "mv": 65795.55,
+      "shares": 908
+    },
+    {
+      "t": "GILD",
+      "n": "Gilead Sciences, Inc.",
+      "weight": 0.78,
+      "isin": "US3755581036",
+      "sector": "HEALTH CARE",
+      "mv": 95808.21,
+      "shares": 383
+    },
+    {
+      "t": "GOOGL",
+      "n": "Alphabet Inc.",
+      "weight": 2.65,
+      "isin": "US02079K3059",
+      "sector": "COMMUNICATION SERVICES",
+      "mv": 325183.81,
+      "shares": 771
+    },
+    {
+      "t": "IE00BKVD2N49",
+      "n": "SEAGATE TECHNOLOGY HOLDINGS PLC",
+      "weight": 0.78,
+      "isin": "IE00BKVD2N49",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 95835.69,
+      "shares": 119
+    },
+    {
+      "t": "IFC",
+      "n": "Intact Financial Corporation",
+      "weight": 0.53,
+      "isin": "CA45823T1066",
+      "sector": "FINANCIALS",
+      "mv": 65216.24,
+      "shares": 236
+    },
+    {
+      "t": "KEY",
+      "n": "Keyera Corp.",
+      "weight": 0.57,
+      "isin": "CA4932711001",
+      "sector": "ENERGY",
+      "mv": 70202.32,
+      "shares": 1282
+    },
+    {
+      "t": "LIN",
+      "n": "Linde plc",
+      "weight": 0.53,
+      "isin": "IE000S9YS762",
+      "sector": "MATERIALS",
+      "mv": 65173.32,
+      "shares": 86
+    },
+    {
+      "t": "LLY",
+      "n": "Eli Lilly and Company",
+      "weight": 0.89,
+      "isin": "US5324571083",
+      "sector": "HEALTH CARE",
+      "mv": 109582.75,
+      "shares": 55
+    },
+    {
+      "t": "MCHP",
+      "n": "Microchip Technology Incorporated",
+      "weight": 0.4,
+      "isin": "US5950171042",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 49034.08,
+      "shares": 554
+    },
+    {
+      "t": "MFC",
+      "n": "Manulife Financial Corporation",
+      "weight": 0.93,
+      "isin": "CA56501R1064",
+      "sector": "FINANCIALS",
+      "mv": 114764.79,
+      "shares": 1891
+    },
+    {
+      "t": "MS",
+      "n": "Morgan Stanley",
+      "weight": 0.84,
+      "isin": "US6174464486",
+      "sector": "FINANCIALS",
+      "mv": 103305.37,
+      "shares": 420
+    },
+    {
+      "t": "MSFT",
+      "n": "Microsoft Corporation",
+      "weight": 1.8,
+      "isin": "US5949181045",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 220690.47,
+      "shares": 317
+    },
+    {
+      "t": "NA",
+      "n": "National Bank of Canada",
+      "weight": 1.12,
+      "isin": "CA6330671034",
+      "sector": "FINANCIALS",
+      "mv": 138000.1,
+      "shares": 685
+    },
+    {
+      "t": "NVDA",
+      "n": "NVIDIA Corporation",
+      "weight": 1.91,
+      "isin": "US67066G1040",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 234989.26,
+      "shares": 1078
+    },
+    {
+      "t": "PANW",
+      "n": "Palo Alto Networks, Inc.",
+      "weight": 0.63,
+      "isin": "US6974351057",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 77927.22,
+      "shares": 135
+    },
+    {
+      "t": "PG",
+      "n": "The Procter & Gamble Company",
+      "weight": 1.01,
+      "isin": "US7427181091",
+      "sector": "CONSUMER STAPLES",
+      "mv": 124069.9,
+      "shares": 502
+    },
+    {
+      "t": "QSR",
+      "n": "Restaurant Brands International Inc.",
+      "weight": 0.8,
+      "isin": "CA76131D1033",
+      "sector": "CONSUMER DISCRETIONARY",
+      "mv": 97808.88,
+      "shares": 897
+    },
+    {
+      "t": "RTX",
+      "n": "RTX Corporation",
+      "weight": 0.82,
+      "isin": "US75513E1010",
+      "sector": "INDUSTRIALS",
+      "mv": 100958.32,
+      "shares": 355
+    },
+    {
+      "t": "RY",
+      "n": "Royal Bank of Canada",
+      "weight": 2.48,
+      "isin": "CA7800871021",
+      "sector": "FINANCIALS",
+      "mv": 304213.68,
+      "shares": 1132
+    },
+    {
+      "t": "SHOP",
+      "n": "Shopify Inc.",
+      "weight": 1.8,
+      "isin": "CA82509L1076",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 221110.56,
+      "shares": 1128
+    },
+    {
+      "t": "STN",
+      "n": "Stantec Inc.",
+      "weight": 0.75,
+      "isin": "CA85472N1096",
+      "sector": "INDUSTRIALS",
+      "mv": 92682.06,
+      "shares": 762
+    },
+    {
+      "t": "SU",
+      "n": "Suncor Energy Inc.",
+      "weight": 1.84,
+      "isin": "CA8672241079",
+      "sector": "ENERGY",
+      "mv": 225704.8,
+      "shares": 2395
+    },
+    {
+      "t": "TD",
+      "n": "The Toronto-Dominion Bank",
+      "weight": 1.82,
+      "isin": "CA8911605092",
+      "sector": "FINANCIALS",
+      "mv": 224192.1,
+      "shares": 1353
+    },
+    {
+      "t": "TIH",
+      "n": "Toromont Industries Ltd.",
+      "weight": 0.8,
+      "isin": "CA8911021050",
+      "sector": "INDUSTRIALS",
+      "mv": 98652.3,
+      "shares": 499
+    },
+    {
+      "t": "TRP",
+      "n": "TC Energy Corporation",
+      "weight": 0.71,
+      "isin": "CA87807B1076",
+      "sector": "ENERGY",
+      "mv": 87768,
+      "shares": 954
+    },
+    {
+      "t": "UNH",
+      "n": "UnitedHealth Group Incorporated",
+      "weight": 0.47,
+      "isin": "US91324P1021",
+      "sector": "HEALTH CARE",
+      "mv": 57850.78,
+      "shares": 114
+    },
+    {
+      "t": "US0231351067",
+      "n": "Amazon.com, Inc.",
+      "weight": 2.06,
+      "isin": "US0231351067",
+      "sector": "CONSUMER DISCRETIONARY",
+      "mv": 253262.67,
+      "shares": 685
+    },
+    {
+      "t": "US5380341090",
+      "n": "Live Nation Entertainment, Inc.",
+      "weight": 0.75,
+      "isin": "US5380341090",
+      "sector": "COMMUNICATION SERVICES",
+      "mv": 91656.73,
+      "shares": 349
+    },
+    {
+      "t": "US7010941042",
+      "n": "Parker-Hannifin Corporation",
+      "weight": 1.3,
+      "isin": "US7010941042",
+      "sector": "INDUSTRIALS",
+      "mv": 159621.72,
+      "shares": 120
+    },
+    {
+      "t": "US74340W1036",
+      "n": "Prologis Inc",
+      "weight": 0.56,
+      "isin": "US74340W1036",
+      "sector": "REAL ESTATE",
+      "mv": 69330.42,
+      "shares": 383
+    },
+    {
+      "t": "V",
+      "n": "Visa Inc.",
+      "weight": 1.75,
+      "isin": "US92826C8394",
+      "sector": "FINANCIALS",
+      "mv": 215044.47,
+      "shares": 351
+    },
+    {
+      "t": "WCN",
+      "n": "Waste Connections, Inc.",
+      "weight": 1.14,
+      "isin": "CA94106B1013",
+      "sector": "INDUSTRIALS",
+      "mv": 139832.55,
+      "shares": 533
+    },
+    {
+      "t": "WMT",
+      "n": "Walmart Inc.",
+      "weight": 0.65,
+      "isin": "US9311421039",
+      "sector": "CONSUMER STAPLES",
+      "mv": 79339.32,
+      "shares": 427
+    },
+    {
+      "t": "WPM",
+      "n": "Wheaton Precious Metals Corp.",
+      "weight": 1.06,
+      "isin": "CA9628791027",
+      "sector": "MATERIALS",
+      "mv": 129699.02,
+      "shares": 701
+    }
+  ]
+}

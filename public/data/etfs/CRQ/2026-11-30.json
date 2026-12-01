@@ -1,0 +1,819 @@
+{
+  "id": 8,
+  "as_of_date": "2026-11-30",
+  "source": "url",
+  "source_url": "https://www.blackrock.com/ca/investors/en/products/239478/ishares-canadian-fundamental-index-fund/1464253357814.ajax?fileType=csv&fileName=CRQ_holdings&dataType=fund",
+  "created_at": "2026-12-01T22:35:56.129Z",
+  "partial": false,
+  "content_hash": "a35b3f3e361c7b85e198a9f7a0eacab7671a9d9648c2a1099572517e60db71a6",
+  "holdings": [
+    {
+      "t": "ABX",
+      "n": "BARRICK MINING",
+      "weight": 1.68,
+      "sector": "Materials",
+      "mv": 2419718.95,
+      "shares": 47399
+    },
+    {
+      "t": "ACO.X",
+      "n": "ATCO CLASS I",
+      "weight": 0.31,
+      "sector": "Utilities",
+      "mv": 442499.4,
+      "shares": 5017
+    },
+    {
+      "t": "AEM",
+      "n": "AGNICO EAGLE MINES",
+      "weight": 1.04,
+      "sector": "Materials",
+      "mv": 1505742.16,
+      "shares": 6184
+    },
+    {
+      "t": "ALA",
+      "n": "ALTAGAS",
+      "weight": 0.6,
+      "sector": "Utilities",
+      "mv": 869040.34,
+      "shares": 15538
+    },
+    {
+      "t": "AP.UN",
+      "n": "ALLIED PROPERTIES REAL ESTATE INVT",
+      "weight": 0.05,
+      "sector": "Real Estate",
+      "mv": 79300.38,
+      "shares": 20127
+    },
+    {
+      "t": "AQN",
+      "n": "ALGONQUIN POWER UTILITIES",
+      "weight": 0.32,
+      "sector": "Utilities",
+      "mv": 459626.4,
+      "shares": 56052
+    },
+    {
+      "t": "ATD",
+      "n": "ALIMENTATION COUCHE TARD INC",
+      "weight": 2.25,
+      "sector": "Consumer Staples",
+      "mv": 3242493.32,
+      "shares": 38482
+    },
+    {
+      "t": "ATRL",
+      "n": "ATKINSREALIS GROUP INC",
+      "weight": 0.23,
+      "sector": "Industrials",
+      "mv": 332712.87,
+      "shares": 3659
+    },
+    {
+      "t": "BCE",
+      "n": "BCE INC",
+      "weight": 1.01,
+      "sector": "Communication",
+      "mv": 1457177.28,
+      "shares": 47496
+    },
+    {
+      "t": "BHC",
+      "n": "BAUSCH HEALTH COMPANIES",
+      "weight": 0.36,
+      "sector": "Health Care",
+      "mv": 517450.44,
+      "shares": 42172
+    },
+    {
+      "t": "BMO",
+      "n": "BANK OF MONTREAL",
+      "weight": 3.29,
+      "sector": "Financials",
+      "mv": 4748224.81,
+      "shares": 20909
+    },
+    {
+      "t": "BN",
+      "n": "BROOKFIELD CLASS A",
+      "weight": 2.19,
+      "sector": "Financials",
+      "mv": 3152389.34,
+      "shares": 52742
+    },
+    {
+      "t": "BNS",
+      "n": "BANK OF NOVA SCOTIA",
+      "weight": 4.39,
+      "sector": "Financials",
+      "mv": 6332459.98,
+      "shares": 52382
+    },
+    {
+      "t": "BTE",
+      "n": "BAYTEX ENERGY",
+      "weight": 0.24,
+      "sector": "Energy",
+      "mv": 351936,
+      "shares": 61100
+    },
+    {
+      "t": "BTO",
+      "n": "B2GOLD",
+      "weight": 0.29,
+      "sector": "Materials",
+      "mv": 423949.74,
+      "shares": 62254
+    },
+    {
+      "t": "CAD",
+      "n": "CAD CASH",
+      "weight": 0.08,
+      "sector": "Cash and/or Derivatives",
+      "mv": 120609.62,
+      "shares": 120610
+    },
+    {
+      "t": "CAE",
+      "n": "CAE",
+      "weight": 0.23,
+      "sector": "Industrials",
+      "mv": 329346.91,
+      "shares": 8207
+    },
+    {
+      "t": "CAR.UN",
+      "n": "CANADIAN APARTMENT PROPERTIES REAL",
+      "weight": 0.25,
+      "sector": "Real Estate",
+      "mv": 356272.8,
+      "shares": 11419
+    },
+    {
+      "t": "CCL.B",
+      "n": "CCL INDUSTRIES CLASS B",
+      "weight": 0.37,
+      "sector": "Materials",
+      "mv": 540020.25,
+      "shares": 5195
+    },
+    {
+      "t": "CCO",
+      "n": "CAMECO",
+      "weight": 0.14,
+      "sector": "Energy",
+      "mv": 207761.08,
+      "shares": 2206
+    },
+    {
+      "t": "CLS",
+      "n": "CELESTICA",
+      "weight": 0.17,
+      "sector": "Information Technology",
+      "mv": 242704.09,
+      "shares": 769
+    },
+    {
+      "t": "CM",
+      "n": "CANADIAN IMPERIAL BANK OF COMMERCE",
+      "weight": 2.62,
+      "sector": "Financials",
+      "mv": 3777890.8,
+      "shares": 25372
+    },
+    {
+      "t": "CNQ",
+      "n": "CANADIAN NATURAL RESOURCES LTD",
+      "weight": 4.82,
+      "sector": "Energy",
+      "mv": 6948575.08,
+      "shares": 103463
+    },
+    {
+      "t": "CNR",
+      "n": "CANADIAN NATIONAL RAILWAY",
+      "weight": 2.09,
+      "sector": "Industrials",
+      "mv": 3006771.6,
+      "shares": 16590
+    },
+    {
+      "t": "CP",
+      "n": "CANADIAN PACIFIC KANSAS CITY",
+      "weight": 1.89,
+      "sector": "Industrials",
+      "mv": 2732121.85,
+      "shares": 20473
+    },
+    {
+      "t": "CPX",
+      "n": "CAPITAL POWER CORP",
+      "weight": 0.26,
+      "sector": "Utilities",
+      "mv": 369468.82,
+      "shares": 5627
+    },
+    {
+      "t": "CSU",
+      "n": "CONSTELLATION SOFTWARE",
+      "weight": 0.56,
+      "sector": "Information Technology",
+      "mv": 805764.96,
+      "shares": 258
+    },
+    {
+      "t": "CTC.A",
+      "n": "CANADIAN TIRE LTD CLASS A",
+      "weight": 0.75,
+      "sector": "Consumer Discretionary",
+      "mv": 1079688.26,
+      "shares": 4762
+    },
+    {
+      "t": "CU",
+      "n": "CANADIAN UTILITIES LTD CLASS A",
+      "weight": 0.21,
+      "sector": "Utilities",
+      "mv": 304160.74,
+      "shares": 5681
+    },
+    {
+      "t": "CVE",
+      "n": "CENOVUS ENERGY",
+      "weight": 2.86,
+      "sector": "Energy",
+      "mv": 4125192.72,
+      "shares": 103596
+    },
+    {
+      "t": "DOL",
+      "n": "DOLLARAMA",
+      "weight": 0.36,
+      "sector": "Consumer Discretionary",
+      "mv": 526038.75,
+      "shares": 2375
+    },
+    {
+      "t": "EFN",
+      "n": "ELEMENT FLEET MANAGEMENT",
+      "weight": 0.19,
+      "sector": "Industrials",
+      "mv": 273493.89,
+      "shares": 13627
+    },
+    {
+      "t": "EMA",
+      "n": "EMERA INC",
+      "weight": 0.61,
+      "sector": "Utilities",
+      "mv": 882063.42,
+      "shares": 12093
+    },
+    {
+      "t": "EMP.A",
+      "n": "EMPIRE CLASS A",
+      "weight": 0.37,
+      "sector": "Consumer Staples",
+      "mv": 535576.86,
+      "shares": 10899
+    },
+    {
+      "t": "ENB",
+      "n": "ENBRIDGE",
+      "weight": 4.44,
+      "sector": "Energy",
+      "mv": 6396112.94,
+      "shares": 94102
+    },
+    {
+      "t": "FFH",
+      "n": "FAIRFAX FINANCIAL HOLDINGS SUB VOT",
+      "weight": 1.6,
+      "sector": "Financials",
+      "mv": 2314110.87,
+      "shares": 843
+    },
+    {
+      "t": "FM",
+      "n": "FIRST QUANTUM MINERALS",
+      "weight": 0.43,
+      "sector": "Materials",
+      "mv": 625047.84,
+      "shares": 22696
+    },
+    {
+      "t": "FNV",
+      "n": "FRANCO NEVADA",
+      "weight": 0.41,
+      "sector": "Materials",
+      "mv": 586941.35,
+      "shares": 1585
+    },
+    {
+      "t": "FTS",
+      "n": "FORTIS",
+      "weight": 1.14,
+      "sector": "Utilities",
+      "mv": 1643572.14,
+      "shares": 19599
+    },
+    {
+      "t": "FTT",
+      "n": "FINNING INTERNATIONAL INC",
+      "weight": 0.36,
+      "sector": "Industrials",
+      "mv": 519938.19,
+      "shares": 5877
+    },
+    {
+      "t": "GEI",
+      "n": "GIBSON ENERGY",
+      "weight": 0.23,
+      "sector": "Energy",
+      "mv": 331685.82,
+      "shares": 10134
+    },
+    {
+      "t": "GFL",
+      "n": "GFL ENVIRONMENTAL SUBORDINATE VOTI",
+      "weight": 0.35,
+      "sector": "Industrials",
+      "mv": 505309.36,
+      "shares": 8296
+    },
+    {
+      "t": "GIB.A",
+      "n": "CGI INC CLASS A",
+      "weight": 0.97,
+      "sector": "Information Technology",
+      "mv": 1403716.23,
+      "shares": 11907
+    },
+    {
+      "t": "GIL",
+      "n": "GILDAN ACTIVEWEAR",
+      "weight": 0.22,
+      "sector": "Consumer Discretionary",
+      "mv": 313016.49,
+      "shares": 6091
+    },
+    {
+      "t": "GWO",
+      "n": "GREAT WEST LIFECO INC",
+      "weight": 0.49,
+      "sector": "Financials",
+      "mv": 710286.88,
+      "shares": 7537
+    },
+    {
+      "t": "H",
+      "n": "HYDRO ONE",
+      "weight": 0.38,
+      "sector": "Utilities",
+      "mv": 552780.8,
+      "shares": 9815
+    },
+    {
+      "t": "HR.UN",
+      "n": "HANDR REAL ESTATE INVESTMENT TRUST",
+      "weight": 0.13,
+      "sector": "Real Estate",
+      "mv": 194265.5,
+      "shares": 20449
+    },
+    {
+      "t": "IAG",
+      "n": "IA FINANCIAL INC",
+      "weight": 0.53,
+      "sector": "Financials",
+      "mv": 759758.22,
+      "shares": 3497
+    },
+    {
+      "t": "IFC",
+      "n": "INTACT FINANCIAL CORP",
+      "weight": 1.03,
+      "sector": "Financials",
+      "mv": 1485880.18,
+      "shares": 5377
+    },
+    {
+      "t": "IMO",
+      "n": "IMPERIAL OIL LTD",
+      "weight": 1.01,
+      "sector": "Energy",
+      "mv": 1460676.82,
+      "shares": 8374
+    },
+    {
+      "t": "K",
+      "n": "KINROSS GOLD",
+      "weight": 0.32,
+      "sector": "Materials",
+      "mv": 466738.15,
+      "shares": 16759
+    },
+    {
+      "t": "KEY",
+      "n": "KEYERA",
+      "weight": 0.37,
+      "sector": "Energy",
+      "mv": 532541,
+      "shares": 9725
+    },
+    {
+      "t": "L",
+      "n": "LOBLAW COMPANIES LTD",
+      "weight": 1.05,
+      "sector": "Consumer Staples",
+      "mv": 1510312.49,
+      "shares": 21293
+    },
+    {
+      "t": "LNR",
+      "n": "LINAMAR",
+      "weight": 0.17,
+      "sector": "Consumer Discretionary",
+      "mv": 243173.98,
+      "shares": 2653
+    },
+    {
+      "t": "LUN",
+      "n": "LUNDIN MINING",
+      "weight": 0.26,
+      "sector": "Materials",
+      "mv": 372813.04,
+      "shares": 15112
+    },
+    {
+      "t": "MFC",
+      "n": "MANULIFE FINANCIAL",
+      "weight": 2.66,
+      "sector": "Financials",
+      "mv": 3835001.1,
+      "shares": 63190
+    },
+    {
+      "t": "MG",
+      "n": "MAGNA INTERNATIONAL",
+      "weight": 2.13,
+      "sector": "Consumer Discretionary",
+      "mv": 3070999.49,
+      "shares": 34073
+    },
+    {
+      "t": "MRU",
+      "n": "METRO",
+      "weight": 0.8,
+      "sector": "Consumer Staples",
+      "mv": 1147216.86,
+      "shares": 12014
+    },
+    {
+      "t": "MX",
+      "n": "METHANEX",
+      "weight": 0.28,
+      "sector": "Materials",
+      "mv": 410771.66,
+      "shares": 4511
+    },
+    {
+      "t": "NA",
+      "n": "NATIONAL BANK OF CANADA",
+      "weight": 1.21,
+      "sector": "Financials",
+      "mv": 1738599.8,
+      "shares": 8630
+    },
+    {
+      "t": "NPI",
+      "n": "NORTHLAND POWER INC",
+      "weight": 0.28,
+      "sector": "Utilities",
+      "mv": 397162.85,
+      "shares": 16583
+    },
+    {
+      "t": "NTR",
+      "n": "NUTRIEN LTD",
+      "weight": 3.17,
+      "sector": "Materials",
+      "mv": 4569495.1,
+      "shares": 47426
+    },
+    {
+      "t": "ONEX",
+      "n": "ONEX",
+      "weight": 0.22,
+      "sector": "Financials",
+      "mv": 312115.32,
+      "shares": 2637
+    },
+    {
+      "t": "OTEX",
+      "n": "OPEN TEXT",
+      "weight": 0.47,
+      "sector": "Information Technology",
+      "mv": 677166.9,
+      "shares": 19835
+    },
+    {
+      "t": "PAAS",
+      "n": "PAN AMERICAN SILVER",
+      "weight": 0.21,
+      "sector": "Materials",
+      "mv": 302771.06,
+      "shares": 6053
+    },
+    {
+      "t": "PBH",
+      "n": "PREMIUM BRANDS HOLDINGS",
+      "weight": 0.13,
+      "sector": "Consumer Staples",
+      "mv": 181880.76,
+      "shares": 2293
+    },
+    {
+      "t": "POW",
+      "n": "POWER CORPORATION OF CANADA",
+      "weight": 1.24,
+      "sector": "Financials",
+      "mv": 1785941.72,
+      "shares": 18847
+    },
+    {
+      "t": "PPL",
+      "n": "PEMBINA PIPELINE",
+      "weight": 1.29,
+      "sector": "Energy",
+      "mv": 1862446.96,
+      "shares": 26092
+    },
+    {
+      "t": "PXT",
+      "n": "PAREX RESOURCES",
+      "weight": 0.18,
+      "sector": "Energy",
+      "mv": 258951,
+      "shares": 13629
+    },
+    {
+      "t": "QBR.B",
+      "n": "QUEBECOR CLASS B",
+      "weight": 0.26,
+      "sector": "Communication",
+      "mv": 371895.4,
+      "shares": 6052
+    },
+    {
+      "t": "QSR",
+      "n": "RESTAURANTS BRANDS INTERNATIONAL",
+      "weight": 0.66,
+      "sector": "Consumer Discretionary",
+      "mv": 957044.08,
+      "shares": 8777
+    },
+    {
+      "t": "RBA",
+      "n": "RB GLOBAL",
+      "weight": 0.32,
+      "sector": "Industrials",
+      "mv": 454756.24,
+      "shares": 3316
+    },
+    {
+      "t": "RBCFT",
+      "n": "CASH COLLATERAL CAD RBCFT",
+      "weight": 0.01,
+      "sector": "Cash and/or Derivatives",
+      "mv": 19000,
+      "shares": 19000
+    },
+    {
+      "t": "RCI.B",
+      "n": "ROGERS COMMUNICATIONS NON-VOTING I",
+      "weight": 0.87,
+      "sector": "Communication",
+      "mv": 1258561.5,
+      "shares": 25046
+    },
+    {
+      "t": "REI.UN",
+      "n": "RIOCAN REAL ESTATE INVESTMENT TRUS",
+      "weight": 0.31,
+      "sector": "Real Estate",
+      "mv": 443454,
+      "shares": 20157
+    },
+    {
+      "t": "RUS",
+      "n": "RUSSEL METALS",
+      "weight": 0.21,
+      "sector": "Industrials",
+      "mv": 308131.29,
+      "shares": 4131
+    },
+    {
+      "t": "RY",
+      "n": "ROYAL BANK OF CANADA",
+      "weight": 5.96,
+      "sector": "Financials",
+      "mv": 8592424.02,
+      "shares": 31973
+    },
+    {
+      "t": "SAP",
+      "n": "SAPUTO",
+      "weight": 0.39,
+      "sector": "Consumer Staples",
+      "mv": 568221.48,
+      "shares": 12879
+    },
+    {
+      "t": "SHOP",
+      "n": "SHOPIFY SUBORDINATE VOTING CLASS A",
+      "weight": 0.8,
+      "sector": "Information Technology",
+      "mv": 1157498.1,
+      "shares": 5905
+    },
+    {
+      "t": "SJ",
+      "n": "STELLA JONES",
+      "weight": 0.15,
+      "sector": "Materials",
+      "mv": 214100.6,
+      "shares": 3121
+    },
+    {
+      "t": "SLF",
+      "n": "SUN LIFE FINANCIAL INC",
+      "weight": 1.41,
+      "sector": "Financials",
+      "mv": 2030516.17,
+      "shares": 20011
+    },
+    {
+      "t": "SSRM",
+      "n": "SSR MINING",
+      "weight": 0.18,
+      "sector": "Materials",
+      "mv": 257473.92,
+      "shares": 7348
+    },
+    {
+      "t": "STN",
+      "n": "STANTEC",
+      "weight": 0.21,
+      "sector": "Industrials",
+      "mv": 309913.24,
+      "shares": 2548
+    },
+    {
+      "t": "SU",
+      "n": "SUNCOR ENERGY",
+      "weight": 5.03,
+      "sector": "Energy",
+      "mv": 7257705.12,
+      "shares": 77013
+    },
+    {
+      "t": "T",
+      "n": "TELUS",
+      "weight": 0.56,
+      "sector": "Communication",
+      "mv": 806101.4,
+      "shares": 53455
+    },
+    {
+      "t": "TD",
+      "n": "TORONTO DOMINION",
+      "weight": 5.96,
+      "sector": "Financials",
+      "mv": 8601321.3,
+      "shares": 51909
+    },
+    {
+      "t": "TECK.B",
+      "n": "TECK RESOURCES SUBORDINATE VOTING",
+      "weight": 1.35,
+      "sector": "Materials",
+      "mv": 1939751.44,
+      "shares": 24767
+    },
+    {
+      "t": "TFII",
+      "n": "TFI INTERNATIONAL",
+      "weight": 0.33,
+      "sector": "Industrials",
+      "mv": 480086.17,
+      "shares": 3583
+    },
+    {
+      "t": "TIH",
+      "n": "TOROMONT INDUSTRIES LTD",
+      "weight": 0.25,
+      "sector": "Industrials",
+      "mv": 365349.6,
+      "shares": 1848
+    },
+    {
+      "t": "TOU",
+      "n": "TOURMALINE OIL CORP",
+      "weight": 0.96,
+      "sector": "Energy",
+      "mv": 1377319.84,
+      "shares": 21232
+    },
+    {
+      "t": "TRI",
+      "n": "THOMSON REUTERS CORP",
+      "weight": 0.49,
+      "sector": "Industrials",
+      "mv": 711956.49,
+      "shares": 4627
+    },
+    {
+      "t": "TRP",
+      "n": "TC ENERGY",
+      "weight": 2.07,
+      "sector": "Energy",
+      "mv": 2991656,
+      "shares": 32518
+    },
+    {
+      "t": "USD",
+      "n": "USD CASH",
+      "weight": 0.05,
+      "sector": "Cash and/or Derivatives",
+      "mv": 71801.96,
+      "shares": 50333
+    },
+    {
+      "t": "VET",
+      "n": "VERMILION ENERGY",
+      "weight": 0.22,
+      "sector": "Energy",
+      "mv": 320433.75,
+      "shares": 20475
+    },
+    {
+      "t": "WCN",
+      "n": "WASTE CONNECTIONS",
+      "weight": 0.88,
+      "sector": "Industrials",
+      "mv": 1273709.25,
+      "shares": 4855
+    },
+    {
+      "t": "WCP",
+      "n": "WHITECAP RESOURCES INC",
+      "weight": 0.62,
+      "sector": "Energy",
+      "mv": 890308.8,
+      "shares": 53472
+    },
+    {
+      "t": "WFG",
+      "n": "WEST FRASER TIMBER",
+      "weight": 0.58,
+      "sector": "Materials",
+      "mv": 839280.88,
+      "shares": 8413
+    },
+    {
+      "t": "WN",
+      "n": "GEORGE WESTON",
+      "weight": 0.56,
+      "sector": "Consumer Staples",
+      "mv": 807335.1,
+      "shares": 6885
+    },
+    {
+      "t": "WPM",
+      "n": "WHEATON PRECIOUS METALS",
+      "weight": 0.39,
+      "sector": "Materials",
+      "mv": 565976.18,
+      "shares": 3059
+    },
+    {
+      "t": "WSP",
+      "n": "WSP GLOBAL",
+      "weight": 0.45,
+      "sector": "Industrials",
+      "mv": 649584.95,
+      "shares": 3409
+    },
+    {
+      "t": "X",
+      "n": "TMX GROUP LTD",
+      "weight": 0.23,
+      "sector": "Financials",
+      "mv": 335201.16,
+      "shares": 5341
+    }
+  ]
+}

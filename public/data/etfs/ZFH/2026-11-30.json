@@ -1,0 +1,84 @@
+{
+  "id": 9,
+  "as_of_date": "2026-11-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZFH_20261130.xlsx",
+  "created_at": "2026-12-01T22:35:56.129Z",
+  "partial": false,
+  "content_hash": "e683279a0346f584a9d98065cc2923014a7b2b0cde427c5fa44877033580c17a",
+  "holdings": [
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -5.11,
+      "sector": "-",
+      "mv": -13500215.55
+    },
+    {
+      "t": "CTB",
+      "n": "Canada T Bill 0.01 % 04/21/2027",
+      "weight": 19.23,
+      "isin": "CA1350Z7E599",
+      "sector": "-",
+      "mv": 50783275.74
+    },
+    {
+      "t": "CTB",
+      "n": "Canada T Bill 0.01 % 02/24/2027",
+      "weight": 38.47,
+      "isin": "CA1350Z7EW07",
+      "sector": "-",
+      "mv": 101592358.68
+    },
+    {
+      "t": "CTB",
+      "n": "Canada T Bill 0.01 % 12/16/2026",
+      "weight": 41.43,
+      "isin": "CA1350Z7FA77",
+      "sector": "-",
+      "mv": 109426942.52
+    },
+    {
+      "t": "S6679609 CREDIT DEFAULT SWAP 5.00 % 12/20/2031",
+      "n": "S6679609 Credit Default Swap 5.00 % 12/20/2031",
+      "weight": 0.22,
+      "sector": "-",
+      "mv": 597913.2
+    },
+    {
+      "t": "S6679822 CREDIT DEFAULT SWAP 5.00 % 12/20/2031",
+      "n": "S6679822 Credit Default Swap 5.00 % 12/20/2031",
+      "weight": 1.05,
+      "sector": "-",
+      "mv": 2764979.99
+    },
+    {
+      "t": "S6679823 CREDIT DEFAULT SWAP 5.00 % 12/20/2031",
+      "n": "S6679823 Credit Default Swap 5.00 % 12/20/2031",
+      "weight": 1.16,
+      "sector": "-",
+      "mv": 3082423.59
+    },
+    {
+      "t": "S6679824 CREDIT DEFAULT SWAP 5.00 % 12/20/2031",
+      "n": "S6679824 Credit Default Swap 5.00 % 12/20/2031",
+      "weight": 1.86,
+      "sector": "-",
+      "mv": 4922676.46
+    },
+    {
+      "t": "S6680013 CREDIT DEFAULT SWAP 5.00 % 12/20/2031",
+      "n": "S6680013 Credit Default Swap 5.00 % 12/20/2031",
+      "weight": 1.47,
+      "sector": "-",
+      "mv": 3882184.65
+    },
+    {
+      "t": "S6680605 CREDIT DEFAULT SWAP 5.00 % 12/20/2031",
+      "n": "S6680605 Credit Default Swap 5.00 % 12/20/2031",
+      "weight": 0.21,
+      "sector": "-",
+      "mv": 552075.83
+    }
+  ]
+}

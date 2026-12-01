@@ -1,0 +1,28 @@
+{
+  "id": 9,
+  "as_of_date": "2026-11-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZXLK_20261130.xlsx",
+  "created_at": "2026-12-01T22:35:56.129Z",
+  "partial": false,
+  "content_hash": "2116541268fac3bf5f53e4ead0fe02c0836ad8c2cdd9cc59159417af96e28bb8",
+  "holdings": [
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -0.73,
+      "sector": "-",
+      "mv": -355925.85,
+      "shares": 1
+    },
+    {
+      "t": "US81369Y8030",
+      "n": "STATE STREET TECHNOLOGY SELECT SECTOR SPDR ETF",
+      "weight": 100.73,
+      "isin": "US81369Y8030",
+      "sector": "-",
+      "mv": 49200868.29,
+      "shares": 212737
+    }
+  ]
+}

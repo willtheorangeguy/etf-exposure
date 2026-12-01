@@ -1,0 +1,838 @@
+{
+  "id": 9,
+  "as_of_date": "2026-11-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZUH_20261130.xlsx",
+  "created_at": "2026-12-01T22:35:56.129Z",
+  "partial": false,
+  "content_hash": "e028e7f46129e1b2ba47c8f4735e22c1d286ae0a18b5651b9edeb51922cab357",
+  "holdings": [
+    {
+      "t": "ABBV",
+      "n": "AbbVie Inc.",
+      "weight": 1.2198780121987804,
+      "isin": "US00287Y1091",
+      "sector": "HEALTH CARE",
+      "mv": 2411362.7,
+      "shares": 5797
+    },
+    {
+      "t": "ABT",
+      "n": "Abbott Laboratories",
+      "weight": 1.0598940105989403,
+      "isin": "US0028241000",
+      "sector": "HEALTH CARE",
+      "mv": 2083266.95,
+      "shares": 13724
+    },
+    {
+      "t": "ALGN",
+      "n": "Align Technology, Inc.",
+      "weight": 1.0998900109989005,
+      "isin": "US0162551016",
+      "sector": "HEALTH CARE",
+      "mv": 2165505.71,
+      "shares": 9372
+    },
+    {
+      "t": "AMGN",
+      "n": "Amgen Inc.",
+      "weight": 1.1498850114988504,
+      "isin": "US0311621009",
+      "sector": "HEALTH CARE",
+      "mv": 2266554.76,
+      "shares": 3400
+    },
+    {
+      "t": "ARWR",
+      "n": "Arrowhead Pharmaceuticals, Inc.",
+      "weight": 0.6399360063993602,
+      "isin": "US04280A1007",
+      "sector": "HEALTH CARE",
+      "mv": 1255105.64,
+      "shares": 17219
+    },
+    {
+      "t": "AXSM",
+      "n": "Axsome Therapeutics, Inc.",
+      "weight": 0.7799220077992203,
+      "isin": "US05464T1043",
+      "sector": "HEALTH CARE",
+      "mv": 1535804.11,
+      "shares": 7193
+    },
+    {
+      "t": "BAX",
+      "n": "Baxter International Inc.",
+      "weight": 1.1098890110988904,
+      "isin": "US0718131099",
+      "sector": "HEALTH CARE",
+      "mv": 2191934.07,
+      "shares": 57559
+    },
+    {
+      "t": "BBIO",
+      "n": "BridgeBio Pharma, Inc.",
+      "weight": 1.2798720127987204,
+      "isin": "US10806X1028",
+      "sector": "HEALTH CARE",
+      "mv": 2529484.64,
+      "shares": 19865
+    },
+    {
+      "t": "BDX",
+      "n": "Becton, Dickinson and Company",
+      "weight": 1.2598740125987404,
+      "isin": "US0758871091",
+      "sector": "HEALTH CARE",
+      "mv": 2492816.32,
+      "shares": 8047
+    },
+    {
+      "t": "BIIB",
+      "n": "Biogen Inc.",
+      "weight": 1.2698730126987303,
+      "isin": "US09062X1037",
+      "sector": "HEALTH CARE",
+      "mv": 2509681.29,
+      "shares": 6732
+    },
+    {
+      "t": "BMRN",
+      "n": "BioMarin Pharmaceutical Inc.",
+      "weight": 1.0498950104989504,
+      "isin": "US09061G1013",
+      "sector": "HEALTH CARE",
+      "mv": 2077225.1,
+      "shares": 22347
+    },
+    {
+      "t": "BMY",
+      "n": "Bristol-Myers Squibb Company",
+      "weight": 0.9999000099990003,
+      "isin": "US1101221083",
+      "sector": "HEALTH CARE",
+      "mv": 1976005.65,
+      "shares": 22250
+    },
+    {
+      "t": "BSX",
+      "n": "Boston Scientific Corporation",
+      "weight": 1.0098990100989904,
+      "isin": "US1011371077",
+      "sector": "HEALTH CARE",
+      "mv": 1991119.51,
+      "shares": 31103
+    },
+    {
+      "t": "BTSG",
+      "n": "BrightSpring Health Services, Inc.",
+      "weight": 1.1798820117988202,
+      "isin": "US10950A1060",
+      "sector": "HEALTH CARE",
+      "mv": 2316516.31,
+      "shares": 24481
+    },
+    {
+      "t": "CAH",
+      "n": "Cardinal Health, Inc.",
+      "weight": 1.2198780121987804,
+      "isin": "US14149Y1082",
+      "sector": "HEALTH CARE",
+      "mv": 2413198.39,
+      "shares": 6014
+    },
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -2.5297470252974708,
+      "sector": "-",
+      "mv": -4980650.42,
+      "shares": 1
+    },
+    {
+      "t": "CI",
+      "n": "The Cigna Group",
+      "weight": 1.0398960103989603,
+      "isin": "US1255231003",
+      "sector": "HEALTH CARE",
+      "mv": 2039866.11,
+      "shares": 5262
+    },
+    {
+      "t": "CNC",
+      "n": "Centene Corporation",
+      "weight": 1.0698930106989304,
+      "isin": "US15135B1017",
+      "sector": "HEALTH CARE",
+      "mv": 2108957.8,
+      "shares": 22177
+    },
+    {
+      "t": "COO",
+      "n": "The Cooper Companies, Inc.",
+      "weight": 0.9399060093990602,
+      "isin": "US2166485019",
+      "sector": "HEALTH CARE",
+      "mv": 1856718.3,
+      "shares": 21364
+    },
+    {
+      "t": "COR",
+      "n": "Cencora, Inc.",
+      "weight": 1.1398860113988603,
+      "isin": "US03073E1055",
+      "sector": "HEALTH CARE",
+      "mv": 2239213.52,
+      "shares": 4492
+    },
+    {
+      "t": "CORT",
+      "n": "Corcept Therapeutics Incorporated",
+      "weight": 0.6499350064993502,
+      "isin": "US2183521028",
+      "sector": "HEALTH CARE",
+      "mv": 1278582.19,
+      "shares": 13319
+    },
+    {
+      "t": "CRL",
+      "n": "Charles River Laboratories International, Inc.",
+      "weight": 1.2998700129987004,
+      "isin": "US1598641074",
+      "sector": "HEALTH CARE",
+      "mv": 2552441.82,
+      "shares": 5153
+    },
+    {
+      "t": "CYTK",
+      "n": "Cytokinetics, Incorporated",
+      "weight": 0.9099090090990903,
+      "isin": "US23282W6057",
+      "sector": "HEALTH CARE",
+      "mv": 1798380.22,
+      "shares": 20444
+    },
+    {
+      "t": "DGX",
+      "n": "Quest Diagnostics Incorporated",
+      "weight": 1.1998800119988002,
+      "isin": "US74834L1008",
+      "sector": "HEALTH CARE",
+      "mv": 2355887.45,
+      "shares": 6269
+    },
+    {
+      "t": "DVA",
+      "n": "DaVita Inc.",
+      "weight": 0.9699030096990303,
+      "isin": "US23918K1088",
+      "sector": "HEALTH CARE",
+      "mv": 1908655.37,
+      "shares": 8080
+    },
+    {
+      "t": "DXCM",
+      "n": "DexCom, Inc.",
+      "weight": 1.0098990100989904,
+      "isin": "US2521311074",
+      "sector": "HEALTH CARE",
+      "mv": 1994205.67,
+      "shares": 16914
+    },
+    {
+      "t": "ELAN",
+      "n": "Elanco Animal Health Incorporated",
+      "weight": 1.1598840115988402,
+      "isin": "US28414H1032",
+      "sector": "HEALTH CARE",
+      "mv": 2283152.58,
+      "shares": 60683
+    },
+    {
+      "t": "ELV",
+      "n": "Elevance Health, Inc.",
+      "weight": 1.0298970102989704,
+      "isin": "US0367521038",
+      "sector": "HEALTH CARE",
+      "mv": 2034768.1,
+      "shares": 3648
+    },
+    {
+      "t": "ENSG",
+      "n": "The Ensign Group, Inc.",
+      "weight": 1.1598840115988402,
+      "isin": "US29358P1012",
+      "sector": "HEALTH CARE",
+      "mv": 2287533.89,
+      "shares": 8705
+    },
+    {
+      "t": "EXEL",
+      "n": "Exelixis, Inc.",
+      "weight": 1.2298770122987703,
+      "isin": "US30161Q1040",
+      "sector": "HEALTH CARE",
+      "mv": 2425745.11,
+      "shares": 25194
+    },
+    {
+      "t": "GH",
+      "n": "Guardant Health, Inc.",
+      "weight": 1.0998900109989005,
+      "isin": "US40131M1099",
+      "sector": "HEALTH CARE",
+      "mv": 2170291.82,
+      "shares": 9211
+    },
+    {
+      "t": "GILD",
+      "n": "Gilead Sciences, Inc.",
+      "weight": 1.2498750124987503,
+      "isin": "US3755581036",
+      "sector": "HEALTH CARE",
+      "mv": 2462996.46,
+      "shares": 9846
+    },
+    {
+      "t": "GKOS",
+      "n": "Glaukos Corporation",
+      "weight": 1.5898410158984106,
+      "isin": "US3773221029",
+      "sector": "HEALTH CARE",
+      "mv": 3138736.07,
+      "shares": 8377
+    },
+    {
+      "t": "HALO",
+      "n": "Halozyme Therapeutics, Inc.",
+      "weight": 0.9299070092990703,
+      "isin": "US40637H1095",
+      "sector": "HEALTH CARE",
+      "mv": 1827493.7,
+      "shares": 13492
+    },
+    {
+      "t": "HCA",
+      "n": "HCA Healthcare, Inc.",
+      "weight": 1.3098690130986905,
+      "isin": "US40412C1018",
+      "sector": "HEALTH CARE",
+      "mv": 2573141.99,
+      "shares": 3670
+    },
+    {
+      "t": "HSIC",
+      "n": "Henry Schein, Inc.",
+      "weight": 1.0298970102989704,
+      "isin": "US8064071025",
+      "sector": "HEALTH CARE",
+      "mv": 2031477.51,
+      "shares": 16554
+    },
+    {
+      "t": "HUM",
+      "n": "Humana Inc.",
+      "weight": 1.1098890110988904,
+      "isin": "US4448591028",
+      "sector": "HEALTH CARE",
+      "mv": 2185182.01,
+      "shares": 3702
+    },
+    {
+      "t": "ILMN",
+      "n": "Illumina, Inc.",
+      "weight": 1.0498950104989504,
+      "isin": "US4523271090",
+      "sector": "HEALTH CARE",
+      "mv": 2073550.59,
+      "shares": 6813
+    },
+    {
+      "t": "INCY",
+      "n": "Incyte Corporation",
+      "weight": 1.0298970102989704,
+      "isin": "US45337C1027",
+      "sector": "HEALTH CARE",
+      "mv": 2022447.85,
+      "shares": 11729
+    },
+    {
+      "t": "INSM",
+      "n": "Insmed Incorporated",
+      "weight": 1.4598540145985404,
+      "isin": "US4576693075",
+      "sector": "HEALTH CARE",
+      "mv": 2868923.78,
+      "shares": 11772
+    },
+    {
+      "t": "IONS",
+      "n": "Ionis Pharmaceuticals, Inc.",
+      "weight": 0.5399460053994602,
+      "isin": "US4622221004",
+      "sector": "HEALTH CARE",
+      "mv": 1058002.43,
+      "shares": 25593
+    },
+    {
+      "t": "IQV",
+      "n": "IQVIA Holdings Inc.",
+      "weight": 1.0298970102989704,
+      "isin": "US46266C1053",
+      "sector": "HEALTH CARE",
+      "mv": 2020590.86,
+      "shares": 5552
+    },
+    {
+      "t": "JAZZ",
+      "n": "Jazz Pharmaceuticals plc",
+      "weight": 1.0798920107989205,
+      "isin": "IE00B4Q5ZN47",
+      "sector": "HEALTH CARE",
+      "mv": 2134600.46,
+      "shares": 6023
+    },
+    {
+      "t": "JNJ",
+      "n": "Johnson & Johnson",
+      "weight": 1.0598940105989403,
+      "isin": "US4781601046",
+      "sector": "HEALTH CARE",
+      "mv": 2091203.97,
+      "shares": 5401
+    },
+    {
+      "t": "KRYS",
+      "n": "Krystal Biotech, Inc.",
+      "weight": 1.0498950104989504,
+      "isin": "US5011471027",
+      "sector": "HEALTH CARE",
+      "mv": 2069797.64,
+      "shares": 4150
+    },
+    {
+      "t": "LH",
+      "n": "Labcorp Holdings Inc.",
+      "weight": 1.2198780121987804,
+      "isin": "US5049221055",
+      "sector": "HEALTH CARE",
+      "mv": 2407439.4,
+      "shares": 4548
+    },
+    {
+      "t": "LLY",
+      "n": "Eli Lilly and Company",
+      "weight": 1.3098690130986905,
+      "isin": "US5324571083",
+      "sector": "HEALTH CARE",
+      "mv": 2576190.74,
+      "shares": 1293
+    },
+    {
+      "t": "MCK",
+      "n": "McKesson Corporation",
+      "weight": 1.2798720127987204,
+      "isin": "US58155Q1031",
+      "sector": "HEALTH CARE",
+      "mv": 2518466.76,
+      "shares": 1637
+    },
+    {
+      "t": "MDGL",
+      "n": "Madrigal Pharmaceuticals, Inc.",
+      "weight": 0.8599140085991402,
+      "isin": "US5588681057",
+      "sector": "HEALTH CARE",
+      "mv": 1703041.79,
+      "shares": 2747
+    },
+    {
+      "t": "MDT",
+      "n": "Medtronic plc",
+      "weight": 1.0798920107989205,
+      "isin": "IE00BTN1Y115",
+      "sector": "HEALTH CARE",
+      "mv": 2137223.9,
+      "shares": 15787
+    },
+    {
+      "t": "MRK",
+      "n": "Merck & Co., Inc.",
+      "weight": 1.0198980101989803,
+      "isin": "US58933Y1055",
+      "sector": "HEALTH CARE",
+      "mv": 2008846.83,
+      "shares": 9889
+    },
+    {
+      "t": "MRNA",
+      "n": "Moderna, Inc.",
+      "weight": 1.80981901809814,
+      "isin": "US60770K1079",
+      "sector": "HEALTH CARE",
+      "mv": 3558332.99,
+      "shares": 10214
+    },
+    {
+      "t": "NL0015002SN0",
+      "n": "Qiagen N.V.",
+      "weight": 1.2198780121987804,
+      "isin": "NL0015002SN0",
+      "sector": "HEALTH CARE",
+      "mv": 2407411.02,
+      "shares": 34201
+    },
+    {
+      "t": "NTRA",
+      "n": "Natera, Inc.",
+      "weight": 1.0498950104989504,
+      "isin": "US6323071042",
+      "sector": "HEALTH CARE",
+      "mv": 2071341.19,
+      "shares": 4530
+    },
+    {
+      "t": "PFE",
+      "n": "Pfizer Inc.",
+      "weight": 1.0798920107989205,
+      "isin": "US7170811035",
+      "sector": "HEALTH CARE",
+      "mv": 2134931.64,
+      "shares": 52258
+    },
+    {
+      "t": "REGN",
+      "n": "Regeneron Pharmaceuticals, Inc.",
+      "weight": 1.2598740125987404,
+      "isin": "US75886F1075",
+      "sector": "HEALTH CARE",
+      "mv": 2488375.82,
+      "shares": 1796
+    },
+    {
+      "t": "RPRX",
+      "n": "Royalty Pharma plc",
+      "weight": 1.1698830116988304,
+      "isin": "GB00BMVP7Y09",
+      "sector": "HEALTH CARE",
+      "mv": 2308508.02,
+      "shares": 23245
+    },
+    {
+      "t": "RVMD",
+      "n": "Revolution Medicines, Inc.",
+      "weight": 0.9199080091990803,
+      "isin": "US76155X1000",
+      "sector": "HEALTH CARE",
+      "mv": 1814525.04,
+      "shares": 7079
+    },
+    {
+      "t": "RVTY",
+      "n": "Revvity, Inc.",
+      "weight": 1.2698730126987303,
+      "isin": "US7140461093",
+      "sector": "HEALTH CARE",
+      "mv": 2510121.61,
+      "shares": 11417
+    },
+    {
+      "t": "SOLV",
+      "n": "Solventum Corporation",
+      "weight": 1.0098990100989904,
+      "isin": "US83444M1018",
+      "sector": "HEALTH CARE",
+      "mv": 1993692.05,
+      "shares": 16214
+    },
+    {
+      "t": "STE",
+      "n": "STERIS plc",
+      "weight": 1.2398760123987604,
+      "isin": "IE00BFY8C754",
+      "sector": "HEALTH CARE",
+      "mv": 2440031.61,
+      "shares": 6619
+    },
+    {
+      "t": "SYK",
+      "n": "Stryker Corporation",
+      "weight": 1.1598840115988402,
+      "isin": "US8636671013",
+      "sector": "HEALTH CARE",
+      "mv": 2290074.14,
+      "shares": 4904
+    },
+    {
+      "t": "THC",
+      "n": "Tenet Healthcare Corporation",
+      "weight": 1.1498850114988504,
+      "isin": "US88033G4073",
+      "sector": "HEALTH CARE",
+      "mv": 2257258.97,
+      "shares": 5609
+    },
+    {
+      "t": "UHS",
+      "n": "Universal Health Services, Inc.",
+      "weight": 1.1798820117988202,
+      "isin": "US9139031002",
+      "sector": "HEALTH CARE",
+      "mv": 2335081.83,
+      "shares": 8763
+    },
+    {
+      "t": "UNH",
+      "n": "UnitedHealth Group Incorporated",
+      "weight": 0.9599040095990402,
+      "isin": "US91324P1021",
+      "sector": "HEALTH CARE",
+      "mv": 1899434.06,
+      "shares": 3743
+    },
+    {
+      "t": "US00846U1016",
+      "n": "Agilent Technologies, Inc.",
+      "weight": 1.2998700129987004,
+      "isin": "US00846U1016",
+      "sector": "HEALTH CARE",
+      "mv": 2552417.28,
+      "shares": 9855
+    },
+    {
+      "t": "US02043Q1076",
+      "n": "Alnylam Pharmaceuticals, Inc.",
+      "weight": 0.6599340065993402,
+      "isin": "US02043Q1076",
+      "sector": "HEALTH CARE",
+      "mv": 1298131.31,
+      "shares": 5586
+    },
+    {
+      "t": "US09073M1045",
+      "n": "Bio-Techne Corporation",
+      "weight": 1.0798920107989205,
+      "isin": "US09073M1045",
+      "sector": "HEALTH CARE",
+      "mv": 2137616.15,
+      "shares": 20526
+    },
+    {
+      "t": "US2358511028",
+      "n": "Danaher Corporation",
+      "weight": 1.1898810118988103,
+      "isin": "US2358511028",
+      "sector": "HEALTH CARE",
+      "mv": 2342431.75,
+      "shares": 7159
+    },
+    {
+      "t": "US28176E1082",
+      "n": "Edwards Lifesciences Corporation",
+      "weight": 1.2598740125987404,
+      "isin": "US28176E1082",
+      "sector": "HEALTH CARE",
+      "mv": 2479789.51,
+      "shares": 16537
+    },
+    {
+      "t": "US29261A1007",
+      "n": "Encompass Health Corporation",
+      "weight": 1.2098790120987903,
+      "isin": "US29261A1007",
+      "sector": "HEALTH CARE",
+      "mv": 2382914.55,
+      "shares": 12207
+    },
+    {
+      "t": "US36266G1076",
+      "n": "GE HealthCare Technologies Inc.",
+      "weight": 1.2998700129987004,
+      "isin": "US36266G1076",
+      "sector": "HEALTH CARE",
+      "mv": 2566805.74,
+      "shares": 21590
+    },
+    {
+      "t": "US45168D1046",
+      "n": "IDEXX Laboratories, Inc.",
+      "weight": 1.4298570142985705,
+      "isin": "US45168D1046",
+      "sector": "HEALTH CARE",
+      "mv": 2814382.19,
+      "shares": 2777
+    },
+    {
+      "t": "US45784P1012",
+      "n": "Insulet Corporation",
+      "weight": 1.0098990100989904,
+      "isin": "US45784P1012",
+      "sector": "HEALTH CARE",
+      "mv": 1984898.7,
+      "shares": 10081
+    },
+    {
+      "t": "US46120E6023",
+      "n": "Intuitive Surgical, Inc.",
+      "weight": 1.2598740125987404,
+      "isin": "US46120E6023",
+      "sector": "HEALTH CARE",
+      "mv": 2484196.45,
+      "shares": 4054
+    },
+    {
+      "t": "US58506Q1094",
+      "n": "Medpace Holdings, Inc.",
+      "weight": 1.0998900109989005,
+      "isin": "US58506Q1094",
+      "sector": "HEALTH CARE",
+      "mv": 2159846.81,
+      "shares": 2514
+    },
+    {
+      "t": "US58507V1070",
+      "n": "MEDLINE INC",
+      "weight": 1.1898810118988103,
+      "isin": "US58507V1070",
+      "sector": "HEALTH CARE",
+      "mv": 2336378.52,
+      "shares": 40632
+    },
+    {
+      "t": "US5926881054",
+      "n": "Mettler-Toledo International Inc.",
+      "weight": 1.3598640135986406,
+      "isin": "US5926881054",
+      "sector": "HEALTH CARE",
+      "mv": 2689682.72,
+      "shares": 1105
+    },
+    {
+      "t": "US64125C1099",
+      "n": "Neurocrine Biosciences, Inc.",
+      "weight": 1.1598840115988402,
+      "isin": "US64125C1099",
+      "sector": "HEALTH CARE",
+      "mv": 2276981.3,
+      "shares": 9552
+    },
+    {
+      "t": "US70975L1070",
+      "n": "Penumbra, Inc.",
+      "weight": 1.0798920107989205,
+      "isin": "US70975L1070",
+      "sector": "HEALTH CARE",
+      "mv": 2127947.33,
+      "shares": 4614
+    },
+    {
+      "t": "US7611521078",
+      "n": "ResMed Inc.",
+      "weight": 1.1298870112988701,
+      "isin": "US7611521078",
+      "sector": "HEALTH CARE",
+      "mv": 2225149.51,
+      "shares": 6510
+    },
+    {
+      "t": "US86627T1088",
+      "n": "Summit Therapeutics Inc.",
+      "weight": 1.2498750124987503,
+      "isin": "US86627T1088",
+      "sector": "HEALTH CARE",
+      "mv": 2462973.23,
+      "shares": 84450
+    },
+    {
+      "t": "US88023B1035",
+      "n": "Tempus AI, Inc.",
+      "weight": 0.9999000099990003,
+      "isin": "US88023B1035",
+      "sector": "HEALTH CARE",
+      "mv": 1968277.3,
+      "shares": 23007
+    },
+    {
+      "t": "US8835561023",
+      "n": "Thermo Fisher Scientific Inc.",
+      "weight": 1.2098790120987903,
+      "isin": "US8835561023",
+      "sector": "HEALTH CARE",
+      "mv": 2380764.74,
+      "shares": 2422
+    },
+    {
+      "t": "US9224751084",
+      "n": "Veeva Systems Inc.",
+      "weight": 1.0398960103989603,
+      "isin": "US9224751084",
+      "sector": "HEALTH CARE",
+      "mv": 2045183.83,
+      "shares": 5404
+    },
+    {
+      "t": "US9418481035",
+      "n": "Waters Corporation",
+      "weight": 1.2398760123987604,
+      "isin": "US9418481035",
+      "sector": "HEALTH CARE",
+      "mv": 2443324.75,
+      "shares": 3631
+    },
+    {
+      "t": "UTHR",
+      "n": "United Therapeutics Corporation",
+      "weight": 1.2298770122987703,
+      "isin": "US91307C1027",
+      "sector": "HEALTH CARE",
+      "mv": 2415230.08,
+      "shares": 3049
+    },
+    {
+      "t": "VRTX",
+      "n": "Vertex Pharmaceuticals Incorporated",
+      "weight": 1.0198980101989803,
+      "isin": "US92532F1003",
+      "sector": "HEALTH CARE",
+      "mv": 2013763.59,
+      "shares": 2722
+    },
+    {
+      "t": "VTRS",
+      "n": "Viatris Inc.",
+      "weight": 1.2898710128987105,
+      "isin": "US92556V1061",
+      "sector": "HEALTH CARE",
+      "mv": 2547358.41,
+      "shares": 88077
+    },
+    {
+      "t": "WST",
+      "n": "West Pharmaceutical Services, Inc.",
+      "weight": 1.1798820117988202,
+      "isin": "US9553061055",
+      "sector": "HEALTH CARE",
+      "mv": 2316866.96,
+      "shares": 4373
+    },
+    {
+      "t": "ZBH",
+      "n": "Zimmer Biomet Holdings, Inc.",
+      "weight": 1.1898810118988103,
+      "isin": "US98956P1021",
+      "sector": "HEALTH CARE",
+      "mv": 2354755.27,
+      "shares": 15160
+    },
+    {
+      "t": "ZTS",
+      "n": "Zoetis Inc.",
+      "weight": 1.1598840115988402,
+      "isin": "US98978V1035",
+      "sector": "HEALTH CARE",
+      "mv": 2279682.31,
+      "shares": 19611
+    }
+  ]
+}

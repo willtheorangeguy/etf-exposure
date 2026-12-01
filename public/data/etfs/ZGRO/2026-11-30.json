@@ -1,0 +1,83 @@
+{
+  "id": 9,
+  "as_of_date": "2026-11-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZGRO_20261130.xlsx",
+  "created_at": "2026-12-01T22:35:56.129Z",
+  "partial": false,
+  "content_hash": "b1640c191a865f1167fccc786df6fa935acf9e64f6a1d0c3bd0f8b9dd6d38965",
+  "holdings": [
+    {
+      "t": "CA05574G1090",
+      "n": "BMO S&P/TSX Capped Composite Index ETF",
+      "weight": 19.8,
+      "isin": "CA05574G1090",
+      "sector": "-",
+      "mv": 177343145.17,
+      "shares": 3783385
+    },
+    {
+      "t": "CA05575T1003",
+      "n": "BMO S&P 500 Index ETF",
+      "weight": 36.78,
+      "isin": "CA05575T1003",
+      "sector": "-",
+      "mv": 329469552.83,
+      "shares": 2864446
+    },
+    {
+      "t": "CA05576Y1088",
+      "n": "BMO MSCI Emerging Markets Index ETF",
+      "weight": 6.93,
+      "isin": "CA05576Y1088",
+      "sector": "-",
+      "mv": 62056739.26,
+      "shares": 2024621
+    },
+    {
+      "t": "CA05579E1097",
+      "n": "BMO MSCI EAFE Index ETF",
+      "weight": 13.01,
+      "isin": "CA05579E1097",
+      "sector": "-",
+      "mv": 116549358.42,
+      "shares": 3816213
+    },
+    {
+      "t": "CA05589W2067",
+      "n": "BMO S&P US Small Cap Index ETF",
+      "weight": 0.98,
+      "isin": "CA05589W2067",
+      "sector": "-",
+      "mv": 8814790.85,
+      "shares": 168922
+    },
+    {
+      "t": "CA05589X1050",
+      "n": "BMO S&P US Mid Cap Index ETF",
+      "weight": 2.01,
+      "isin": "CA05589X1050",
+      "sector": "-",
+      "mv": 17963660.3,
+      "shares": 323911
+    },
+    {
+      "t": "CA05590X1024",
+      "n": "BMO Discount Bond Index ETF",
+      "weight": 14.42,
+      "isin": "CA05590X1024",
+      "sector": "-",
+      "mv": 129214265.85,
+      "shares": 8607301
+    },
+    {
+      "t": "CA05592U1140",
+      "n": "BMO US Aggregate Bond Index ETF",
+      "weight": 6.07,
+      "isin": "CA05592U1140",
+      "sector": "-",
+      "mv": 54367838.58,
+      "shares": 1900988
+    }
+  ]
+}

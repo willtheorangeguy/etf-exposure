@@ -1,0 +1,555 @@
+{
+  "id": 8,
+  "as_of_date": "2026-11-30",
+  "source": "url",
+  "source_url": "https://www.blackrock.com/ca/investors/en/products/239848/ishares-sptsx-global-gold-index-etf/1464253357814.ajax?fileType=csv&fileName=XGD_holdings&dataType=fund",
+  "created_at": "2026-12-01T22:35:56.129Z",
+  "partial": false,
+  "content_hash": "48f7329c350399d2c08f7311b50a99153bbecc014253d8f188ad75188901b13d",
+  "holdings": [
+    {
+      "t": "AAUC",
+      "n": "ALLIED GOLD",
+      "weight": 0.3299340131973605,
+      "sector": "Materials",
+      "mv": 13792510.2,
+      "shares": 469133
+    },
+    {
+      "t": "ABX",
+      "n": "BARRICK MINING",
+      "weight": 8.878224355128973,
+      "sector": "Materials",
+      "mv": 372754133.3,
+      "shares": 7301746
+    },
+    {
+      "t": "AEM",
+      "n": "AGNICO EAGLE MINES",
+      "weight": 13.047390521895618,
+      "sector": "Materials",
+      "mv": 547557877.1,
+      "shares": 2248790
+    },
+    {
+      "t": "AGI",
+      "n": "ALAMOS GOLD CLASS A",
+      "weight": 1.7796440711857626,
+      "sector": "Materials",
+      "mv": 74666308.27,
+      "shares": 1857833
+    },
+    {
+      "t": "ALK",
+      "n": "ALKANE RESOURCES LTD",
+      "weight": 0.1999600079984003,
+      "sector": "Materials",
+      "mv": 8412583.86,
+      "shares": 5192953
+    },
+    {
+      "t": "ARIS",
+      "n": "ARIS MINING",
+      "weight": 0.4299140171965606,
+      "sector": "Materials",
+      "mv": 17919164.8,
+      "shares": 917990
+    },
+    {
+      "t": "AU",
+      "n": "ANGLOGOLD ASHANTI PLC",
+      "weight": 5.148970205958808,
+      "sector": "Materials",
+      "mv": 215967391.31,
+      "shares": 1907173
+    },
+    {
+      "t": "AUGO",
+      "n": "AURA MINERALS INC",
+      "weight": 0.3499300139972005,
+      "sector": "Materials",
+      "mv": 14630879.77,
+      "shares": 151673
+    },
+    {
+      "t": "BSX",
+      "n": "BELO SUN MINING CORP",
+      "weight": 0.02999400119976004,
+      "sector": "Materials",
+      "mv": 1248055.23,
+      "shares": 1862769
+    },
+    {
+      "t": "BTO",
+      "n": "B2GOLD",
+      "weight": 0.8898220355928813,
+      "sector": "Materials",
+      "mv": 37488655.02,
+      "shares": 5504942
+    },
+    {
+      "t": "CAD",
+      "n": "CAD CASH",
+      "weight": 0.02999400119976004,
+      "sector": "Cash and/or Derivatives",
+      "mv": 1170270.69,
+      "shares": 1170271
+    },
+    {
+      "t": "CDE",
+      "n": "COEUR MINING",
+      "weight": 1.9896020795840827,
+      "sector": "Materials",
+      "mv": 83468844.31,
+      "shares": 4560482
+    },
+    {
+      "t": "CG",
+      "n": "CENTERRA GOLD",
+      "weight": 0.5598880223955208,
+      "sector": "Materials",
+      "mv": 23675809.44,
+      "shares": 869156
+    },
+    {
+      "t": "CMCL",
+      "n": "CALEDONIA MINING PLC",
+      "weight": 0.039992001599680055,
+      "sector": "Materials",
+      "mv": 1632156.03,
+      "shares": 65906
+    },
+    {
+      "t": "CTGO",
+      "n": "CONTANGO SILVER AND GOLD INC",
+      "weight": 0.049990001999600076,
+      "sector": "Materials",
+      "mv": 1903124.11,
+      "shares": 133541
+    },
+    {
+      "t": "DC",
+      "n": "DAKOTA GOLD CORP",
+      "weight": 0.0699860027994401,
+      "sector": "Materials",
+      "mv": 3114320.78,
+      "shares": 552687
+    },
+    {
+      "t": "DPM",
+      "n": "DPM METALS",
+      "weight": 1.0797840431913617,
+      "sector": "Materials",
+      "mv": 45261719.1,
+      "shares": 971490
+    },
+    {
+      "t": "DRD",
+      "n": "DRDGOLD ADR REPRESENTING LTD",
+      "weight": 0.1399720055988802,
+      "sector": "Materials",
+      "mv": 5791275.92,
+      "shares": 189969
+    },
+    {
+      "t": "EDV",
+      "n": "ENDEAVOUR MINING",
+      "weight": 1.449710057988402,
+      "sector": "Materials",
+      "mv": 60899462.28,
+      "shares": 952596
+    },
+    {
+      "t": "ELD",
+      "n": "ELDORADO GOLD",
+      "weight": 1.1797640471905615,
+      "sector": "Materials",
+      "mv": 49538917.4,
+      "shares": 1160162
+    },
+    {
+      "t": "ELE",
+      "n": "ELEMENTAL ROYALTY CORP",
+      "weight": 0.08998200359928012,
+      "sector": "Materials",
+      "mv": 3737167.07,
+      "shares": 199522
+    },
+    {
+      "t": "EQX",
+      "n": "EQUINOX GOLD",
+      "weight": 1.6996600679864022,
+      "sector": "Materials",
+      "mv": 71486842.8,
+      "shares": 5180206
+    },
+    {
+      "t": "FF",
+      "n": "FIRST MINING GOLD",
+      "weight": 0.08998200359928012,
+      "sector": "Materials",
+      "mv": 3632055.7,
+      "shares": 6262165
+    },
+    {
+      "t": "FNV",
+      "n": "FRANCO NEVADA",
+      "weight": 7.54849030193961,
+      "sector": "Materials",
+      "mv": 316843160.96,
+      "shares": 855616
+    },
+    {
+      "t": "FVI",
+      "n": "FORTUNA MINING CORP",
+      "weight": 0.3699260147970405,
+      "sector": "Materials",
+      "mv": 15685372.56,
+      "shares": 1311486
+    },
+    {
+      "t": "FVL",
+      "n": "FREEGOLD",
+      "weight": 0.02999400119976004,
+      "sector": "Materials",
+      "mv": 1304701.68,
+      "shares": 1837608
+    },
+    {
+      "t": "GAU",
+      "n": "GALIANO GOLD INC",
+      "weight": 0.07998400319936011,
+      "sector": "Materials",
+      "mv": 3264795.78,
+      "shares": 1157729
+    },
+    {
+      "t": "GFI",
+      "n": "GOLD FIELDS ADR REPRESENTING",
+      "weight": 4.809038192361526,
+      "sector": "Materials",
+      "mv": 201648245.13,
+      "shares": 3970612
+    },
+    {
+      "t": "GMIN",
+      "n": "G MINING VENTURES CORP",
+      "weight": 1.1297740451909615,
+      "sector": "Materials",
+      "mv": 47307510.38,
+      "shares": 1023529
+    },
+    {
+      "t": "GROY",
+      "n": "GOLD ROYALTY",
+      "weight": 0.0699860027994401,
+      "sector": "Materials",
+      "mv": 3112987.61,
+      "shares": 811219
+    },
+    {
+      "t": "HMY",
+      "n": "HARMONY GOLD MINING ADR REPRESENTI",
+      "weight": 1.1597680463907216,
+      "sector": "Materials",
+      "mv": 48499163.03,
+      "shares": 2426661
+    },
+    {
+      "t": "HYMC",
+      "n": "HYCROFT MINING HOLDING CORP CLASS",
+      "weight": 0.1399720055988802,
+      "sector": "Materials",
+      "mv": 5695052.68,
+      "shares": 239627
+    },
+    {
+      "t": "IAU",
+      "n": "I GOLD CORP",
+      "weight": 0.12997400519896019,
+      "sector": "Materials",
+      "mv": 5573064.75,
+      "shares": 3377615
+    },
+    {
+      "t": "IMG",
+      "n": "IAMGOLD CORP",
+      "weight": 1.489702059588082,
+      "sector": "Materials",
+      "mv": 62630210.4,
+      "shares": 2550090
+    },
+    {
+      "t": "ITH",
+      "n": "INTERNATIONAL TOWER HILL MINES LTD",
+      "weight": 0.02999400119976004,
+      "sector": "Materials",
+      "mv": 1178575.32,
+      "shares": 577733
+    },
+    {
+      "t": "ITRG",
+      "n": "INTEGRA RESOURCES CORP",
+      "weight": 0.049990001999600076,
+      "sector": "Materials",
+      "mv": 2014272.57,
+      "shares": 905121
+    },
+    {
+      "t": "K",
+      "n": "KINROSS GOLD",
+      "weight": 3.489302139572085,
+      "sector": "Materials",
+      "mv": 146563437.85,
+      "shares": 5262601
+    },
+    {
+      "t": "KNT",
+      "n": "K92 MINING",
+      "weight": 0.6398720255948809,
+      "sector": "Materials",
+      "mv": 26920273.38,
+      "shares": 1086371
+    },
+    {
+      "t": "LGD",
+      "n": "LIBERTY GOLD CORP",
+      "weight": 0.10997800439912016,
+      "sector": "Materials",
+      "mv": 4434038.76,
+      "shares": 2422972
+    },
+    {
+      "t": "LUG",
+      "n": "LUNDIN GOLD",
+      "weight": 1.0097980403919213,
+      "sector": "Materials",
+      "mv": 42205406.21,
+      "shares": 449999
+    },
+    {
+      "t": "MAU",
+      "n": "MONTAGE GOLD",
+      "weight": 0.47990401919616066,
+      "sector": "Materials",
+      "mv": 20219308.68,
+      "shares": 1391556
+    },
+    {
+      "t": "MSA",
+      "n": "MINEROS",
+      "weight": 0.07998400319936011,
+      "sector": "Materials",
+      "mv": 3329091.54,
+      "shares": 450486
+    },
+    {
+      "t": "MUX",
+      "n": "MCEWEN INC",
+      "weight": 0.07998400319936011,
+      "sector": "Materials",
+      "mv": 3241581.18,
+      "shares": 233778
+    },
+    {
+      "t": "NEM",
+      "n": "NEWMONT",
+      "weight": 16.776644671065785,
+      "sector": "Materials",
+      "mv": 703927686.9,
+      "shares": 4674570
+    },
+    {
+      "t": "NFGC",
+      "n": "NEW FOUND GOLD",
+      "weight": 0.05998800239952008,
+      "sector": "Materials",
+      "mv": 2480309.93,
+      "shares": 1259911
+    },
+    {
+      "t": "NG",
+      "n": "NOVAGOLD RESOURCES INC",
+      "weight": 0.22995400919816034,
+      "sector": "Materials",
+      "mv": 9717815.25,
+      "shares": 1359135
+    },
+    {
+      "t": "OGC",
+      "n": "OCEANAGOLD CORPORATION CORP",
+      "weight": 0.8898220355928813,
+      "sector": "Materials",
+      "mv": 37179623.28,
+      "shares": 985674
+    },
+    {
+      "t": "OGG",
+      "n": "OSISKO GOLD GROUP INC",
+      "weight": 0.0699860027994401,
+      "sector": "Materials",
+      "mv": 2861982.56,
+      "shares": 955346
+    },
+    {
+      "t": "OR",
+      "n": "OR ROYALTIES INC",
+      "weight": 0.9798040391921613,
+      "sector": "Materials",
+      "mv": 41049921.48,
+      "shares": 825788
+    },
+    {
+      "t": "ORE",
+      "n": "OREZONE GOLD",
+      "weight": 0.11997600479904016,
+      "sector": "Materials",
+      "mv": 5044262.97,
+      "shares": 2128381
+    },
+    {
+      "t": "PAAS",
+      "n": "PAN AMERICAN SILVER",
+      "weight": 2.209558088382323,
+      "sector": "Materials",
+      "mv": 92550955.58,
+      "shares": 1850279
+    },
+    {
+      "t": "PPTA",
+      "n": "PERPETUA RESOURCES",
+      "weight": 0.2099580083983203,
+      "sector": "Materials",
+      "mv": 8904301.56,
+      "shares": 371322
+    },
+    {
+      "t": "RGLD",
+      "n": "ROYAL GOLD",
+      "weight": 3.2293541291741645,
+      "sector": "Materials",
+      "mv": 135372623.39,
+      "shares": 375852
+    },
+    {
+      "t": "RIO",
+      "n": "RIO2 LTD",
+      "weight": 0.12997400519896019,
+      "sector": "Materials",
+      "mv": 5513223.92,
+      "shares": 2259518
+    },
+    {
+      "t": "SA",
+      "n": "SEABRIDGE GOLD",
+      "weight": 0.2899420115976804,
+      "sector": "Materials",
+      "mv": 12084088.5,
+      "shares": 401462
+    },
+    {
+      "t": "SGD",
+      "n": "SNOWLINE GOLD",
+      "weight": 0.17996400719856023,
+      "sector": "Materials",
+      "mv": 7665223.84,
+      "shares": 623696
+    },
+    {
+      "t": "SKE",
+      "n": "SKEENA RESOURCES",
+      "weight": 0.5398920215956808,
+      "sector": "Materials",
+      "mv": 22670184.6,
+      "shares": 551586
+    },
+    {
+      "t": "SSRM",
+      "n": "SSR MINING",
+      "weight": 0.7498500299940011,
+      "sector": "Materials",
+      "mv": 31664421.6,
+      "shares": 903665
+    },
+    {
+      "t": "SXGC",
+      "n": "SOUTHERN CROSS GOLD CONSOLIDATED L",
+      "weight": 0.16996600679864024,
+      "sector": "Materials",
+      "mv": 6924585.36,
+      "shares": 943404
+    },
+    {
+      "t": "TFPM",
+      "n": "TRIPLE FLAG PRECIOUS METALS",
+      "weight": 0.31993601279744044,
+      "sector": "Materials",
+      "mv": 13462883.28,
+      "shares": 312219
+    },
+    {
+      "t": "TLG",
+      "n": "TROILUS MINING CORP",
+      "weight": 0.07998400319936011,
+      "sector": "Materials",
+      "mv": 3217451.7,
+      "shares": 2456070
+    },
+    {
+      "t": "TRX",
+      "n": "TRX GOLD CORP",
+      "weight": 0.039992001599680055,
+      "sector": "Materials",
+      "mv": 1702005.18,
+      "shares": 1492987
+    },
+    {
+      "t": "TXR",
+      "n": "TOREX RESOURCES",
+      "weight": 0.669866026794641,
+      "sector": "Materials",
+      "mv": 28296183.96,
+      "shares": 411521
+    },
+    {
+      "t": "USD",
+      "n": "USD CASH",
+      "weight": 0.1999600079984003,
+      "sector": "Cash and/or Derivatives",
+      "mv": 8287113.43,
+      "shares": 5809199
+    },
+    {
+      "t": "VGZ",
+      "n": "VISTA GOLD CORP",
+      "weight": 0.049990001999600076,
+      "sector": "Materials",
+      "mv": 2203696.92,
+      "shares": 653916
+    },
+    {
+      "t": "VOXR",
+      "n": "VOX ROYALTY CORP",
+      "weight": 0.039992001599680055,
+      "sector": "Materials",
+      "mv": 1742963.04,
+      "shares": 285264
+    },
+    {
+      "t": "WDO",
+      "n": "WESDOME GOLD MINES LTD",
+      "weight": 0.40991801639672054,
+      "sector": "Materials",
+      "mv": 17241760.8,
+      "shares": 653097
+    },
+    {
+      "t": "WPM",
+      "n": "WHEATON PRECIOUS METALS",
+      "weight": 8.878224355128973,
+      "sector": "Materials",
+      "mv": 372774965.64,
+      "shares": 2014782
+    }
+  ]
+}

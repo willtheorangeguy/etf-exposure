@@ -1,0 +1,435 @@
+{
+  "id": 8,
+  "as_of_date": "2026-11-30",
+  "source": "url",
+  "source_url": "https://www.blackrock.com/ca/investors/en/products/239574/ishares-jantzi-social-index-etf/1464253357814.ajax?fileType=csv&fileName=XEN_holdings&dataType=fund",
+  "created_at": "2026-12-01T22:35:56.129Z",
+  "partial": false,
+  "content_hash": "7127c3fbd1c7cbe0587af3503da95cc7fb95ffe89b4a99d47e96f2e7e3a9252e",
+  "holdings": [
+    {
+      "t": "ABX",
+      "n": "BARRICK MINING",
+      "weight": 2.6399999999999992,
+      "sector": "Materials",
+      "mv": 4622118.05,
+      "shares": 90541
+    },
+    {
+      "t": "AEM",
+      "n": "AGNICO EAGLE MINES",
+      "weight": 3.8299999999999987,
+      "sector": "Materials",
+      "mv": 6703766.68,
+      "shares": 27532
+    },
+    {
+      "t": "ATD",
+      "n": "ALIMENTATION COUCHE TARD INC",
+      "weight": 1.9999999999999993,
+      "sector": "Consumer Staples",
+      "mv": 3496621.48,
+      "shares": 41498
+    },
+    {
+      "t": "BEPC",
+      "n": "BROOKFIELD RENEWABLE SUBORDINATE V",
+      "weight": 0.2099999999999999,
+      "sector": "Utilities",
+      "mv": 363695.35,
+      "shares": 7681
+    },
+    {
+      "t": "BMO",
+      "n": "BANK OF MONTREAL",
+      "weight": 4.829999999999998,
+      "sector": "Financials",
+      "mv": 8467731.92,
+      "shares": 37288
+    },
+    {
+      "t": "BN",
+      "n": "BROOKFIELD CLASS A",
+      "weight": 3.5199999999999987,
+      "sector": "Financials",
+      "mv": 6172328.36,
+      "shares": 103268
+    },
+    {
+      "t": "BNS",
+      "n": "BANK OF NOVA SCOTIA",
+      "weight": 4.519999999999998,
+      "sector": "Financials",
+      "mv": 7924702.17,
+      "shares": 65553
+    },
+    {
+      "t": "CAD",
+      "n": "CAD CASH",
+      "weight": 0.08999999999999997,
+      "sector": "Cash and/or Derivatives",
+      "mv": 163545.05,
+      "shares": 163545
+    },
+    {
+      "t": "CCO",
+      "n": "CAMECO",
+      "weight": 1.2099999999999995,
+      "sector": "Energy",
+      "mv": 2119615.08,
+      "shares": 22506
+    },
+    {
+      "t": "CIGI",
+      "n": "COLLIERS INTERNATIONAL GROUP SUBOR",
+      "weight": 0.18999999999999995,
+      "sector": "Real Estate",
+      "mv": 333542.79,
+      "shares": 2443
+    },
+    {
+      "t": "CLS",
+      "n": "CELESTICA",
+      "weight": 1.1999999999999995,
+      "sector": "Information Technology",
+      "mv": 2095966.01,
+      "shares": 6641
+    },
+    {
+      "t": "CM",
+      "n": "CANADIAN IMPERIAL BANK OF COMMERCE",
+      "weight": 4.099999999999998,
+      "sector": "Financials",
+      "mv": 7182191.5,
+      "shares": 48235
+    },
+    {
+      "t": "CNQ",
+      "n": "CANADIAN NATURAL RESOURCES LTD",
+      "weight": 4.239999999999998,
+      "sector": "Energy",
+      "mv": 7430112.28,
+      "shares": 110633
+    },
+    {
+      "t": "CNR",
+      "n": "CANADIAN NATIONAL RAILWAY",
+      "weight": 3.1799999999999993,
+      "sector": "Industrials",
+      "mv": 5572405.04,
+      "shares": 30746
+    },
+    {
+      "t": "CP",
+      "n": "CANADIAN PACIFIC KANSAS CITY",
+      "weight": 3.7299999999999986,
+      "sector": "Industrials",
+      "mv": 6530242.3,
+      "shares": 48934
+    },
+    {
+      "t": "DOL",
+      "n": "DOLLARAMA",
+      "weight": 1.8699999999999994,
+      "sector": "Consumer Discretionary",
+      "mv": 3280488.39,
+      "shares": 14811
+    },
+    {
+      "t": "EFN",
+      "n": "ELEMENT FLEET MANAGEMENT",
+      "weight": 0.24999999999999992,
+      "sector": "Industrials",
+      "mv": 438188.31,
+      "shares": 21833
+    },
+    {
+      "t": "EMA",
+      "n": "EMERA INC",
+      "weight": 0.6999999999999997,
+      "sector": "Utilities",
+      "mv": 1222036.76,
+      "shares": 16754
+    },
+    {
+      "t": "ENB",
+      "n": "ENBRIDGE",
+      "weight": 4.799999999999998,
+      "sector": "Energy",
+      "mv": 8411423.44,
+      "shares": 123752
+    },
+    {
+      "t": "FNV",
+      "n": "FRANCO NEVADA",
+      "weight": 2.1999999999999993,
+      "sector": "Materials",
+      "mv": 3853075.55,
+      "shares": 10405
+    },
+    {
+      "t": "FSV",
+      "n": "FIRSTSERVICE SUBORDINATE VOTING",
+      "weight": 0.28999999999999987,
+      "sector": "Real Estate",
+      "mv": 515312.6,
+      "shares": 2255
+    },
+    {
+      "t": "FTS",
+      "n": "FORTIS",
+      "weight": 1.3399999999999996,
+      "sector": "Utilities",
+      "mv": 2347492.98,
+      "shares": 27993
+    },
+    {
+      "t": "GIB.A",
+      "n": "CGI INC CLASS A",
+      "weight": 0.6999999999999997,
+      "sector": "Information Technology",
+      "mv": 1227942.24,
+      "shares": 10416
+    },
+    {
+      "t": "GIL",
+      "n": "GILDAN ACTIVEWEAR",
+      "weight": 0.28999999999999987,
+      "sector": "Consumer Discretionary",
+      "mv": 502748.37,
+      "shares": 9783
+    },
+    {
+      "t": "H",
+      "n": "HYDRO ONE",
+      "weight": 0.5599999999999998,
+      "sector": "Utilities",
+      "mv": 985994.24,
+      "shares": 17507
+    },
+    {
+      "t": "IMG",
+      "n": "IAMGOLD CORP",
+      "weight": 0.4299999999999998,
+      "sector": "Materials",
+      "mv": 746722.24,
+      "shares": 30404
+    },
+    {
+      "t": "K",
+      "n": "KINROSS GOLD",
+      "weight": 1.0399999999999996,
+      "sector": "Materials",
+      "mv": 1818075.85,
+      "shares": 65281
+    },
+    {
+      "t": "L",
+      "n": "LOBLAW COMPANIES LTD",
+      "weight": 1.1799999999999995,
+      "sector": "Consumer Staples",
+      "mv": 2066900.2,
+      "shares": 29140
+    },
+    {
+      "t": "LUN",
+      "n": "LUNDIN MINING",
+      "weight": 0.5499999999999998,
+      "sector": "Materials",
+      "mv": 960649.8,
+      "shares": 38940
+    },
+    {
+      "t": "MFC",
+      "n": "MANULIFE FINANCIAL",
+      "weight": 3.029999999999999,
+      "sector": "Financials",
+      "mv": 5299390.11,
+      "shares": 87319
+    },
+    {
+      "t": "NA",
+      "n": "NATIONAL BANK OF CANADA",
+      "weight": 2.369999999999999,
+      "sector": "Financials",
+      "mv": 4145643.88,
+      "shares": 20578
+    },
+    {
+      "t": "NTR",
+      "n": "NUTRIEN LTD",
+      "weight": 1.3799999999999994,
+      "sector": "Materials",
+      "mv": 2421371.85,
+      "shares": 25131
+    },
+    {
+      "t": "OR",
+      "n": "OR ROYALTIES INC",
+      "weight": 0.2799999999999999,
+      "sector": "Materials",
+      "mv": 486114.09,
+      "shares": 9779
+    },
+    {
+      "t": "PAAS",
+      "n": "PAN AMERICAN SILVER",
+      "weight": 0.6499999999999998,
+      "sector": "Materials",
+      "mv": 1131952.6,
+      "shares": 22630
+    },
+    {
+      "t": "PPL",
+      "n": "PEMBINA PIPELINE",
+      "weight": 1.3099999999999996,
+      "sector": "Energy",
+      "mv": 2289085.22,
+      "shares": 32069
+    },
+    {
+      "t": "PSK",
+      "n": "PRAIRIESKY ROYALTY",
+      "weight": 0.2599999999999999,
+      "sector": "Energy",
+      "mv": 450225.9,
+      "shares": 12882
+    },
+    {
+      "t": "QSR",
+      "n": "RESTAURANTS BRANDS INTERNATIONAL",
+      "weight": 1.0799999999999996,
+      "sector": "Consumer Discretionary",
+      "mv": 1890317.44,
+      "shares": 17336
+    },
+    {
+      "t": "RBCFT",
+      "n": "CASH COLLATERAL CAD RBCFT",
+      "weight": 0.009999999999999997,
+      "sector": "Cash and/or Derivatives",
+      "mv": 25000,
+      "shares": 25000
+    },
+    {
+      "t": "RCI.B",
+      "n": "ROGERS COMMUNICATIONS NON-VOTING I",
+      "weight": 0.5899999999999997,
+      "sector": "Communication",
+      "mv": 1035200.25,
+      "shares": 20601
+    },
+    {
+      "t": "RY",
+      "n": "ROYAL BANK OF CANADA",
+      "weight": 9.649999999999997,
+      "sector": "Financials",
+      "mv": 16909120.8,
+      "shares": 62920
+    },
+    {
+      "t": "SHOP",
+      "n": "SHOPIFY SUBORDINATE VOTING CLASS A",
+      "weight": 7.529999999999998,
+      "sector": "Information Technology",
+      "mv": 13197242.52,
+      "shares": 67326
+    },
+    {
+      "t": "SLF",
+      "n": "SUN LIFE FINANCIAL INC",
+      "weight": 1.7099999999999993,
+      "sector": "Financials",
+      "mv": 2999757.61,
+      "shares": 29563
+    },
+    {
+      "t": "STN",
+      "n": "STANTEC",
+      "weight": 0.40999999999999986,
+      "sector": "Industrials",
+      "mv": 725887.84,
+      "shares": 5968
+    },
+    {
+      "t": "SU",
+      "n": "SUNCOR ENERGY",
+      "weight": 3.4399999999999986,
+      "sector": "Energy",
+      "mv": 6031736.96,
+      "shares": 64004
+    },
+    {
+      "t": "T",
+      "n": "TELUS",
+      "weight": 0.24999999999999992,
+      "sector": "Communication",
+      "mv": 432434.08,
+      "shares": 28676
+    },
+    {
+      "t": "TECK.B",
+      "n": "TECK RESOURCES SUBORDINATE VOTING",
+      "weight": 1.1199999999999997,
+      "sector": "Materials",
+      "mv": 1960662.88,
+      "shares": 25034
+    },
+    {
+      "t": "TFPM",
+      "n": "TRIPLE FLAG PRECIOUS METALS",
+      "weight": 0.08999999999999997,
+      "sector": "Materials",
+      "mv": 161441.28,
+      "shares": 3744
+    },
+    {
+      "t": "TRI",
+      "n": "THOMSON REUTERS CORP",
+      "weight": 0.6399999999999998,
+      "sector": "Industrials",
+      "mv": 1114172.67,
+      "shares": 7241
+    },
+    {
+      "t": "TRP",
+      "n": "TC ENERGY",
+      "weight": 2.999999999999999,
+      "sector": "Energy",
+      "mv": 5253568,
+      "shares": 57104
+    },
+    {
+      "t": "USD",
+      "n": "USD CASH",
+      "weight": 0.03999999999999999,
+      "sector": "Cash and/or Derivatives",
+      "mv": 65323.04,
+      "shares": 45791
+    },
+    {
+      "t": "WCN",
+      "n": "WASTE CONNECTIONS",
+      "weight": 2.099999999999999,
+      "sector": "Industrials",
+      "mv": 3677097.6,
+      "shares": 14016
+    },
+    {
+      "t": "WPM",
+      "n": "WHEATON PRECIOUS METALS",
+      "weight": 2.559999999999999,
+      "sector": "Materials",
+      "mv": 4488215.16,
+      "shares": 24258
+    },
+    {
+      "t": "WSP",
+      "n": "WSP GLOBAL",
+      "weight": 0.8099999999999998,
+      "sector": "Industrials",
+      "mv": 1417310.9,
+      "shares": 7438
+    }
+  ]
+}

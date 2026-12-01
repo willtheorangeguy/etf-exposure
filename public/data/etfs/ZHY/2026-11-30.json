@@ -1,0 +1,40 @@
+{
+  "id": 9,
+  "as_of_date": "2026-11-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZHY_20261130.xlsx",
+  "created_at": "2026-12-01T22:35:56.129Z",
+  "partial": false,
+  "content_hash": "fec14b58ebaaac01881c1971026200ccd184f162584b399ee26cc3b1fd2ff4d2",
+  "holdings": [
+    {
+      "t": "CA05584J1012",
+      "n": "BMO High Yield US Corporate Bond Index ETF",
+      "weight": 102.5,
+      "isin": "CA05584J1012",
+      "sector": "-",
+      "mv": 1525104967.77
+    },
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -2.54,
+      "sector": "-",
+      "mv": -37799584.3
+    },
+    {
+      "t": "CEVA HOLDINGS LLC",
+      "n": "CEVA HOLDINGS LLC",
+      "weight": 0.01,
+      "sector": "-",
+      "mv": 169100.33
+    },
+    {
+      "t": "CEVA HOLDINGS LLC A 2 PFD",
+      "n": "CEVA HOLDINGS LLC A 2 PFD",
+      "weight": 0.02,
+      "sector": "-",
+      "mv": 366046.86
+    }
+  ]
+}

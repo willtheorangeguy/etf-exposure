@@ -1,0 +1,291 @@
+{
+  "id": 8,
+  "as_of_date": "2026-11-30",
+  "source": "url",
+  "source_url": "https://www.blackrock.com/ca/investors/en/products/239497/ishares-canadian-growth-index-etf/1464253357814.ajax?fileType=csv&fileName=XCG_holdings&dataType=fund",
+  "created_at": "2026-12-01T22:35:56.129Z",
+  "partial": false,
+  "content_hash": "06568303cae9eb886faa83cee48734cacf5ab4b8e977cd25f10cea962b00ac88",
+  "holdings": [
+    {
+      "t": "ABX",
+      "n": "BARRICK MINING",
+      "weight": 6.589341065893412,
+      "sector": "Materials",
+      "mv": 8766254.95,
+      "shares": 171719
+    },
+    {
+      "t": "AEM",
+      "n": "AGNICO EAGLE MINES",
+      "weight": 9.409059094090592,
+      "sector": "Materials",
+      "mv": 12521473.25,
+      "shares": 51425
+    },
+    {
+      "t": "BBD.A",
+      "n": "BOMBARDIER CLASS A",
+      "weight": 0.03999600039996001,
+      "sector": "Industrials",
+      "mv": 59176.1,
+      "shares": 178
+    },
+    {
+      "t": "BBD.B",
+      "n": "BOMBARDIER CLASS B",
+      "weight": 2.239776022397761,
+      "sector": "Industrials",
+      "mv": 2982575.28,
+      "shares": 9091
+    },
+    {
+      "t": "CAD",
+      "n": "CAD CASH",
+      "weight": 0.05999400059994001,
+      "sector": "Cash and/or Derivatives",
+      "mv": 76071.2,
+      "shares": 76071
+    },
+    {
+      "t": "CAE",
+      "n": "CAE",
+      "weight": 1.0098990100989904,
+      "sector": "Industrials",
+      "mv": 1343913.57,
+      "shares": 33489
+    },
+    {
+      "t": "CCL.B",
+      "n": "CCL INDUSTRIES CLASS B",
+      "weight": 1.1398860113988603,
+      "sector": "Materials",
+      "mv": 1517358.15,
+      "shares": 14597
+    },
+    {
+      "t": "CCO",
+      "n": "CAMECO",
+      "weight": 3.2196780321967813,
+      "sector": "Energy",
+      "mv": 4279633.38,
+      "shares": 45441
+    },
+    {
+      "t": "CLS",
+      "n": "CELESTICA",
+      "weight": 3.119688031196881,
+      "sector": "Information Technology",
+      "mv": 4153743.21,
+      "shares": 13161
+    },
+    {
+      "t": "CP",
+      "n": "CANADIAN PACIFIC KANSAS CITY",
+      "weight": 9.189081091890813,
+      "sector": "Industrials",
+      "mv": 12229891.8,
+      "shares": 91644
+    },
+    {
+      "t": "CSU",
+      "n": "CONSTELLATION SOFTWARE",
+      "weight": 5.199480051994802,
+      "sector": "Information Technology",
+      "mv": 6914587.68,
+      "shares": 2214
+    },
+    {
+      "t": "DOL",
+      "n": "DOLLARAMA",
+      "weight": 4.679532046795321,
+      "sector": "Consumer Discretionary",
+      "mv": 6227191.35,
+      "shares": 28115
+    },
+    {
+      "t": "FM",
+      "n": "FIRST QUANTUM MINERALS",
+      "weight": 1.4598540145985404,
+      "sector": "Materials",
+      "mv": 1942120.8,
+      "shares": 70520
+    },
+    {
+      "t": "FNV",
+      "n": "FRANCO NEVADA",
+      "weight": 5.5994400559944015,
+      "sector": "Materials",
+      "mv": 7452488.75,
+      "shares": 20125
+    },
+    {
+      "t": "GFL",
+      "n": "GFL ENVIRONMENTAL SUBORDINATE VOTI",
+      "weight": 1.5698430156984304,
+      "sector": "Industrials",
+      "mv": 2093537.61,
+      "shares": 34371
+    },
+    {
+      "t": "GIB.A",
+      "n": "CGI INC CLASS A",
+      "weight": 1.6898310168983104,
+      "sector": "Information Technology",
+      "mv": 2250755.88,
+      "shares": 19092
+    },
+    {
+      "t": "GIL",
+      "n": "GILDAN ACTIVEWEAR",
+      "weight": 0.7499250074992503,
+      "sector": "Consumer Discretionary",
+      "mv": 991981.17,
+      "shares": 19303
+    },
+    {
+      "t": "IVN",
+      "n": "IVANHOE MINES CLASS A",
+      "weight": 0.4099590040995901,
+      "sector": "Materials",
+      "mv": 546606.45,
+      "shares": 81705
+    },
+    {
+      "t": "K",
+      "n": "KINROSS GOLD",
+      "weight": 2.5897410258974105,
+      "sector": "Materials",
+      "mv": 3446855.25,
+      "shares": 123765
+    },
+    {
+      "t": "LUG",
+      "n": "LUNDIN GOLD",
+      "weight": 0.7499250074992503,
+      "sector": "Materials",
+      "mv": 996331.17,
+      "shares": 10623
+    },
+    {
+      "t": "LUN",
+      "n": "LUNDIN MINING",
+      "weight": 1.3098690130986905,
+      "sector": "Materials",
+      "mv": 1736743.33,
+      "shares": 70399
+    },
+    {
+      "t": "MRU",
+      "n": "METRO",
+      "weight": 1.5698430156984304,
+      "sector": "Consumer Staples",
+      "mv": 2082923.37,
+      "shares": 21813
+    },
+    {
+      "t": "PAAS",
+      "n": "PAN AMERICAN SILVER",
+      "weight": 1.6298370162983704,
+      "sector": "Materials",
+      "mv": 2174319.38,
+      "shares": 43469
+    },
+    {
+      "t": "QSR",
+      "n": "RESTAURANTS BRANDS INTERNATIONAL",
+      "weight": 2.9897010298970113,
+      "sector": "Consumer Discretionary",
+      "mv": 3973417.6,
+      "shares": 36440
+    },
+    {
+      "t": "SHOP",
+      "n": "SHOPIFY SUBORDINATE VOTING CLASS A",
+      "weight": 10.488951104889514,
+      "sector": "Information Technology",
+      "mv": 13958584.2,
+      "shares": 71210
+    },
+    {
+      "t": "STN",
+      "n": "STANTEC",
+      "weight": 1.0698930106989304,
+      "sector": "Industrials",
+      "mv": 1424652.19,
+      "shares": 11713
+    },
+    {
+      "t": "TFII",
+      "n": "TFI INTERNATIONAL",
+      "weight": 0.8099190080991903,
+      "sector": "Industrials",
+      "mv": 1079423.44,
+      "shares": 8056
+    },
+    {
+      "t": "TIH",
+      "n": "TOROMONT INDUSTRIES LTD",
+      "weight": 1.2698730126987303,
+      "sector": "Industrials",
+      "mv": 1686183.3,
+      "shares": 8529
+    },
+    {
+      "t": "TRI",
+      "n": "THOMSON REUTERS CORP",
+      "weight": 1.5198480151984806,
+      "sector": "Industrials",
+      "mv": 2028314.34,
+      "shares": 13182
+    },
+    {
+      "t": "USD",
+      "n": "USD CASH",
+      "weight": 0.08999100089991002,
+      "sector": "Cash and/or Derivatives",
+      "mv": 118078.33,
+      "shares": 82772
+    },
+    {
+      "t": "WCN",
+      "n": "WASTE CONNECTIONS",
+      "weight": 5.169483051694831,
+      "sector": "Industrials",
+      "mv": 6885900.45,
+      "shares": 26247
+    },
+    {
+      "t": "WN",
+      "n": "GEORGE WESTON",
+      "weight": 1.4098590140985903,
+      "sector": "Consumer Staples",
+      "mv": 1876042.74,
+      "shares": 15999
+    },
+    {
+      "t": "WPM",
+      "n": "WHEATON PRECIOUS METALS",
+      "weight": 6.589341065893412,
+      "sector": "Materials",
+      "mv": 8767357.72,
+      "shares": 47386
+    },
+    {
+      "t": "WSP",
+      "n": "WSP GLOBAL",
+      "weight": 2.019798020197981,
+      "sector": "Industrials",
+      "mv": 2681800.7,
+      "shares": 14074
+    },
+    {
+      "t": "X",
+      "n": "TMX GROUP LTD",
+      "weight": 1.3498650134986505,
+      "sector": "Financials",
+      "mv": 1802718.24,
+      "shares": 28724
+    }
+  ]
+}

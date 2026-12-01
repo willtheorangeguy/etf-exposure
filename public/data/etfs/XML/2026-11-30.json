@@ -1,0 +1,2411 @@
+{
+  "id": 8,
+  "as_of_date": "2026-11-30",
+  "source": "url",
+  "source_url": "https://www.blackrock.com/ca/investors/en/products/283151/fund/1464253357814.ajax?fileType=csv&fileName=XML_holdings&dataType=fund",
+  "created_at": "2026-12-01T22:35:56.129Z",
+  "partial": false,
+  "content_hash": "7ff648cf6165852169aa535de118708c939a15b8f27475f2d97e8725f7099041",
+  "holdings": [
+    {
+      "t": "1",
+      "n": "CK HUTCHISON HOLDINGS",
+      "weight": 0.06,
+      "sector": "Industrials",
+      "mv": 31312.16,
+      "shares": 400500
+    },
+    {
+      "t": "1038",
+      "n": "CHEUNG KONG INFRASTRUCTURE HOLDING",
+      "weight": 0.51,
+      "sector": "Utilities",
+      "mv": 267526.1,
+      "shares": 3229500
+    },
+    {
+      "t": "1308",
+      "n": "SITC INTERNATIONAL HOLDINGS LTD",
+      "weight": 0.07,
+      "sector": "Industrials",
+      "mv": 37926.09,
+      "shares": 762000
+    },
+    {
+      "t": "1605",
+      "n": "INPEX",
+      "weight": 0.3,
+      "sector": "Energy",
+      "mv": 155832.88,
+      "shares": 783500
+    },
+    {
+      "t": "1802",
+      "n": "OBAYASHI",
+      "weight": 0.15,
+      "sector": "Industrials",
+      "mv": 76658.13,
+      "shares": 383400
+    },
+    {
+      "t": "19",
+      "n": "SWIRE PACIFIC LTD A",
+      "weight": 0.38,
+      "sector": "Industrials",
+      "mv": 198620.62,
+      "shares": 1559500
+    },
+    {
+      "t": "1925",
+      "n": "DAIWA HOUSE INDUSTRY",
+      "weight": 0.35,
+      "sector": "Real Estate",
+      "mv": 181207.06,
+      "shares": 1336900
+    },
+    {
+      "t": "2",
+      "n": "CLP HOLDINGS",
+      "weight": 1.02,
+      "sector": "Utilities",
+      "mv": 531105.69,
+      "shares": 5664500
+    },
+    {
+      "t": "2388",
+      "n": "BOC HONG KONG HOLDINGS LTD",
+      "weight": 0.88,
+      "sector": "Financials",
+      "mv": 455716.27,
+      "shares": 8307000
+    },
+    {
+      "t": "2502",
+      "n": "ASAHI GROUP HOLDINGS",
+      "weight": 0.23,
+      "sector": "Consumer Staples",
+      "mv": 121374.94,
+      "shares": 1184600
+    },
+    {
+      "t": "2503",
+      "n": "KIRIN HOLDINGS",
+      "weight": 0.32,
+      "sector": "Consumer Staples",
+      "mv": 168233.99,
+      "shares": 926800
+    },
+    {
+      "t": "2587",
+      "n": "SUNTORY BEVERAGE & FOOD LTD",
+      "weight": 0.39,
+      "sector": "Consumer Staples",
+      "mv": 200404.09,
+      "shares": 659700
+    },
+    {
+      "t": "2801",
+      "n": "KIKKOMAN CORP",
+      "weight": 0.2,
+      "sector": "Consumer Staples",
+      "mv": 102032.32,
+      "shares": 979300
+    },
+    {
+      "t": "2914",
+      "n": "JAPAN TOBACCO",
+      "weight": 0.62,
+      "sector": "Consumer Staples",
+      "mv": 324082.46,
+      "shares": 919200
+    },
+    {
+      "t": "3",
+      "n": "HONG KONG AND CHINA GAS LTD",
+      "weight": 0.49,
+      "sector": "Utilities",
+      "mv": 254090.26,
+      "shares": 29300799
+    },
+    {
+      "t": "3382",
+      "n": "SEVEN & I HOLDINGS",
+      "weight": 0.32,
+      "sector": "Consumer Staples",
+      "mv": 168337.98,
+      "shares": 1326100
+    },
+    {
+      "t": "4151",
+      "n": "KYOWA KIRIN LTD",
+      "weight": 0.28,
+      "sector": "Health Care",
+      "mv": 147679.86,
+      "shares": 943900
+    },
+    {
+      "t": "4307",
+      "n": "NOMURA RESEARCH INSTITUTE",
+      "weight": 0.47,
+      "sector": "Information Technology",
+      "mv": 243701.4,
+      "shares": 622800
+    },
+    {
+      "t": "4452",
+      "n": "KAO",
+      "weight": 0.81,
+      "sector": "Consumer Staples",
+      "mv": 420436.79,
+      "shares": 1752100
+    },
+    {
+      "t": "4502",
+      "n": "TAKEDA PHARMACEUTICAL",
+      "weight": 1.55,
+      "sector": "Health Care",
+      "mv": 807127.98,
+      "shares": 1920300
+    },
+    {
+      "t": "4503",
+      "n": "ASTELLAS PHARMA",
+      "weight": 0.53,
+      "sector": "Health Care",
+      "mv": 277462.59,
+      "shares": 1639500
+    },
+    {
+      "t": "4507",
+      "n": "SHIONOGI",
+      "weight": 0.73,
+      "sector": "Health Care",
+      "mv": 378356.19,
+      "shares": 1944600
+    },
+    {
+      "t": "4519",
+      "n": "CHUGAI PHARMACEUTICAL LTD",
+      "weight": 0.22,
+      "sector": "Health Care",
+      "mv": 112987.93,
+      "shares": 264800
+    },
+    {
+      "t": "4523",
+      "n": "EISAI",
+      "weight": 0.11,
+      "sector": "Health Care",
+      "mv": 55048.47,
+      "shares": 170500
+    },
+    {
+      "t": "4543",
+      "n": "TERUMO",
+      "weight": 0.17,
+      "sector": "Health Care",
+      "mv": 87057.39,
+      "shares": 579400
+    },
+    {
+      "t": "4578",
+      "n": "OTSUKA HOLDINGS",
+      "weight": 0.47,
+      "sector": "Health Care",
+      "mv": 245152.1,
+      "shares": 327400
+    },
+    {
+      "t": "4661",
+      "n": "ORIENTAL LAND",
+      "weight": 0.57,
+      "sector": "Consumer Discretionary",
+      "mv": 298385.9,
+      "shares": 1363100
+    },
+    {
+      "t": "4684",
+      "n": "OBIC LTD",
+      "weight": 1.13,
+      "sector": "Information Technology",
+      "mv": 589216.74,
+      "shares": 1582700
+    },
+    {
+      "t": "4689",
+      "n": "LY CORP",
+      "weight": 0.17,
+      "sector": "Communication",
+      "mv": 87546.15,
+      "shares": 2911600
+    },
+    {
+      "t": "4768",
+      "n": "OTSUKA CORP",
+      "weight": 0.54,
+      "sector": "Information Technology",
+      "mv": 283665.75,
+      "shares": 1220500
+    },
+    {
+      "t": "4901",
+      "n": "FUJIFILM HOLDINGS",
+      "weight": 0.12,
+      "sector": "Information Technology",
+      "mv": 62915.51,
+      "shares": 282200
+    },
+    {
+      "t": "5019",
+      "n": "IDEMITSU KOSAN LTD",
+      "weight": 0.11,
+      "sector": "Energy",
+      "mv": 58792.2,
+      "shares": 806600
+    },
+    {
+      "t": "5108",
+      "n": "BRIDGESTONE",
+      "weight": 0.81,
+      "sector": "Consumer Discretionary",
+      "mv": 420488.78,
+      "shares": 1668900
+    },
+    {
+      "t": "6",
+      "n": "POWER ASSETS HOLDINGS",
+      "weight": 0.95,
+      "sector": "Utilities",
+      "mv": 492649.23,
+      "shares": 6389000
+    },
+    {
+      "t": "6098",
+      "n": "RECRUIT HOLDINGS",
+      "weight": 0.13,
+      "sector": "Industrials",
+      "mv": 65764.91,
+      "shares": 65400
+    },
+    {
+      "t": "6178",
+      "n": "JAPAN POST HOLDINGS LTD",
+      "weight": 0.19,
+      "sector": "Financials",
+      "mv": 97149.86,
+      "shares": 687100
+    },
+    {
+      "t": "6367",
+      "n": "DAIKIN INDUSTRIES LTD",
+      "weight": 0.2,
+      "sector": "Industrials",
+      "mv": 103888.58,
+      "shares": 75300
+    },
+    {
+      "t": "6501",
+      "n": "HITACHI",
+      "weight": 0.08,
+      "sector": "Industrials",
+      "mv": 40291.92,
+      "shares": 125000
+    },
+    {
+      "t": "66",
+      "n": "MTR CORPORATION",
+      "weight": 0.4,
+      "sector": "Industrials",
+      "mv": 206409.67,
+      "shares": 5424248
+    },
+    {
+      "t": "6701",
+      "n": "NEC",
+      "weight": 0.24,
+      "sector": "Information Technology",
+      "mv": 123881.16,
+      "shares": 442100
+    },
+    {
+      "t": "6702",
+      "n": "FUJITSU",
+      "weight": 0.3,
+      "sector": "Information Technology",
+      "mv": 157678.74,
+      "shares": 752900
+    },
+    {
+      "t": "6758",
+      "n": "SONY GROUP",
+      "weight": 0.06,
+      "sector": "Consumer Discretionary",
+      "mv": 30589.42,
+      "shares": 117200
+    },
+    {
+      "t": "6823",
+      "n": "HKT TRUST AND HKT UNITS",
+      "weight": 0.51,
+      "sector": "Communication",
+      "mv": 267281.72,
+      "shares": 18339349
+    },
+    {
+      "t": "6861",
+      "n": "KEYENCE",
+      "weight": 0.27,
+      "sector": "Information Technology",
+      "mv": 139755.62,
+      "shares": 157900
+    },
+    {
+      "t": "6902",
+      "n": "DENSO",
+      "weight": 0.09,
+      "sector": "Consumer Discretionary",
+      "mv": 46146.71,
+      "shares": 403000
+    },
+    {
+      "t": "6971",
+      "n": "KYOCERA",
+      "weight": 0.32,
+      "sector": "Information Technology",
+      "mv": 168977.54,
+      "shares": 1007700
+    },
+    {
+      "t": "7182",
+      "n": "JAPAN POST BANK LTD",
+      "weight": 0.39,
+      "sector": "Financials",
+      "mv": 204028.24,
+      "shares": 1142400
+    },
+    {
+      "t": "7203",
+      "n": "TOYOTA MOTOR",
+      "weight": 0.16,
+      "sector": "Consumer Discretionary",
+      "mv": 82263.33,
+      "shares": 412500
+    },
+    {
+      "t": "7309",
+      "n": "SHIMANO INC",
+      "weight": 0.07,
+      "sector": "Consumer Discretionary",
+      "mv": 34780.32,
+      "shares": 28700
+    },
+    {
+      "t": "7453",
+      "n": "RYOHIN KEIKAKU",
+      "weight": 0.24,
+      "sector": "Consumer Discretionary",
+      "mv": 125103.07,
+      "shares": 427800
+    },
+    {
+      "t": "7532",
+      "n": "PAN PACIFIC INTERNATIONAL HOLDINGS",
+      "weight": 0.4,
+      "sector": "Consumer Discretionary",
+      "mv": 210220.99,
+      "shares": 4436000
+    },
+    {
+      "t": "7550",
+      "n": "ZENSHO HOLDINGS",
+      "weight": 0.1,
+      "sector": "Consumer Discretionary",
+      "mv": 52011.89,
+      "shares": 65400
+    },
+    {
+      "t": "7741",
+      "n": "HOYA",
+      "weight": 0.31,
+      "sector": "Health Care",
+      "mv": 160502.14,
+      "shares": 112400
+    },
+    {
+      "t": "7751",
+      "n": "CANON",
+      "weight": 0.58,
+      "sector": "Information Technology",
+      "mv": 304219.88,
+      "shares": 1040300
+    },
+    {
+      "t": "7832",
+      "n": "BANDAI NAMCO HOLDINGS INC",
+      "weight": 0.16,
+      "sector": "Consumer Discretionary",
+      "mv": 83646.43,
+      "shares": 195200
+    },
+    {
+      "t": "7912",
+      "n": "DAI NIPPON PRINTING",
+      "weight": 0.09,
+      "sector": "Industrials",
+      "mv": 46885.05,
+      "shares": 317400
+    },
+    {
+      "t": "7974",
+      "n": "NINTENDO",
+      "weight": 0.11,
+      "sector": "Communication",
+      "mv": 57507.89,
+      "shares": 109400
+    },
+    {
+      "t": "8001",
+      "n": "ITOCHU",
+      "weight": 0.68,
+      "sector": "Industrials",
+      "mv": 352347.65,
+      "shares": 2594500
+    },
+    {
+      "t": "8031",
+      "n": "MITSUI LTD",
+      "weight": 0.24,
+      "sector": "Industrials",
+      "mv": 125503.44,
+      "shares": 451100
+    },
+    {
+      "t": "8035",
+      "n": "TOKYO ELECTRON",
+      "weight": 0.11,
+      "sector": "Information Technology",
+      "mv": 58833.8,
+      "shares": 115300
+    },
+    {
+      "t": "8058",
+      "n": "MITSUBISHI",
+      "weight": 0.38,
+      "sector": "Industrials",
+      "mv": 198220.25,
+      "shares": 640300
+    },
+    {
+      "t": "8113",
+      "n": "UNICHARM",
+      "weight": 0.29,
+      "sector": "Consumer Staples",
+      "mv": 149338.54,
+      "shares": 2368100
+    },
+    {
+      "t": "8267",
+      "n": "AEON",
+      "weight": 0.09,
+      "sector": "Consumer Staples",
+      "mv": 45169.18,
+      "shares": 651600
+    },
+    {
+      "t": "83",
+      "n": "SINO LAND LTD",
+      "weight": 0.13,
+      "sector": "Real Estate",
+      "mv": 68219.13,
+      "shares": 5464000
+    },
+    {
+      "t": "8306",
+      "n": "MITSUBISHI UFJ FINANCIAL GROUP",
+      "weight": 0.33,
+      "sector": "Financials",
+      "mv": 172601.68,
+      "shares": 908700
+    },
+    {
+      "t": "8316",
+      "n": "SUMITOMO MITSUI FINANCIAL GROUP",
+      "weight": 0.24,
+      "sector": "Financials",
+      "mv": 126969.74,
+      "shares": 701500
+    },
+    {
+      "t": "8593",
+      "n": "MITSUBISHI HC CAPITAL INC",
+      "weight": 0.35,
+      "sector": "Financials",
+      "mv": 184243.65,
+      "shares": 2443400
+    },
+    {
+      "t": "8630",
+      "n": "SOMPO HOLDINGS",
+      "weight": 0.13,
+      "sector": "Financials",
+      "mv": 66128.88,
+      "shares": 156500
+    },
+    {
+      "t": "8766",
+      "n": "TOKIO MARINE HOLDINGS",
+      "weight": 0.06,
+      "sector": "Financials",
+      "mv": 31301.77,
+      "shares": 898200
+    },
+    {
+      "t": "9020",
+      "n": "EAST JAPAN RAILWAY",
+      "weight": 0.88,
+      "sector": "Industrials",
+      "mv": 460146.35,
+      "shares": 2001000
+    },
+    {
+      "t": "9021",
+      "n": "WEST JAPAN RAILWAY",
+      "weight": 0.35,
+      "sector": "Industrials",
+      "mv": 181357.85,
+      "shares": 964000
+    },
+    {
+      "t": "9022",
+      "n": "CENTRAL JAPAN RAILWAY",
+      "weight": 0.69,
+      "sector": "Industrials",
+      "mv": 359996.3,
+      "shares": 1413400
+    },
+    {
+      "t": "9101",
+      "n": "NIPPON YUSEN",
+      "weight": 0.29,
+      "sector": "Industrials",
+      "mv": 149842.9,
+      "shares": 378300
+    },
+    {
+      "t": "9104",
+      "n": "MITSUI OSK LINES LTD",
+      "weight": 0.23,
+      "sector": "Industrials",
+      "mv": 117984.78,
+      "shares": 299100
+    },
+    {
+      "t": "9107",
+      "n": "KAWASAKI KISEN LTD",
+      "weight": 0.28,
+      "sector": "Industrials",
+      "mv": 144123.31,
+      "shares": 771100
+    },
+    {
+      "t": "9432",
+      "n": "NTT",
+      "weight": 0.97,
+      "sector": "Communication",
+      "mv": 504961.95,
+      "shares": 51077100
+    },
+    {
+      "t": "9433",
+      "n": "KDDI",
+      "weight": 0.98,
+      "sector": "Communication",
+      "mv": 511331.5,
+      "shares": 3178500
+    },
+    {
+      "t": "9434",
+      "n": "SOFTBANK",
+      "weight": 1.07,
+      "sector": "Communication",
+      "mv": 556245.89,
+      "shares": 40844700
+    },
+    {
+      "t": "9435",
+      "n": "HIKARI TSUSHIN INC",
+      "weight": 0.11,
+      "sector": "Industrials",
+      "mv": 56899.54,
+      "shares": 24700
+    },
+    {
+      "t": "9502",
+      "n": "CHUBU ELECTRIC POWER INC",
+      "weight": 0.05,
+      "sector": "Utilities",
+      "mv": 24817.83,
+      "shares": 170800
+    },
+    {
+      "t": "9531",
+      "n": "TOKYO GAS LTD",
+      "weight": 0.19,
+      "sector": "Utilities",
+      "mv": 101496.75,
+      "shares": 256200
+    },
+    {
+      "t": "9532",
+      "n": "OSAKA GAS",
+      "weight": 0.4,
+      "sector": "Utilities",
+      "mv": 208161.94,
+      "shares": 602600
+    },
+    {
+      "t": "9602",
+      "n": "TOHO (TOKYO)",
+      "weight": 0.12,
+      "sector": "Communication",
+      "mv": 62790.72,
+      "shares": 574900
+    },
+    {
+      "t": "9735",
+      "n": "SECOM",
+      "weight": 1.56,
+      "sector": "Industrials",
+      "mv": 814553.05,
+      "shares": 1839400
+    },
+    {
+      "t": "9766",
+      "n": "KONAMI GROUP",
+      "weight": 0.07,
+      "sector": "Communication",
+      "mv": 36147.82,
+      "shares": 19900
+    },
+    {
+      "t": "9843",
+      "n": "NITORI HOLDINGS",
+      "weight": 0.24,
+      "sector": "Consumer Discretionary",
+      "mv": 126028.6,
+      "shares": 582900
+    },
+    {
+      "t": "9983",
+      "n": "FAST RETAILING",
+      "weight": 0.44,
+      "sector": "Consumer Discretionary",
+      "mv": 230946.71,
+      "shares": 46500
+    },
+    {
+      "t": "A5G",
+      "n": "AIB GROUP PLC",
+      "weight": 0.14,
+      "sector": "Financials",
+      "mv": 74307.9,
+      "shares": 664465
+    },
+    {
+      "t": "ABBN",
+      "n": "ABB LTD",
+      "weight": 0.24,
+      "sector": "Industrials",
+      "mv": 123496.38,
+      "shares": 164691
+    },
+    {
+      "t": "ABI",
+      "n": "ANHEUSER-BUSCH INBEV SA",
+      "weight": 0.44,
+      "sector": "Consumer Staples",
+      "mv": 229563.61,
+      "shares": 316599
+    },
+    {
+      "t": "AD",
+      "n": "KONINKLIJKE AHOLD DELHAIZE",
+      "weight": 0.76,
+      "sector": "Consumer Staples",
+      "mv": 397319.24,
+      "shares": 1101799
+    },
+    {
+      "t": "ADM",
+      "n": "ADMIRAL GROUP PLC",
+      "weight": 0.28,
+      "sector": "Financials",
+      "mv": 147409.48,
+      "shares": 306745
+    },
+    {
+      "t": "AENA",
+      "n": "AENA SME SA",
+      "weight": 0.55,
+      "sector": "Industrials",
+      "mv": 288667.79,
+      "shares": 996967
+    },
+    {
+      "t": "AI",
+      "n": "LAIR LIQUIDE SOCIETE ANONYME POUR",
+      "weight": 0.76,
+      "sector": "Materials",
+      "mv": 397204.84,
+      "shares": 203189
+    },
+    {
+      "t": "AIA",
+      "n": "AUCKLAND INTERNATIONAL AIRPORT",
+      "weight": 0.23,
+      "sector": "Industrials",
+      "mv": 117891.18,
+      "shares": 2486496
+    },
+    {
+      "t": "AKRBP",
+      "n": "AKER BP",
+      "weight": 0.05,
+      "sector": "Energy",
+      "mv": 23907.89,
+      "shares": 79783
+    },
+    {
+      "t": "ALC",
+      "n": "ALCON AG",
+      "weight": 0.06,
+      "sector": "Health Care",
+      "mv": 29143.92,
+      "shares": 40897
+    },
+    {
+      "t": "ALL",
+      "n": "ARISTOCRAT LEISURE",
+      "weight": 0.15,
+      "sector": "Consumer Discretionary",
+      "mv": 80646.24,
+      "shares": 198139
+    },
+    {
+      "t": "ALV",
+      "n": "ALLIANZ",
+      "weight": 0.3,
+      "sector": "Financials",
+      "mv": 157392.76,
+      "shares": 33165
+    },
+    {
+      "t": "ANZ",
+      "n": "ANZ GROUP HOLDINGS",
+      "weight": 0.16,
+      "sector": "Financials",
+      "mv": 82481.71,
+      "shares": 338636
+    },
+    {
+      "t": "ARGX",
+      "n": "ARGENX",
+      "weight": 0.2,
+      "sector": "Health Care",
+      "mv": 105297.68,
+      "shares": 11539
+    },
+    {
+      "t": "ASML",
+      "n": "ASML HOLDING",
+      "weight": 0.22,
+      "sector": "Information Technology",
+      "mv": 113799.08,
+      "shares": 9160
+    },
+    {
+      "t": "ASRNL",
+      "n": "ASR NEDERLAND",
+      "weight": 0.18,
+      "sector": "Financials",
+      "mv": 95953.95,
+      "shares": 119561
+    },
+    {
+      "t": "AUD",
+      "n": "AUD/CAD",
+      "weight": 0.18,
+      "sector": "Cash and/or Derivatives",
+      "mv": 93476.61,
+      "shares": 93477
+    },
+    {
+      "t": "AUD",
+      "n": "AUD/CAD",
+      "weight": 0.01,
+      "sector": "Cash and/or Derivatives",
+      "mv": 6908.2,
+      "shares": 6908
+    },
+    {
+      "t": "AZN",
+      "n": "ASTRAZENECA PLC",
+      "weight": 0.57,
+      "sector": "Health Care",
+      "mv": 298807.07,
+      "shares": 177103
+    },
+    {
+      "t": "AZRG",
+      "n": "AZRIELI GROUP LTD",
+      "weight": 0.17,
+      "sector": "Real Estate",
+      "mv": 86501.02,
+      "shares": 89754
+    },
+    {
+      "t": "BA.",
+      "n": "BAE SYSTEMS PLC",
+      "weight": 0.37,
+      "sector": "Industrials",
+      "mv": 193467.79,
+      "shares": 825262
+    },
+    {
+      "t": "BATS",
+      "n": "BRITISH AMERICAN TOBACCO",
+      "weight": 0.64,
+      "sector": "Consumer Staples",
+      "mv": 332001.5,
+      "shares": 591232
+    },
+    {
+      "t": "BCP",
+      "n": "BANCO COMERCIAL PORTUGUES SA",
+      "weight": 0.05,
+      "sector": "Financials",
+      "mv": 27500.84,
+      "shares": 2534914
+    },
+    {
+      "t": "BCVN",
+      "n": "BC VAUD N",
+      "weight": 0.42,
+      "sector": "Financials",
+      "mv": 220703.44,
+      "shares": 150959
+    },
+    {
+      "t": "BEI",
+      "n": "BEIERSDORF AG",
+      "weight": 0.17,
+      "sector": "Consumer Staples",
+      "mv": 86859.8,
+      "shares": 105401
+    },
+    {
+      "t": "BIM",
+      "n": "BIOMERIEUX SA",
+      "weight": 0.16,
+      "sector": "Health Care",
+      "mv": 80693.04,
+      "shares": 88680
+    },
+    {
+      "t": "BN",
+      "n": "DANONE SA",
+      "weight": 0.67,
+      "sector": "Consumer Staples",
+      "mv": 346300.48,
+      "shares": 503437
+    },
+    {
+      "t": "BNZL",
+      "n": "BUNZL",
+      "weight": 0.25,
+      "sector": "Industrials",
+      "mv": 130937.05,
+      "shares": 365950
+    },
+    {
+      "t": "BP.",
+      "n": "BP PLC",
+      "weight": 0.66,
+      "sector": "Energy",
+      "mv": 343903.45,
+      "shares": 5021132
+    },
+    {
+      "t": "BXB",
+      "n": "BRAMBLES",
+      "weight": 0.23,
+      "sector": "Industrials",
+      "mv": 120870.57,
+      "shares": 867818
+    },
+    {
+      "t": "C6L",
+      "n": "SINGAPORE AIRLINES LTD",
+      "weight": 0.52,
+      "sector": "Industrials",
+      "mv": 269616.35,
+      "shares": 5501800
+    },
+    {
+      "t": "CA",
+      "n": "CARREFOUR SA",
+      "weight": 0.05,
+      "sector": "Consumer Staples",
+      "mv": 26252.93,
+      "shares": 187716
+    },
+    {
+      "t": "CABK",
+      "n": "CAIXABANK SA",
+      "weight": 0.3,
+      "sector": "Financials",
+      "mv": 156732.41,
+      "shares": 1337075
+    },
+    {
+      "t": "CAD",
+      "n": "CAD CASH",
+      "weight": 0.04,
+      "sector": "Cash and/or Derivatives",
+      "mv": 20589.99,
+      "shares": 206
+    },
+    {
+      "t": "CARL B",
+      "n": "CARLSBERG AS CL B",
+      "weight": 0.06,
+      "sector": "Consumer Staples",
+      "mv": 28790.34,
+      "shares": 21635
+    },
+    {
+      "t": "CBA",
+      "n": "COMMONWEALTH BANK OF AUSTRALIA",
+      "weight": 0.39,
+      "sector": "Financials",
+      "mv": 205484.13,
+      "shares": 195298
+    },
+    {
+      "t": "CCEP",
+      "n": "COCA COLA EUROPACIFIC PARTNERS PLC",
+      "weight": 0.21,
+      "sector": "Consumer Staples",
+      "mv": 109083.01,
+      "shares": 100192
+    },
+    {
+      "t": "CHF",
+      "n": "CHF/CAD",
+      "weight": 0.04,
+      "sector": "Cash and/or Derivatives",
+      "mv": 18548.15,
+      "shares": 18548
+    },
+    {
+      "t": "CHF",
+      "n": "CHF CASH",
+      "weight": -0.03,
+      "sector": "Cash and/or Derivatives",
+      "mv": -14954.13,
+      "shares": -1348037
+    },
+    {
+      "t": "CHKP",
+      "n": "CHECK POINT SOFTWARE TECHNOLOGIES",
+      "weight": 0.26,
+      "sector": "Information Technology",
+      "mv": 135361.94,
+      "shares": 85671
+    },
+    {
+      "t": "COL",
+      "n": "COLES GROUP LTD",
+      "weight": 0.44,
+      "sector": "Consumer Staples",
+      "mv": 228882.46,
+      "shares": 1696016
+    },
+    {
+      "t": "COLO B",
+      "n": "COLOPLAST B",
+      "weight": 0.16,
+      "sector": "Health Care",
+      "mv": 85627.49,
+      "shares": 125967
+    },
+    {
+      "t": "CPG",
+      "n": "COMPASS GROUP PLC",
+      "weight": 0.56,
+      "sector": "Consumer Discretionary",
+      "mv": 292234.74,
+      "shares": 879306
+    },
+    {
+      "t": "CSL",
+      "n": "CSL",
+      "weight": 0.09,
+      "sector": "Health Care",
+      "mv": 44545.22,
+      "shares": 34685
+    },
+    {
+      "t": "D05",
+      "n": "DBS GROUP HOLDINGS LTD",
+      "weight": 1.27,
+      "sector": "Financials",
+      "mv": 663025.47,
+      "shares": 1383630
+    },
+    {
+      "t": "DANSKE",
+      "n": "DANSKE BANK",
+      "weight": 0.15,
+      "sector": "Financials",
+      "mv": 78254.41,
+      "shares": 158301
+    },
+    {
+      "t": "DB1",
+      "n": "DEUTSCHE BOERSE AG",
+      "weight": 0.63,
+      "sector": "Financials",
+      "mv": 327597.41,
+      "shares": 101043
+    },
+    {
+      "t": "DKK",
+      "n": "DKK/CAD",
+      "weight": 0.01,
+      "sector": "Cash and/or Derivatives",
+      "mv": 3666.46,
+      "shares": 3666
+    },
+    {
+      "t": "DNB",
+      "n": "DNB BANK",
+      "weight": 0.06,
+      "sector": "Financials",
+      "mv": 31166.58,
+      "shares": 100852
+    },
+    {
+      "t": "DSCT",
+      "n": "ISRAEL DISCOUNT BANK LTD",
+      "weight": 0.23,
+      "sector": "Financials",
+      "mv": 117225.63,
+      "shares": 1400996
+    },
+    {
+      "t": "DSV",
+      "n": "DSV",
+      "weight": 0.13,
+      "sector": "Industrials",
+      "mv": 69872.61,
+      "shares": 35670
+    },
+    {
+      "t": "DSY",
+      "n": "DASSAULT SYSTEMES",
+      "weight": 0.07,
+      "sector": "Information Technology",
+      "mv": 38825.63,
+      "shares": 171477
+    },
+    {
+      "t": "DTE",
+      "n": "DEUTSCHE TELEKOM N AG",
+      "weight": 0.47,
+      "sector": "Communication",
+      "mv": 244699.73,
+      "shares": 889136
+    },
+    {
+      "t": "EL",
+      "n": "ESSILORLUXOTTICA SA",
+      "weight": 0.06,
+      "sector": "Health Care",
+      "mv": 33802.79,
+      "shares": 19790
+    },
+    {
+      "t": "ELE",
+      "n": "ENDESA SA",
+      "weight": 0.36,
+      "sector": "Utilities",
+      "mv": 189250.89,
+      "shares": 427734
+    },
+    {
+      "t": "EMSN",
+      "n": "EMS-CHEMIE HOLDING AG",
+      "weight": 0.31,
+      "sector": "Materials",
+      "mv": 163658.32,
+      "shares": 18181
+    },
+    {
+      "t": "ENEL",
+      "n": "ENEL",
+      "weight": 0.32,
+      "sector": "Utilities",
+      "mv": 165816.16,
+      "shares": 1687000
+    },
+    {
+      "t": "ENGI",
+      "n": "ENGIE SA",
+      "weight": 0.06,
+      "sector": "Utilities",
+      "mv": 32279.3,
+      "shares": 125693
+    },
+    {
+      "t": "ENI",
+      "n": "ENI",
+      "weight": 1.39,
+      "sector": "Energy",
+      "mv": 721250.91,
+      "shares": 2875099
+    },
+    {
+      "t": "ENX",
+      "n": "EURONEXT NV",
+      "weight": 0.06,
+      "sector": "Financials",
+      "mv": 32768.06,
+      "shares": 18439
+    },
+    {
+      "t": "EOAN",
+      "n": "E.ON N",
+      "weight": 0.43,
+      "sector": "Utilities",
+      "mv": 223178.47,
+      "shares": 1158720
+    },
+    {
+      "t": "EQNR",
+      "n": "EQUINOR",
+      "weight": 1.26,
+      "sector": "Energy",
+      "mv": 658330.2,
+      "shares": 1786193
+    },
+    {
+      "t": "ERIC B",
+      "n": "ERICSSON B",
+      "weight": 0.05,
+      "sector": "Information Technology",
+      "mv": 25842.16,
+      "shares": 266665
+    },
+    {
+      "t": "ESLT",
+      "n": "ELBIT SYSTEMS",
+      "weight": 0.28,
+      "sector": "Industrials",
+      "mv": 146967.51,
+      "shares": 22324
+    },
+    {
+      "t": "EUR",
+      "n": "EUR/CAD",
+      "weight": 0.1,
+      "sector": "Cash and/or Derivatives",
+      "mv": 50996.44,
+      "shares": 50996
+    },
+    {
+      "t": "EUR",
+      "n": "EUR CASH",
+      "weight": 0.05,
+      "sector": "Cash and/or Derivatives",
+      "mv": 27849.21,
+      "shares": 2739508
+    },
+    {
+      "t": "EUR",
+      "n": "EUR/CAD",
+      "weight": 0.01,
+      "sector": "Cash and/or Derivatives",
+      "mv": 4084.11,
+      "shares": 4084
+    },
+    {
+      "t": "EUR",
+      "n": "EUR/CAD",
+      "weight": 0.01,
+      "sector": "Cash and/or Derivatives",
+      "mv": 3272.06,
+      "shares": 3272
+    },
+    {
+      "t": "EXO",
+      "n": "EXOR NV",
+      "weight": 0.21,
+      "sector": "Financials",
+      "mv": 110055.34,
+      "shares": 147379
+    },
+    {
+      "t": "FPH",
+      "n": "FISHER AND PAYKEL HEALTHCARE CORPO",
+      "weight": 0.23,
+      "sector": "Health Care",
+      "mv": 118005.58,
+      "shares": 479314
+    },
+    {
+      "t": "FRE",
+      "n": "FRESENIUS N",
+      "weight": 0.19,
+      "sector": "Health Care",
+      "mv": 98699.35,
+      "shares": 186124
+    },
+    {
+      "t": "G",
+      "n": "ASSICURAZIONI GENERALI",
+      "weight": 0.3,
+      "sector": "Financials",
+      "mv": 153732.23,
+      "shares": 341492
+    },
+    {
+      "t": "GALD",
+      "n": "GALDERMA GROUP N AG",
+      "weight": 0.09,
+      "sector": "Health Care",
+      "mv": 47181.43,
+      "shares": 22836
+    },
+    {
+      "t": "GALP",
+      "n": "GALP ENERGIA SGPS SA CLASS B",
+      "weight": 0.34,
+      "sector": "Energy",
+      "mv": 178186.08,
+      "shares": 944583
+    },
+    {
+      "t": "GBLB",
+      "n": "GROUPE BRUXELLES LAMBERT NV",
+      "weight": 0.48,
+      "sector": "Financials",
+      "mv": 247528.33,
+      "shares": 303772
+    },
+    {
+      "t": "GBP",
+      "n": "GBP/CAD",
+      "weight": 0.04,
+      "sector": "Cash and/or Derivatives",
+      "mv": 20024.43,
+      "shares": 20024
+    },
+    {
+      "t": "GBP",
+      "n": "GBP CASH",
+      "weight": -0.15,
+      "sector": "Cash and/or Derivatives",
+      "mv": -77895.64,
+      "shares": -6396143
+    },
+    {
+      "t": "GEBN",
+      "n": "GEBERIT AG",
+      "weight": 0.14,
+      "sector": "Industrials",
+      "mv": 74547.08,
+      "shares": 11591
+    },
+    {
+      "t": "GET",
+      "n": "GETLINK",
+      "weight": 0.52,
+      "sector": "Industrials",
+      "mv": 269949.13,
+      "shares": 1301582
+    },
+    {
+      "t": "GIVN",
+      "n": "GIVAUDAN SA",
+      "weight": 0.31,
+      "sector": "Materials",
+      "mv": 163455.53,
+      "shares": 3602
+    },
+    {
+      "t": "GJF",
+      "n": "GJENSIDIGE FORSIKRING",
+      "weight": 0.08,
+      "sector": "Financials",
+      "mv": 42319.78,
+      "shares": 157983
+    },
+    {
+      "t": "GMAB",
+      "n": "GENMAB",
+      "weight": 0.12,
+      "sector": "Health Care",
+      "mv": 61215.23,
+      "shares": 11538
+    },
+    {
+      "t": "GSK",
+      "n": "GLAXOSMITHKLINE",
+      "weight": 0.46,
+      "sector": "Health Care",
+      "mv": 240212.45,
+      "shares": 1013589
+    },
+    {
+      "t": "HARL",
+      "n": "HAREL INSURANCE INVESTMENTS & FINA",
+      "weight": 0.1,
+      "sector": "Financials",
+      "mv": 51575.12,
+      "shares": 98730
+    },
+    {
+      "t": "HBAN",
+      "n": "HELVETIA BALOISE HOLDING N AG",
+      "weight": 0.69,
+      "sector": "Financials",
+      "mv": 357656.47,
+      "shares": 144587
+    },
+    {
+      "t": "HEIA",
+      "n": "HEINEKEN NV",
+      "weight": 0.24,
+      "sector": "Consumer Staples",
+      "mv": 124369.92,
+      "shares": 144395
+    },
+    {
+      "t": "HEIO",
+      "n": "HEINEKEN HOLDING NV",
+      "weight": 0.1,
+      "sector": "Consumer Staples",
+      "mv": 53628.97,
+      "shares": 65244
+    },
+    {
+      "t": "HEN",
+      "n": "HENKEL AG",
+      "weight": 0.06,
+      "sector": "Consumer Staples",
+      "mv": 30646.61,
+      "shares": 38106
+    },
+    {
+      "t": "HKD",
+      "n": "HKD/CAD",
+      "weight": -0.12,
+      "sector": "Cash and/or Derivatives",
+      "mv": -61509.18,
+      "shares": -61509
+    },
+    {
+      "t": "HKD",
+      "n": "HKD CASH",
+      "weight": -0.15,
+      "sector": "Cash and/or Derivatives",
+      "mv": -80469.46,
+      "shares": -67416068
+    },
+    {
+      "t": "HLN",
+      "n": "HALEON PLC",
+      "weight": 0.64,
+      "sector": "Health Care",
+      "mv": 331715.52,
+      "shares": 7612661
+    },
+    {
+      "t": "HNR1",
+      "n": "HANNOVER RUECK",
+      "weight": 0.12,
+      "sector": "Financials",
+      "mv": 61251.63,
+      "shares": 20286
+    },
+    {
+      "t": "HO",
+      "n": "THALES SA",
+      "weight": 0.05,
+      "sector": "Industrials",
+      "mv": 23959.89,
+      "shares": 9907
+    },
+    {
+      "t": "HOLN",
+      "n": "HOLCIM LTD AG",
+      "weight": 0.1,
+      "sector": "Materials",
+      "mv": 49802.04,
+      "shares": 58855
+    },
+    {
+      "t": "IAG",
+      "n": "INSURANCE AUSTRALIA GROUP",
+      "weight": 0.25,
+      "sector": "Financials",
+      "mv": 129444.76,
+      "shares": 2258802
+    },
+    {
+      "t": "IBE",
+      "n": "IBERDROLA",
+      "weight": 1.52,
+      "sector": "Utilities",
+      "mv": 791035.13,
+      "shares": 3309520
+    },
+    {
+      "t": "ICL",
+      "n": "ICL GROUP",
+      "weight": 0.09,
+      "sector": "Materials",
+      "mv": 49074.1,
+      "shares": 1215956
+    },
+    {
+      "t": "IFT",
+      "n": "INFRATIL LTD",
+      "weight": 0.05,
+      "sector": "Financials",
+      "mv": 24490.25,
+      "shares": 362457
+    },
+    {
+      "t": "IG",
+      "n": "ITALGAS",
+      "weight": 0.05,
+      "sector": "Utilities",
+      "mv": 25135.01,
+      "shares": 271483
+    },
+    {
+      "t": "ILS",
+      "n": "ILS/CAD",
+      "weight": 0.07,
+      "sector": "Cash and/or Derivatives",
+      "mv": 34659.64,
+      "shares": 34660
+    },
+    {
+      "t": "ILS",
+      "n": "ILS CASH",
+      "weight": -0.27,
+      "sector": "Cash and/or Derivatives",
+      "mv": -139178.46,
+      "shares": -48968169
+    },
+    {
+      "t": "IMB",
+      "n": "IMPERIAL BRANDS PLC",
+      "weight": 0.17,
+      "sector": "Consumer Staples",
+      "mv": 87130.18,
+      "shares": 201022
+    },
+    {
+      "t": "INVE B",
+      "n": "INVESTOR CLASS B",
+      "weight": 0.07,
+      "sector": "Financials",
+      "mv": 36142.62,
+      "shares": 94461
+    },
+    {
+      "t": "IPN",
+      "n": "IPSEN SA",
+      "weight": 0.1,
+      "sector": "Health Care",
+      "mv": 52209.47,
+      "shares": 29893
+    },
+    {
+      "t": "ITX",
+      "n": "INDUSTRIA DE DISENO TEXTIL SA",
+      "weight": 0.64,
+      "sector": "Consumer Discretionary",
+      "mv": 331741.52,
+      "shares": 564146
+    },
+    {
+      "t": "J36",
+      "n": "JARDINE MATHESON HOLDINGS",
+      "weight": 0.13,
+      "sector": "Industrials",
+      "mv": 68094.34,
+      "shares": 118660
+    },
+    {
+      "t": "JMT",
+      "n": "JERONIMO MARTINS SA",
+      "weight": 0.24,
+      "sector": "Consumer Staples",
+      "mv": 124416.72,
+      "shares": 620879
+    },
+    {
+      "t": "JPY",
+      "n": "JPY CASH",
+      "weight": 1.51,
+      "sector": "Cash and/or Derivatives",
+      "mv": 786001.89,
+      "shares": 13436195487
+    },
+    {
+      "t": "JPY",
+      "n": "JPY/CAD",
+      "weight": -0.01,
+      "sector": "Cash and/or Derivatives",
+      "mv": -5826.49,
+      "shares": -5826
+    },
+    {
+      "t": "JPY",
+      "n": "JPY/CAD",
+      "weight": -0.16,
+      "sector": "Cash and/or Derivatives",
+      "mv": -85799.73,
+      "shares": -85800
+    },
+    {
+      "t": "KBC",
+      "n": "KBC GROEP",
+      "weight": 0.2,
+      "sector": "Financials",
+      "mv": 104684.13,
+      "shares": 92849
+    },
+    {
+      "t": "KESKOB",
+      "n": "KESKO CORP CLASS B",
+      "weight": 0.14,
+      "sector": "Consumer Staples",
+      "mv": 73564.35,
+      "shares": 284866
+    },
+    {
+      "t": "KNEBV",
+      "n": "KONE",
+      "weight": 0.51,
+      "sector": "Industrials",
+      "mv": 267884.88,
+      "shares": 454304
+    },
+    {
+      "t": "KNIN",
+      "n": "KUEHNE UND NAGEL INTERNATIONAL AG",
+      "weight": 0.23,
+      "sector": "Industrials",
+      "mv": 119893.04,
+      "shares": 48577
+    },
+    {
+      "t": "KPN",
+      "n": "KONINKLIJKE KPN NV",
+      "weight": 0.78,
+      "sector": "Communication",
+      "mv": 405352.66,
+      "shares": 9086312
+    },
+    {
+      "t": "KRZ",
+      "n": "KERRY GROUP PLC",
+      "weight": 0.36,
+      "sector": "Consumer Staples",
+      "mv": 185522.76,
+      "shares": 174126
+    },
+    {
+      "t": "LISN",
+      "n": "CHOCOLADEFABRIKEN LINDT & SPRUENGL",
+      "weight": 0.31,
+      "sector": "Consumer Staples",
+      "mv": 162233.62,
+      "shares": 176
+    },
+    {
+      "t": "LISP",
+      "n": "CHOCOLADEFABRIKEN LINDT & SPRUENGL",
+      "weight": 0.09,
+      "sector": "Consumer Staples",
+      "mv": 45897.12,
+      "shares": 514
+    },
+    {
+      "t": "LONN",
+      "n": "LONZA GROUP AG",
+      "weight": 0.06,
+      "sector": "Health Care",
+      "mv": 31093.78,
+      "shares": 4169
+    },
+    {
+      "t": "LSEG",
+      "n": "LONDON STOCK EXCHANGE GROUP PLC",
+      "weight": 0.13,
+      "sector": "Financials",
+      "mv": 65328.14,
+      "shares": 50942
+    },
+    {
+      "t": "LUMI",
+      "n": "BANK LEUMI LE ISRAEL",
+      "weight": 0.58,
+      "sector": "Financials",
+      "mv": 299483.02,
+      "shares": 1451201
+    },
+    {
+      "t": "MAERSK A",
+      "n": "A P MOLLER MAERSK",
+      "weight": 0.22,
+      "sector": "Industrials",
+      "mv": 117111.24,
+      "shares": 4348
+    },
+    {
+      "t": "MEL",
+      "n": "MERIDIAN ENERGY LTD",
+      "weight": 0.07,
+      "sector": "Utilities",
+      "mv": 37031.76,
+      "shares": 1353396
+    },
+    {
+      "t": "MLPFT",
+      "n": "CASH COLLATERAL JPY MLPFT",
+      "weight": 0.02,
+      "sector": "Cash and/or Derivatives",
+      "mv": 9593.32,
+      "shares": 163955000
+    },
+    {
+      "t": "MLPFT",
+      "n": "CASH COLLATERAL AUD MLPFT",
+      "weight": 0.01,
+      "sector": "Cash and/or Derivatives",
+      "mv": 7274.28,
+      "shares": 1177000
+    },
+    {
+      "t": "MLPFT",
+      "n": "CASH COLLATERAL EUR MLPFT",
+      "weight": 0.01,
+      "sector": "Cash and/or Derivatives",
+      "mv": 6426.74,
+      "shares": 632000
+    },
+    {
+      "t": "MLPFT",
+      "n": "CASH COLLATERAL GBP MLPFT",
+      "weight": 0.01,
+      "sector": "Cash and/or Derivatives",
+      "mv": 3837.33,
+      "shares": 315000
+    },
+    {
+      "t": "MPL",
+      "n": "MEDIBANK PRIVATE",
+      "weight": 0.63,
+      "sector": "Financials",
+      "mv": 329874.85,
+      "shares": 9955409
+    },
+    {
+      "t": "MRK",
+      "n": "MERCK",
+      "weight": 0.13,
+      "sector": "Health Care",
+      "mv": 69123.87,
+      "shares": 45267
+    },
+    {
+      "t": "MUV2",
+      "n": "MUENCHENER RUECKVERSICHERUNGS-GESE",
+      "weight": 0.42,
+      "sector": "Financials",
+      "mv": 220245.88,
+      "shares": 37133
+    },
+    {
+      "t": "MZTF",
+      "n": "MIZRAHI TEFAHOT BANK LTD",
+      "weight": 0.45,
+      "sector": "Financials",
+      "mv": 234310.87,
+      "shares": 403132
+    },
+    {
+      "t": "NAB",
+      "n": "NATIONAL AUSTRALIA BANK",
+      "weight": 0.05,
+      "sector": "Financials",
+      "mv": 26913.28,
+      "shares": 117876
+    },
+    {
+      "t": "NDA FI",
+      "n": "NORDEA BANK",
+      "weight": 0.39,
+      "sector": "Financials",
+      "mv": 204454.6,
+      "shares": 1247534
+    },
+    {
+      "t": "NESN",
+      "n": "NESTLE SA",
+      "weight": 1.02,
+      "sector": "Consumer Staples",
+      "mv": 530055.36,
+      "shares": 550388
+    },
+    {
+      "t": "NESTE",
+      "n": "NESTE",
+      "weight": 0.11,
+      "sector": "Energy",
+      "mv": 58615.42,
+      "shares": 235510
+    },
+    {
+      "t": "NG.",
+      "n": "NATIONAL GRID PLC",
+      "weight": 0.47,
+      "sector": "Utilities",
+      "mv": 245542.07,
+      "shares": 1609749
+    },
+    {
+      "t": "NOK",
+      "n": "NOK CASH",
+      "weight": 0.14,
+      "sector": "Cash and/or Derivatives",
+      "mv": 75254.23,
+      "shares": 79160315
+    },
+    {
+      "t": "NOK",
+      "n": "NOK/CAD",
+      "weight": 0.07,
+      "sector": "Cash and/or Derivatives",
+      "mv": 38858.75,
+      "shares": 38859
+    },
+    {
+      "t": "NOK",
+      "n": "NOK/CAD",
+      "weight": 0.01,
+      "sector": "Cash and/or Derivatives",
+      "mv": 4474.9,
+      "shares": 4475
+    },
+    {
+      "t": "NOVN",
+      "n": "NOVARTIS AG",
+      "weight": 1.19,
+      "sector": "Health Care",
+      "mv": 621849.61,
+      "shares": 445841
+    },
+    {
+      "t": "NOVO B",
+      "n": "NOVO NORDISK CLASS B",
+      "weight": 0.05,
+      "sector": "Health Care",
+      "mv": 26185.33,
+      "shares": 68685
+    },
+    {
+      "t": "NSIS B",
+      "n": "NOVOZYMES B",
+      "weight": 0.3,
+      "sector": "Materials",
+      "mv": 154371.78,
+      "shares": 256396
+    },
+    {
+      "t": "NTGY",
+      "n": "NATURGY ENERGY GROUP SA",
+      "weight": 0.09,
+      "sector": "Utilities",
+      "mv": 44992.39,
+      "shares": 143590
+    },
+    {
+      "t": "NXT",
+      "n": "NEXT PLC",
+      "weight": 0.23,
+      "sector": "Consumer Discretionary",
+      "mv": 118665.93,
+      "shares": 61438
+    },
+    {
+      "t": "NZD",
+      "n": "NZD/CAD",
+      "weight": 0.01,
+      "sector": "Cash and/or Derivatives",
+      "mv": 3696.35,
+      "shares": 3696
+    },
+    {
+      "t": "NZD",
+      "n": "NZD CASH",
+      "weight": -0.03,
+      "sector": "Cash and/or Derivatives",
+      "mv": -16903.99,
+      "shares": -3330248
+    },
+    {
+      "t": "O39",
+      "n": "OVERSEA-CHINESE BANKING",
+      "weight": 0.99,
+      "sector": "Financials",
+      "mv": 514539.67,
+      "shares": 2642489
+    },
+    {
+      "t": "OMV",
+      "n": "OMV",
+      "weight": 0.55,
+      "sector": "Energy",
+      "mv": 288860.18,
+      "shares": 412671
+    },
+    {
+      "t": "OPCE",
+      "n": "OPC ENERGY LTD",
+      "weight": 0.1,
+      "sector": "Utilities",
+      "mv": 54164.53,
+      "shares": 192297
+    },
+    {
+      "t": "OR",
+      "n": "LOREAL SA",
+      "weight": 0.64,
+      "sector": "Consumer Staples",
+      "mv": 334570.12,
+      "shares": 73769
+    },
+    {
+      "t": "ORA",
+      "n": "ORANGE SA",
+      "weight": 0.92,
+      "sector": "Communication",
+      "mv": 478027.88,
+      "shares": 3066149
+    },
+    {
+      "t": "ORG",
+      "n": "ORIGIN ENERGY",
+      "weight": 0.08,
+      "sector": "Utilities",
+      "mv": 40359.52,
+      "shares": 531618
+    },
+    {
+      "t": "ORK",
+      "n": "ORKLA",
+      "weight": 0.05,
+      "sector": "Consumer Staples",
+      "mv": 26590.9,
+      "shares": 270251
+    },
+    {
+      "t": "ORNBV",
+      "n": "ORION CLASS B",
+      "weight": 0.12,
+      "sector": "Health Care",
+      "mv": 63659.06,
+      "shares": 63343
+    },
+    {
+      "t": "PHOE",
+      "n": "PHOENIX FINANCIAL LTD",
+      "weight": 0.19,
+      "sector": "Financials",
+      "mv": 98709.75,
+      "shares": 209093
+    },
+    {
+      "t": "POLI",
+      "n": "BANK HAPOALIM BM",
+      "weight": 0.8,
+      "sector": "Financials",
+      "mv": 416219.89,
+      "shares": 2051323
+    },
+    {
+      "t": "PSON",
+      "n": "PEARSON PLC",
+      "weight": 0.4,
+      "sector": "Consumer Discretionary",
+      "mv": 208733.9,
+      "shares": 1332269
+    },
+    {
+      "t": "PST",
+      "n": "POSTE ITALIANE",
+      "weight": 0.72,
+      "sector": "Financials",
+      "mv": 372823.79,
+      "shares": 1498001
+    },
+    {
+      "t": "QBE",
+      "n": "QBE INSURANCE GROUP",
+      "weight": 0.15,
+      "sector": "Financials",
+      "mv": 78150.42,
+      "shares": 458043
+    },
+    {
+      "t": "QIA",
+      "n": "QIAGEN",
+      "weight": 0.17,
+      "sector": "Health Care",
+      "mv": 86636.22,
+      "shares": 188681
+    },
+    {
+      "t": "RACE",
+      "n": "FERRARI",
+      "weight": 0.28,
+      "sector": "Consumer Discretionary",
+      "mv": 146858.32,
+      "shares": 39093
+    },
+    {
+      "t": "RED",
+      "n": "REDEIA CORPORACION SA",
+      "weight": 0.32,
+      "sector": "Utilities",
+      "mv": 166856.09,
+      "shares": 971126
+    },
+    {
+      "t": "REL",
+      "n": "RELX PLC",
+      "weight": 0.26,
+      "sector": "Industrials",
+      "mv": 136011.89,
+      "shares": 364022
+    },
+    {
+      "t": "REP",
+      "n": "REPSOL",
+      "weight": 0.36,
+      "sector": "Energy",
+      "mv": 185460.36,
+      "shares": 639402
+    },
+    {
+      "t": "RKT",
+      "n": "RECKITT BENCKISER GROUP PLC",
+      "weight": 0.09,
+      "sector": "Consumer Staples",
+      "mv": 45309.57,
+      "shares": 64979
+    },
+    {
+      "t": "RO",
+      "n": "ROCHE HOLDING AG",
+      "weight": 0.39,
+      "sector": "Health Care",
+      "mv": 205042.16,
+      "shares": 44844
+    },
+    {
+      "t": "ROP",
+      "n": "ROCHE PS PAR AG",
+      "weight": 0.31,
+      "sector": "Health Care",
+      "mv": 162171.22,
+      "shares": 36215
+    },
+    {
+      "t": "RWE",
+      "n": "RWE AG",
+      "weight": 0.12,
+      "sector": "Utilities",
+      "mv": 61220.43,
+      "shares": 103931
+    },
+    {
+      "t": "RYA",
+      "n": "RYANAIR HOLDINGS PLC",
+      "weight": 0.18,
+      "sector": "Industrials",
+      "mv": 93224.15,
+      "shares": 366791
+    },
+    {
+      "t": "S63",
+      "n": "SINGAPORE TECHNOLOGIES ENGINEERING",
+      "weight": 0.31,
+      "sector": "Industrials",
+      "mv": 161843.65,
+      "shares": 2567000
+    },
+    {
+      "t": "S68",
+      "n": "SINGAPORE EXCHANGE",
+      "weight": 0.68,
+      "sector": "Financials",
+      "mv": 352394.44,
+      "shares": 2359819
+    },
+    {
+      "t": "SAMPO",
+      "n": "SAMPO CLASS A",
+      "weight": 1.16,
+      "sector": "Financials",
+      "mv": 603297.33,
+      "shares": 5910433
+    },
+    {
+      "t": "SAN",
+      "n": "SANOFI SA",
+      "weight": 0.74,
+      "sector": "Health Care",
+      "mv": 385791.66,
+      "shares": 387411
+    },
+    {
+      "t": "SAP",
+      "n": "SAP",
+      "weight": 0.58,
+      "sector": "Information Technology",
+      "mv": 302103.63,
+      "shares": 154477
+    },
+    {
+      "t": "SBRY",
+      "n": "SAINSBURY(J) PLC",
+      "weight": 0.08,
+      "sector": "Consumer Staples",
+      "mv": 43890.07,
+      "shares": 1082576
+    },
+    {
+      "t": "SCHN",
+      "n": "SCHINDLER HOLDING AG",
+      "weight": 0.61,
+      "sector": "Industrials",
+      "mv": 318846.44,
+      "shares": 99460
+    },
+    {
+      "t": "SCHP",
+      "n": "SCHINDLER HOLDING PAR AG",
+      "weight": 0.08,
+      "sector": "Industrials",
+      "mv": 41612.63,
+      "shares": 12614
+    },
+    {
+      "t": "SCMN",
+      "n": "SWISSCOM AG",
+      "weight": 1.33,
+      "sector": "Communication",
+      "mv": 693110.52,
+      "shares": 89583
+    },
+    {
+      "t": "SGD",
+      "n": "SGD/CAD",
+      "weight": -0.06,
+      "sector": "Cash and/or Derivatives",
+      "mv": -28661.68,
+      "shares": -28662
+    },
+    {
+      "t": "SGD",
+      "n": "SGD CASH",
+      "weight": -0.17,
+      "sector": "Cash and/or Derivatives",
+      "mv": -88232.5,
+      "shares": -12189537
+    },
+    {
+      "t": "SGE",
+      "n": "THE SAGE GROUP",
+      "weight": 0.37,
+      "sector": "Information Technology",
+      "mv": 193353.4,
+      "shares": 1381794
+    },
+    {
+      "t": "SGSN",
+      "n": "SGS SA",
+      "weight": 0.29,
+      "sector": "Industrials",
+      "mv": 150388.86,
+      "shares": 131309
+    },
+    {
+      "t": "SHEL",
+      "n": "SHELL",
+      "weight": 1.53,
+      "sector": "Energy",
+      "mv": 793993.72,
+      "shares": 1766140
+    },
+    {
+      "t": "SIG",
+      "n": "SIGMA HEALTHCARE",
+      "weight": 0.16,
+      "sector": "Health Care",
+      "mv": 82809.29,
+      "shares": 4587364
+    },
+    {
+      "t": "SLHN",
+      "n": "SWISS LIFE HOLDING AG",
+      "weight": 0.13,
+      "sector": "Financials",
+      "mv": 68473.91,
+      "shares": 6348
+    },
+    {
+      "t": "SOF",
+      "n": "SOFINA SA",
+      "weight": 0.13,
+      "sector": "Financials",
+      "mv": 68853.48,
+      "shares": 24396
+    },
+    {
+      "t": "SOL",
+      "n": "WASHINGTON H SOUL PATTINSON & COMP",
+      "weight": 0.26,
+      "sector": "Financials",
+      "mv": 134857.57,
+      "shares": 464448
+    },
+    {
+      "t": "SPSN",
+      "n": "SWISS PRIME SITE AG",
+      "weight": 0.94,
+      "sector": "Real Estate",
+      "mv": 491032.15,
+      "shares": 334592
+    },
+    {
+      "t": "SREN",
+      "n": "SWISS RE AG",
+      "weight": 0.22,
+      "sector": "Financials",
+      "mv": 116331.3,
+      "shares": 67120
+    },
+    {
+      "t": "SRG",
+      "n": "SNAM",
+      "weight": 0.46,
+      "sector": "Utilities",
+      "mv": 241501.96,
+      "shares": 3876366
+    },
+    {
+      "t": "SY1",
+      "n": "SYMRISE AG",
+      "weight": 0.06,
+      "sector": "Materials",
+      "mv": 30568.62,
+      "shares": 30843
+    },
+    {
+      "t": "TCL",
+      "n": "TRANSURBAN GROUP STAPLED UNITS",
+      "weight": 0.75,
+      "sector": "Industrials",
+      "mv": 388048.3,
+      "shares": 4086661
+    },
+    {
+      "t": "TEL",
+      "n": "TELENOR",
+      "weight": 0.05,
+      "sector": "Communication",
+      "mv": 27204.46,
+      "shares": 212455
+    },
+    {
+      "t": "TLC",
+      "n": "THE LOTTERY CORPORATION LTD",
+      "weight": 0.17,
+      "sector": "Consumer Discretionary",
+      "mv": 87655.34,
+      "shares": 2527544
+    },
+    {
+      "t": "TLS",
+      "n": "TELSTRA GROUP",
+      "weight": 0.5,
+      "sector": "Communication",
+      "mv": 259295.09,
+      "shares": 8081589
+    },
+    {
+      "t": "TRN",
+      "n": "TERNA RETE ELETTRICA NAZIONALE",
+      "weight": 0.3,
+      "sector": "Utilities",
+      "mv": 157158.78,
+      "shares": 1628883
+    },
+    {
+      "t": "TRYG",
+      "n": "TRYG",
+      "weight": 0.71,
+      "sector": "Financials",
+      "mv": 367176.99,
+      "shares": 1609508
+    },
+    {
+      "t": "TSCO",
+      "n": "TESCO PLC",
+      "weight": 0.48,
+      "sector": "Consumer Staples",
+      "mv": 248115.89,
+      "shares": 3808104
+    },
+    {
+      "t": "TTE",
+      "n": "TOTALENERGIES",
+      "weight": 1.33,
+      "sector": "Energy",
+      "mv": 691795.01,
+      "shares": 859811
+    },
+    {
+      "t": "U11",
+      "n": "UNITED OVERSEAS BANK",
+      "weight": 0.59,
+      "sector": "Financials",
+      "mv": 306804.1,
+      "shares": 1182610
+    },
+    {
+      "t": "UCB",
+      "n": "UCB SA",
+      "weight": 0.08,
+      "sector": "Health Care",
+      "mv": 39096.01,
+      "shares": 12988
+    },
+    {
+      "t": "ULVR",
+      "n": "UNILEVER PLC",
+      "weight": 1.18,
+      "sector": "Consumer Staples",
+      "mv": 615792.04,
+      "shares": 1016065
+    },
+    {
+      "t": "USD",
+      "n": "USD/CAD",
+      "weight": -0.02,
+      "sector": "Cash and/or Derivatives",
+      "mv": -10861.75,
+      "shares": -10862
+    },
+    {
+      "t": "USD",
+      "n": "USD CASH",
+      "weight": -0.14,
+      "sector": "Cash and/or Derivatives",
+      "mv": -72520.46,
+      "shares": -46116
+    },
+    {
+      "t": "VER",
+      "n": "VERBUND AG",
+      "weight": 0.46,
+      "sector": "Utilities",
+      "mv": 240566.03,
+      "shares": 337070
+    },
+    {
+      "t": "WBC",
+      "n": "WESTPAC BANKING CORPORATION",
+      "weight": 0.09,
+      "sector": "Financials",
+      "mv": 47659.8,
+      "shares": 213498
+    },
+    {
+      "t": "WDS",
+      "n": "WOODSIDE ENERGY GROUP LTD",
+      "weight": 0.16,
+      "sector": "Energy",
+      "mv": 85585.89,
+      "shares": 439081
+    },
+    {
+      "t": "WES",
+      "n": "WESFARMERS",
+      "weight": 0.39,
+      "sector": "Consumer Discretionary",
+      "mv": 202286.36,
+      "shares": 416051
+    },
+    {
+      "t": "WOW",
+      "n": "WOOLWORTHS GROUP",
+      "weight": 0.21,
+      "sector": "Consumer Staples",
+      "mv": 107845.5,
+      "shares": 417151
+    },
+    {
+      "t": "XTSLA",
+      "n": "BLK CSH FND TREASURY SL AGENCY",
+      "weight": 0.03,
+      "sector": "Cash and/or Derivatives",
+      "mv": 15557.29,
+      "shares": 1664546
+    },
+    {
+      "t": "YAR",
+      "n": "YARA INTERNATIONAL",
+      "weight": 0.07,
+      "sector": "Materials",
+      "mv": 35362.68,
+      "shares": 98074
+    },
+    {
+      "t": "Z74",
+      "n": "SINGAPORE TELECOMMUNICATIONS LTD",
+      "weight": 0.51,
+      "sector": "Communication",
+      "mv": 264021.55,
+      "shares": 8622700
+    },
+    {
+      "t": "ZURN",
+      "n": "ZURICH INSURANCE GROUP AG",
+      "weight": 1.36,
+      "sector": "Financials",
+      "mv": 709042.18,
+      "shares": 98007
+    }
+  ]
+}

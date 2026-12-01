@@ -1,0 +1,651 @@
+{
+  "id": 8,
+  "as_of_date": "2026-11-30",
+  "source": "url",
+  "source_url": "https://www.blackrock.com/ca/investors/en/products/239857/ishares-us-high-dividend-equity-index-etf-cadhedged-fund/1464253357814.ajax?fileType=csv&fileName=XHD_holdings&dataType=fund",
+  "created_at": "2026-12-01T22:35:56.129Z",
+  "partial": false,
+  "content_hash": "4057eaeeab734ced6df43451382e967c137a7bbedb9a0b20b63915c22087c938",
+  "holdings": [
+    {
+      "t": "ABBV",
+      "n": "ABBVIE",
+      "weight": 6.9,
+      "sector": "Health Care",
+      "mv": 17724498.87,
+      "shares": 42682
+    },
+    {
+      "t": "ABT",
+      "n": "ABBOTT LABORATORIES",
+      "weight": 2.13,
+      "sector": "Health Care",
+      "mv": 5459769.82,
+      "shares": 36028
+    },
+    {
+      "t": "AEE",
+      "n": "AMEREN",
+      "weight": 0.44,
+      "sector": "Utilities",
+      "mv": 1133896.51,
+      "shares": 6973
+    },
+    {
+      "t": "AFG",
+      "n": "AMERICAN FINANCIAL GROUP",
+      "weight": 0.14,
+      "sector": "Financials",
+      "mv": 368806.4,
+      "shares": 1627
+    },
+    {
+      "t": "AM",
+      "n": "ANTERO MIDSTREAM",
+      "weight": 0.13,
+      "sector": "Energy",
+      "mv": 342778.57,
+      "shares": 11580
+    },
+    {
+      "t": "AMGN",
+      "n": "AMGEN INC",
+      "weight": 2.89,
+      "sector": "Health Care",
+      "mv": 7431796.02,
+      "shares": 11167
+    },
+    {
+      "t": "AOS",
+      "n": "A O SMITH",
+      "weight": 0.08,
+      "sector": "Industrials",
+      "mv": 213543.86,
+      "shares": 2276
+    },
+    {
+      "t": "APD",
+      "n": "AIR PRODUCTS AND CHEMICALS",
+      "weight": 0.85,
+      "sector": "Materials",
+      "mv": 2171660.8,
+      "shares": 4784
+    },
+    {
+      "t": "BR",
+      "n": "BROADRIDGE FINANCIAL SOLUTIONS INC",
+      "weight": 0.25,
+      "sector": "Industrials",
+      "mv": 630516.7,
+      "shares": 2393
+    },
+    {
+      "t": "BX",
+      "n": "BLACKSTONE",
+      "weight": 1.72,
+      "sector": "Financials",
+      "mv": 4409564.3,
+      "shares": 25397
+    },
+    {
+      "t": "CAD",
+      "n": "CAD CASH",
+      "weight": -0.03,
+      "sector": "Cash and/or Derivatives",
+      "mv": -66728.83,
+      "shares": -66729
+    },
+    {
+      "t": "CFR",
+      "n": "CULLEN FROST BANKERS",
+      "weight": 0.11,
+      "sector": "Financials",
+      "mv": 282070.62,
+      "shares": 1378
+    },
+    {
+      "t": "CG",
+      "n": "CARLYLE GROUP INC",
+      "weight": 0.13,
+      "sector": "Financials",
+      "mv": 345447.96,
+      "shares": 5991
+    },
+    {
+      "t": "CMS",
+      "n": "CMS ENERGY",
+      "weight": 0.36,
+      "sector": "Utilities",
+      "mv": 929490.29,
+      "shares": 9199
+    },
+    {
+      "t": "COP",
+      "n": "CONOCOPHILLIPS",
+      "weight": 2.07,
+      "sector": "Energy",
+      "mv": 5316034.01,
+      "shares": 26910
+    },
+    {
+      "t": "CVX",
+      "n": "CHEVRON",
+      "weight": 6.72,
+      "sector": "Energy",
+      "mv": 17270277.81,
+      "shares": 57108
+    },
+    {
+      "t": "D",
+      "n": "DOMINION ENERGY",
+      "weight": 1.15,
+      "sector": "Utilities",
+      "mv": 2956979.66,
+      "shares": 30420
+    },
+    {
+      "t": "DPZ",
+      "n": "DOMINOS PIZZA",
+      "weight": 0.13,
+      "sector": "Consumer Discretionary",
+      "mv": 326943.15,
+      "shares": 655
+    },
+    {
+      "t": "DRI",
+      "n": "DARDEN RESTAURANTS",
+      "weight": 0.41,
+      "sector": "Consumer Discretionary",
+      "mv": 1065208.91,
+      "shares": 3057
+    },
+    {
+      "t": "DTE",
+      "n": "DTE ENERGY",
+      "weight": 0.48,
+      "sector": "Utilities",
+      "mv": 1239523.13,
+      "shares": 6322
+    },
+    {
+      "t": "DTM",
+      "n": "DT MIDSTREAM",
+      "weight": 0.16,
+      "sector": "Energy",
+      "mv": 422577.43,
+      "shares": 2544
+    },
+    {
+      "t": "DVN",
+      "n": "DEVON ENERGY",
+      "weight": 0.64,
+      "sector": "Energy",
+      "mv": 1635079.7,
+      "shares": 26091
+    },
+    {
+      "t": "EOG",
+      "n": "EOG RESOURCES",
+      "weight": 1.11,
+      "sector": "Energy",
+      "mv": 2848868.28,
+      "shares": 13180
+    },
+    {
+      "t": "EVRG",
+      "n": "EVERGY",
+      "weight": 0.34,
+      "sector": "Utilities",
+      "mv": 870210.05,
+      "shares": 7010
+    },
+    {
+      "t": "FE",
+      "n": "FIRSTENERGY CORP",
+      "weight": 0.51,
+      "sector": "Utilities",
+      "mv": 1300099.05,
+      "shares": 19403
+    },
+    {
+      "t": "HAS",
+      "n": "HASBRO",
+      "weight": 0.22,
+      "sector": "Consumer Discretionary",
+      "mv": 569738.16,
+      "shares": 3564
+    },
+    {
+      "t": "HD",
+      "n": "HOME DEPOT",
+      "weight": 5.11,
+      "sector": "Consumer Discretionary",
+      "mv": 13131183.5,
+      "shares": 25908
+    },
+    {
+      "t": "HOMB",
+      "n": "HOME BANCSHARES INC",
+      "weight": 0.08,
+      "sector": "Financials",
+      "mv": 216548.01,
+      "shares": 5330
+    },
+    {
+      "t": "HSY",
+      "n": "HERSHEY FOODS",
+      "weight": 0.42,
+      "sector": "Consumer Staples",
+      "mv": 1087423.2,
+      "shares": 4281
+    },
+    {
+      "t": "IDA",
+      "n": "IDACORP",
+      "weight": 0.1,
+      "sector": "Utilities",
+      "mv": 262637.44,
+      "shares": 1288
+    },
+    {
+      "t": "INGR",
+      "n": "INGREDION INC",
+      "weight": 0.09,
+      "sector": "Consumer Staples",
+      "mv": 218560.53,
+      "shares": 1723
+    },
+    {
+      "t": "ITW",
+      "n": "ILLINOIS TOOL INC",
+      "weight": 0.96,
+      "sector": "Industrials",
+      "mv": 2465394.74,
+      "shares": 6065
+    },
+    {
+      "t": "KMB",
+      "n": "KIMBERLY CLARK",
+      "weight": 0.87,
+      "sector": "Consumer Staples",
+      "mv": 2236914.28,
+      "shares": 14546
+    },
+    {
+      "t": "KMI",
+      "n": "KINDER MORGAN",
+      "weight": 1.18,
+      "sector": "Energy",
+      "mv": 3043792.1,
+      "shares": 66719
+    },
+    {
+      "t": "KO",
+      "n": "COCA-COLA",
+      "weight": 4.49,
+      "sector": "Consumer Staples",
+      "mv": 11533462.45,
+      "shares": 84270
+    },
+    {
+      "t": "LNT",
+      "n": "ALLIANT ENERGY CORP",
+      "weight": 0.29,
+      "sector": "Utilities",
+      "mv": 753556.83,
+      "shares": 7278
+    },
+    {
+      "t": "LVS",
+      "n": "LAS VEGAS SANDS",
+      "weight": 0.15,
+      "sector": "Consumer Discretionary",
+      "mv": 381897.21,
+      "shares": 6905
+    },
+    {
+      "t": "MCD",
+      "n": "MCDONALDS CORP",
+      "weight": 2.85,
+      "sector": "Consumer Discretionary",
+      "mv": 7327177.58,
+      "shares": 18448
+    },
+    {
+      "t": "MCHP",
+      "n": "MICROCHIP TECHNOLOGY INC",
+      "weight": 0.41,
+      "sector": "Information Technology",
+      "mv": 1051048.23,
+      "shares": 11895
+    },
+    {
+      "t": "MDLZ",
+      "n": "MONDELEZ INTERNATIONAL CLASS A",
+      "weight": 1.39,
+      "sector": "Consumer Staples",
+      "mv": 3564968.65,
+      "shares": 37321
+    },
+    {
+      "t": "MDT",
+      "n": "MEDTRONIC PLC",
+      "weight": 1.85,
+      "sector": "Health Care",
+      "mv": 4749488.64,
+      "shares": 35142
+    },
+    {
+      "t": "MO",
+      "n": "ALTRIA GROUP",
+      "weight": 3.91,
+      "sector": "Consumer Staples",
+      "mv": 10040575.7,
+      "shares": 92089
+    },
+    {
+      "t": "MSM",
+      "n": "MSC INDUSTRIAL CLASS A",
+      "weight": 0.07,
+      "sector": "Industrials",
+      "mv": 171255.16,
+      "shares": 1062
+    },
+    {
+      "t": "MTB",
+      "n": "M&T BANK",
+      "weight": 0.39,
+      "sector": "Financials",
+      "mv": 1011049.05,
+      "shares": 3310
+    },
+    {
+      "t": "NEE",
+      "n": "NEXTERA ENERGY",
+      "weight": 2.63,
+      "sector": "Utilities",
+      "mv": 6753515.95,
+      "shares": 55696
+    },
+    {
+      "t": "NFG",
+      "n": "NATIONAL FUEL GAS",
+      "weight": 0.1,
+      "sector": "Utilities",
+      "mv": 252534.16,
+      "shares": 2380
+    },
+    {
+      "t": "OGE",
+      "n": "OGE ENERGY",
+      "weight": 0.19,
+      "sector": "Utilities",
+      "mv": 486232.61,
+      "shares": 6699
+    },
+    {
+      "t": "OKE",
+      "n": "ONEOK",
+      "weight": 1.23,
+      "sector": "Energy",
+      "mv": 3156662.14,
+      "shares": 25174
+    },
+    {
+      "t": "OTIS",
+      "n": "OTIS WORLDWIDE",
+      "weight": 0.37,
+      "sector": "Industrials",
+      "mv": 952692.36,
+      "shares": 8489
+    },
+    {
+      "t": "PAYX",
+      "n": "PAYCHEX",
+      "weight": 0.72,
+      "sector": "Industrials",
+      "mv": 1836761.73,
+      "shares": 11167
+    },
+    {
+      "t": "PB",
+      "n": "PROSPERITY BANCSHARES",
+      "weight": 0.13,
+      "sector": "Financials",
+      "mv": 343771.62,
+      "shares": 3424
+    },
+    {
+      "t": "PEG",
+      "n": "PUBLIC SERVICE ENTERPRISE GROUP",
+      "weight": 0.67,
+      "sector": "Utilities",
+      "mv": 1726961.69,
+      "shares": 16219
+    },
+    {
+      "t": "PEP",
+      "n": "PEPSICO",
+      "weight": 4.15,
+      "sector": "Consumer Staples",
+      "mv": 10669647.04,
+      "shares": 52601
+    },
+    {
+      "t": "PG",
+      "n": "PROCTER & GAMBLE",
+      "weight": 5.95,
+      "sector": "Consumer Staples",
+      "mv": 15275184.47,
+      "shares": 61909
+    },
+    {
+      "t": "PM",
+      "n": "PHILIP MORRIS INTERNATIONAL",
+      "weight": 4.56,
+      "sector": "Consumer Staples",
+      "mv": 11714273.27,
+      "shares": 44882
+    },
+    {
+      "t": "PNC",
+      "n": "PNC FINANCIAL SERVICES GROUP",
+      "weight": 1.42,
+      "sector": "Financials",
+      "mv": 3647329.72,
+      "shares": 11620
+    },
+    {
+      "t": "PPL",
+      "n": "PPL CORP",
+      "weight": 0.41,
+      "sector": "Utilities",
+      "mv": 1049702.54,
+      "shares": 20946
+    },
+    {
+      "t": "REYN",
+      "n": "REYNOLDS CONSUMER PRODUCTS INC",
+      "weight": 0.03,
+      "sector": "Consumer Staples",
+      "mv": 83015.17,
+      "shares": 2324
+    },
+    {
+      "t": "SBUX",
+      "n": "STARBUCKS CORP",
+      "weight": 1.47,
+      "sector": "Consumer Discretionary",
+      "mv": 3764447.93,
+      "shares": 24152
+    },
+    {
+      "t": "SNA",
+      "n": "SNAP ON INC",
+      "weight": 0.23,
+      "sector": "Industrials",
+      "mv": 588954.29,
+      "shares": 1151
+    },
+    {
+      "t": "SO",
+      "n": "SOUTHERN",
+      "weight": 1.86,
+      "sector": "Utilities",
+      "mv": 4788869.01,
+      "shares": 35561
+    },
+    {
+      "t": "STZ",
+      "n": "CONSTELLATION BRANDS CLASS A",
+      "weight": 0.33,
+      "sector": "Consumer Staples",
+      "mv": 841736.17,
+      "shares": 4234
+    },
+    {
+      "t": "SWX",
+      "n": "SOUTHWEST GAS HOLDINGS",
+      "weight": 0.08,
+      "sector": "Utilities",
+      "mv": 212964.8,
+      "shares": 1684
+    },
+    {
+      "t": "SYY",
+      "n": "SYSCO",
+      "weight": 0.53,
+      "sector": "Consumer Staples",
+      "mv": 1365017.25,
+      "shares": 11758
+    },
+    {
+      "t": "TROW",
+      "n": "T ROWE PRICE GROUP",
+      "weight": 0.53,
+      "sector": "Financials",
+      "mv": 1355803.82,
+      "shares": 9030
+    },
+    {
+      "t": "TSCO",
+      "n": "TRACTOR SUPPLY",
+      "weight": 0.26,
+      "sector": "Consumer Discretionary",
+      "mv": 663494.8,
+      "shares": 11938
+    },
+    {
+      "t": "TXNM",
+      "n": "TXNM ENERGY INC",
+      "weight": 0.08,
+      "sector": "Utilities",
+      "mv": 217180.85,
+      "shares": 2583
+    },
+    {
+      "t": "USD",
+      "n": "USD CASH",
+      "weight": 2.61,
+      "sector": "Cash and/or Derivatives",
+      "mv": 6695808.62,
+      "shares": 4693708
+    },
+    {
+      "t": "USD",
+      "n": "USD/CAD",
+      "weight": 0.02,
+      "sector": "Cash and/or Derivatives",
+      "mv": 50765.44,
+      "shares": 1600000
+    },
+    {
+      "t": "USD",
+      "n": "USD/CAD",
+      "weight": -0.01,
+      "sector": "Cash and/or Derivatives",
+      "mv": -31233.12,
+      "shares": 3100000
+    },
+    {
+      "t": "USD",
+      "n": "USD/CAD",
+      "weight": -0.03,
+      "sector": "Cash and/or Derivatives",
+      "mv": -75936,
+      "shares": -2260000
+    },
+    {
+      "t": "USD",
+      "n": "USD/CAD",
+      "weight": -0.2,
+      "sector": "Cash and/or Derivatives",
+      "mv": -512355.62,
+      "shares": -15787863
+    },
+    {
+      "t": "USD",
+      "n": "USD/CAD",
+      "weight": -2.14,
+      "sector": "Cash and/or Derivatives",
+      "mv": -5495307.29,
+      "shares": -169404337
+    },
+    {
+      "t": "VNOM",
+      "n": "VIPER ENERGY INC CLASS A",
+      "weight": 0.24,
+      "sector": "Energy",
+      "mv": 626205.96,
+      "shares": 10479
+    },
+    {
+      "t": "VZ",
+      "n": "VERIZON COMMUNICATIONS INC",
+      "weight": 5.51,
+      "sector": "Communication",
+      "mv": 14162019.85,
+      "shares": 210105
+    },
+    {
+      "t": "WEC",
+      "n": "WEC ENERGY GROUP",
+      "weight": 0.69,
+      "sector": "Utilities",
+      "mv": 1760970.68,
+      "shares": 10471
+    },
+    {
+      "t": "WMB",
+      "n": "WILLIAMS",
+      "weight": 1.16,
+      "sector": "Energy",
+      "mv": 2974661.38,
+      "shares": 30819
+    },
+    {
+      "t": "WTRG",
+      "n": "ESSENTIAL UTILITIES INC",
+      "weight": 0.23,
+      "sector": "Utilities",
+      "mv": 583617.92,
+      "shares": 8886
+    },
+    {
+      "t": "XEL",
+      "n": "XCEL ENERGY INC",
+      "weight": 0.79,
+      "sector": "Utilities",
+      "mv": 2017333.83,
+      "shares": 17506
+    },
+    {
+      "t": "XOM",
+      "n": "EXXONMOBIL HOLDINGS CORP",
+      "weight": 8.53,
+      "sector": "Energy",
+      "mv": 21906426.34,
+      "shares": 95085
+    }
+  ]
+}

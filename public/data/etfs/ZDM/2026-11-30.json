@@ -1,0 +1,28 @@
+{
+  "id": 9,
+  "as_of_date": "2026-11-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZDM_20261130.xlsx",
+  "created_at": "2026-12-01T22:35:56.129Z",
+  "partial": false,
+  "content_hash": "857dde75bfefec7b4edc50b6ce9c7ea4ce5e8faaac4c93d47527fc85515d3824",
+  "holdings": [
+    {
+      "t": "CA05579E1097",
+      "n": "BMO MSCI EAFE Index ETF",
+      "weight": 99.8,
+      "isin": "CA05579E1097",
+      "sector": "-",
+      "mv": 2009419415.7,
+      "shares": 65795064
+    },
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": 0.2,
+      "sector": "-",
+      "mv": 4076583.14,
+      "shares": 1
+    }
+  ]
+}

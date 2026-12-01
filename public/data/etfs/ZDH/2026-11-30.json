@@ -1,0 +1,28 @@
+{
+  "id": 9,
+  "as_of_date": "2026-11-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZDH_20261130.xlsx",
+  "created_at": "2026-12-01T22:35:56.129Z",
+  "partial": false,
+  "content_hash": "dc94f2abd912eab377a1ed4f17a353898a7bf543e36a1eddc6c17ff78084b9c7",
+  "holdings": [
+    {
+      "t": "CA09658Q1081",
+      "n": "BMO International Dividend ETF",
+      "weight": 98.74,
+      "isin": "CA09658Q1081",
+      "sector": "-",
+      "mv": 237103961.87,
+      "shares": 7495152
+    },
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": 1.26,
+      "sector": "-",
+      "mv": 3016626.6,
+      "shares": 1
+    }
+  ]
+}

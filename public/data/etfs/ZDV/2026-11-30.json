@@ -1,0 +1,586 @@
+{
+  "id": 9,
+  "as_of_date": "2026-11-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZDV_20261130.xlsx",
+  "created_at": "2026-12-01T22:35:56.129Z",
+  "partial": false,
+  "content_hash": "9d84cb6fe4f9c667ee6555415862882006684ef410bf923a2bfe187a763f3a77",
+  "holdings": [
+    {
+      "t": "ABX",
+      "n": "Barrick Mining Corporation",
+      "weight": 2.31,
+      "isin": "CA06849F1080",
+      "sector": "MATERIALS",
+      "mv": 44002649.6,
+      "shares": 861952
+    },
+    {
+      "t": "AEM",
+      "n": "Agnico Eagle Mines Limited",
+      "weight": 2.61,
+      "isin": "CA0084741085",
+      "sector": "MATERIALS",
+      "mv": 49836315.75,
+      "shares": 204675
+    },
+    {
+      "t": "ATD",
+      "n": "Alimentation Couche-Tard Inc.",
+      "weight": 0.91,
+      "isin": "CA01626P1484",
+      "sector": "CONSUMER STAPLES",
+      "mv": 17414014.2,
+      "shares": 206670
+    },
+    {
+      "t": "BAM",
+      "n": "Brookfield Asset Management Ltd.",
+      "weight": 1.32,
+      "isin": "CA1130041058",
+      "sector": "FINANCIALS",
+      "mv": 25210105.41,
+      "shares": 324079
+    },
+    {
+      "t": "BCE",
+      "n": "BCE Inc.",
+      "weight": 1.55,
+      "isin": "CA05534B7604",
+      "sector": "COMMUNICATION SERVICES",
+      "mv": 29648170.24,
+      "shares": 966368
+    },
+    {
+      "t": "BMG162581083",
+      "n": "Brookfield Renewable Partners L.P.",
+      "weight": 1.64,
+      "isin": "BMG162581083",
+      "sector": "UTILITIES",
+      "mv": 31373925.18,
+      "shares": 668526
+    },
+    {
+      "t": "BMO",
+      "n": "Bank of Montreal",
+      "weight": 2.96,
+      "isin": "CA0636711016",
+      "sector": "FINANCIALS",
+      "mv": 56558127.04,
+      "shares": 249056
+    },
+    {
+      "t": "BNS",
+      "n": "The Bank Of Nova Scotia",
+      "weight": 4.73,
+      "isin": "CA0641491075",
+      "sector": "FINANCIALS",
+      "mv": 90146826.77,
+      "shares": 745693
+    },
+    {
+      "t": "CA0467894006",
+      "n": "Atco Ltd.",
+      "weight": 0.66,
+      "isin": "CA0467894006",
+      "sector": "UTILITIES",
+      "mv": 12500938.8,
+      "shares": 141734
+    },
+    {
+      "t": "CA11275T1012",
+      "n": "Brookfield Infrastructure Partners Inc.",
+      "weight": 2.74,
+      "isin": "CA11275T1012",
+      "sector": "-",
+      "mv": 52227545.07,
+      "shares": 743241
+    },
+    {
+      "t": "CA1249003098",
+      "n": "CCL Industries Inc.",
+      "weight": 0.66,
+      "isin": "CA1249003098",
+      "sector": "MATERIALS",
+      "mv": 12500299.35,
+      "shares": 120253
+    },
+    {
+      "t": "CA1367178326",
+      "n": "Canadian Utilities Limited",
+      "weight": 1.32,
+      "isin": "CA1367178326",
+      "sector": "UTILITIES",
+      "mv": 25088201.52,
+      "shares": 468588
+    },
+    {
+      "t": "CA7751092007",
+      "n": "Rogers Communications Inc.",
+      "weight": 1.51,
+      "isin": "CA7751092007",
+      "sector": "COMMUNICATION SERVICES",
+      "mv": 28896865.5,
+      "shares": 575062
+    },
+    {
+      "t": "CA87505Y8889",
+      "n": "Tamarack Valley Energy Ltd.",
+      "weight": 0.6,
+      "isin": "CA87505Y8889",
+      "sector": "-",
+      "mv": 11435393.56,
+      "shares": 952156
+    },
+    {
+      "t": "CA89609X1050",
+      "n": "TRIBUTARY EXPLORATION INC",
+      "weight": 0.02,
+      "isin": "CA89609X1050",
+      "sector": "-",
+      "mv": 382590,
+      "shares": 63765
+    },
+    {
+      "t": "CA89609X1134",
+      "n": "TRIBUTARY EXPLORATION INC TRIBUTARY EXPLORATION 31",
+      "weight": 0.01,
+      "isin": "CA89609X1134",
+      "sector": "-",
+      "mv": 153338.2,
+      "shares": 37955
+    },
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -0.15,
+      "sector": "-",
+      "mv": -2785076.93,
+      "shares": 1
+    },
+    {
+      "t": "CM",
+      "n": "Canadian Imperial Bank Of Commerce",
+      "weight": 4.09,
+      "isin": "CA1360691010",
+      "sector": "FINANCIALS",
+      "mv": 78098496.7,
+      "shares": 524503
+    },
+    {
+      "t": "CNQ",
+      "n": "Canadian Natural Resources Limited",
+      "weight": 4.42,
+      "isin": "CA1363851017",
+      "sector": "ENERGY",
+      "mv": 84368742.6,
+      "shares": 1256235
+    },
+    {
+      "t": "CNR",
+      "n": "Canadian National Railway Company",
+      "weight": 1.72,
+      "isin": "CA1363751027",
+      "sector": "INDUSTRIALS",
+      "mv": 32816039.36,
+      "shares": 181064
+    },
+    {
+      "t": "CPX",
+      "n": "Capital Power Corporation",
+      "weight": 0.53,
+      "isin": "CA14042M1023",
+      "sector": "UTILITIES",
+      "mv": 10163642.72,
+      "shares": 154792
+    },
+    {
+      "t": "CRR-U",
+      "n": "Crombie Real Estate Investment Trust",
+      "weight": 0.64,
+      "isin": "CA2271071094",
+      "sector": "REAL ESTATE",
+      "mv": 12285592.8,
+      "shares": 745485
+    },
+    {
+      "t": "CSH-U",
+      "n": "Chartwell Retirement ResidenceCES",
+      "weight": 1.18,
+      "isin": "CA16141A1030",
+      "sector": "HEALTH CARE",
+      "mv": 22539053.22,
+      "shares": 1043958
+    },
+    {
+      "t": "CTB",
+      "n": "Canada T Bill 0.01 % 01/27/2027",
+      "weight": 0.11,
+      "isin": "CA1350Z7ET77",
+      "sector": "-",
+      "mv": 2190581.59,
+      "shares": 2200000
+    },
+    {
+      "t": "CTB",
+      "n": "Canada T Bill 0.01 % 02/24/2027",
+      "weight": 0.11,
+      "isin": "CA1350Z7EW07",
+      "sector": "-",
+      "mv": 2136171.85,
+      "shares": 2150000
+    },
+    {
+      "t": "CTB",
+      "n": "Canada T Bill 0.01 % 01/13/2027",
+      "weight": 0.1,
+      "isin": "CA1350Z7FC34",
+      "sector": "-",
+      "mv": 1844026.54,
+      "shares": 1850000
+    },
+    {
+      "t": "CTB",
+      "n": "Canada T Bill 0.01 % 02/10/2027",
+      "weight": 0.05,
+      "isin": "CA1350Z7FF64",
+      "sector": "-",
+      "mv": 1044370.74,
+      "shares": 1050000
+    },
+    {
+      "t": "CTC/A",
+      "n": "Canadian Tire Corporation, Limited",
+      "weight": 0.93,
+      "isin": "CA1366812024",
+      "sector": "CONSUMER DISCRETIONARY",
+      "mv": 17699677.45,
+      "shares": 78065
+    },
+    {
+      "t": "CVE",
+      "n": "Cenovus Energy Inc.",
+      "weight": 1.28,
+      "isin": "CA15135U1093",
+      "sector": "ENERGY",
+      "mv": 24468713.06,
+      "shares": 614483
+    },
+    {
+      "t": "DIR-U",
+      "n": "Dream Industrial Real Estate Investment Trust",
+      "weight": 0.84,
+      "isin": "CA26153W1095",
+      "sector": "REAL ESTATE",
+      "mv": 16050153.24,
+      "shares": 1257849
+    },
+    {
+      "t": "DPM",
+      "n": "DPM Metals Inc.",
+      "weight": 0.78,
+      "isin": "CA26139R1091",
+      "sector": "MATERIALS",
+      "mv": 14889837.87,
+      "shares": 319593
+    },
+    {
+      "t": "EIF",
+      "n": "Exchange Income Corporation",
+      "weight": 1.67,
+      "isin": "CA3012831077",
+      "sector": "INDUSTRIALS",
+      "mv": 31798667.6,
+      "shares": 255206
+    },
+    {
+      "t": "EMA",
+      "n": "Emera Incorporated",
+      "weight": 1.5,
+      "isin": "CA2908761018",
+      "sector": "UTILITIES",
+      "mv": 28528365.74,
+      "shares": 391121
+    },
+    {
+      "t": "ENB",
+      "n": "Enbridge Inc.",
+      "weight": 4.18,
+      "isin": "CA29250N1050",
+      "sector": "ENERGY",
+      "mv": 79664578.35,
+      "shares": 1172055
+    },
+    {
+      "t": "FNV",
+      "n": "Franco-Nevada Corporation",
+      "weight": 1.13,
+      "isin": "CA3518581051",
+      "sector": "MATERIALS",
+      "mv": 21547968.59,
+      "shares": 58189
+    },
+    {
+      "t": "FTT",
+      "n": "Finning International Inc.",
+      "weight": 0.52,
+      "isin": "CA3180714048",
+      "sector": "INDUSTRIALS",
+      "mv": 9913505.85,
+      "shares": 112055
+    },
+    {
+      "t": "GEI",
+      "n": "Gibson Energy Inc.",
+      "weight": 1.8,
+      "isin": "CA3748252069",
+      "sector": "ENERGY",
+      "mv": 34312593.69,
+      "shares": 1048353
+    },
+    {
+      "t": "GRT-U",
+      "n": "Granite Real EstateNT TRUST",
+      "weight": 0.8,
+      "isin": "CA3874372053",
+      "sector": "REAL ESTATE",
+      "mv": 15299604.6,
+      "shares": 507955
+    },
+    {
+      "t": "GWO",
+      "n": "Great-West Lifeco Inc.",
+      "weight": 2.07,
+      "isin": "CA39138C1068",
+      "sector": "FINANCIALS",
+      "mv": 39519167.04,
+      "shares": 419346
+    },
+    {
+      "t": "IGM",
+      "n": "Igm Financial Inc.",
+      "weight": 1.72,
+      "isin": "CA4495861060",
+      "sector": "FINANCIALS",
+      "mv": 32870182.89,
+      "shares": 387483
+    },
+    {
+      "t": "K",
+      "n": "Kinross Gold Corporation",
+      "weight": 0.46,
+      "isin": "CA4969024047",
+      "sector": "MATERIALS",
+      "mv": 8761136.55,
+      "shares": 314583
+    },
+    {
+      "t": "KEY",
+      "n": "Keyera Corp.",
+      "weight": 0.55,
+      "isin": "CA4932711001",
+      "sector": "ENERGY",
+      "mv": 10468633.48,
+      "shares": 191173
+    },
+    {
+      "t": "L",
+      "n": "Loblaw Companies Limited",
+      "weight": 1.17,
+      "isin": "CA5394811015",
+      "sector": "CONSUMER STAPLES",
+      "mv": 22297271.08,
+      "shares": 314356
+    },
+    {
+      "t": "LUG",
+      "n": "Lundin Gold Inc.",
+      "weight": 1.27,
+      "isin": "CA5503711080",
+      "sector": "MATERIALS",
+      "mv": 24313838.23,
+      "shares": 259237
+    },
+    {
+      "t": "MFC",
+      "n": "Manulife Financial Corporation",
+      "weight": 2.17,
+      "isin": "CA56501R1064",
+      "sector": "FINANCIALS",
+      "mv": 41481372.24,
+      "shares": 683496
+    },
+    {
+      "t": "MFI",
+      "n": "Maple Leaf Foods Inc.",
+      "weight": 0.62,
+      "isin": "CA5649051078",
+      "sector": "CONSUMER STAPLES",
+      "mv": 11742140.54,
+      "shares": 414331
+    },
+    {
+      "t": "MG",
+      "n": "Magna International Inc.",
+      "weight": 0.6,
+      "isin": "CA5592224011",
+      "sector": "CONSUMER DISCRETIONARY",
+      "mv": 11537451.17,
+      "shares": 128009
+    },
+    {
+      "t": "MTL",
+      "n": "Mullen Group Ltd.",
+      "weight": 1.55,
+      "isin": "CA6252841045",
+      "sector": "INDUSTRIALS",
+      "mv": 29565736.15,
+      "shares": 940087
+    },
+    {
+      "t": "NTR",
+      "n": "Nutrien Ltd.",
+      "weight": 1.64,
+      "isin": "CA67077M1086",
+      "sector": "MATERIALS",
+      "mv": 31210462.8,
+      "shares": 323928
+    },
+    {
+      "t": "NWC",
+      "n": "The North West Company Inc.",
+      "weight": 0.7,
+      "isin": "CA6632782083",
+      "sector": "CONSUMER STAPLES",
+      "mv": 13351988.7,
+      "shares": 233019
+    },
+    {
+      "t": "PEY",
+      "n": "Peyto Exploration & Development Corp.",
+      "weight": 0.93,
+      "isin": "CA7170461064",
+      "sector": "ENERGY",
+      "mv": 17772463.17,
+      "shares": 711183
+    },
+    {
+      "t": "PPL",
+      "n": "Pembina Pipeline Corporation",
+      "weight": 1.5,
+      "isin": "CA7063271034",
+      "sector": "ENERGY",
+      "mv": 28541221.62,
+      "shares": 399849
+    },
+    {
+      "t": "QBR/B",
+      "n": "Quebecor Inc.",
+      "weight": 1.35,
+      "isin": "CA7481932084",
+      "sector": "COMMUNICATION SERVICES",
+      "mv": 25728131.8,
+      "shares": 418684
+    },
+    {
+      "t": "RUS",
+      "n": "Russel Metals Inc.",
+      "weight": 1.3,
+      "isin": "CA7819036046",
+      "sector": "INDUSTRIALS",
+      "mv": 24878375.65,
+      "shares": 333535
+    },
+    {
+      "t": "RY",
+      "n": "Royal Bank of Canada",
+      "weight": 8.24,
+      "isin": "CA7800871021",
+      "sector": "FINANCIALS",
+      "mv": 157118303.52,
+      "shares": 584648
+    },
+    {
+      "t": "SIA",
+      "n": "Sienna Senior Living Inc.",
+      "weight": 0.84,
+      "isin": "CA82621K1021",
+      "sector": "HEALTH CARE",
+      "mv": 16057802.5,
+      "shares": 773870
+    },
+    {
+      "t": "SLF",
+      "n": "Sun Life Financial Inc.",
+      "weight": 1.74,
+      "isin": "CA8667961053",
+      "sector": "FINANCIALS",
+      "mv": 33181095.88,
+      "shares": 327004
+    },
+    {
+      "t": "SRU-U",
+      "n": "Smartcentres Real Estate Investment Trust",
+      "weight": 0.63,
+      "isin": "CA83179X1087",
+      "sector": "REAL ESTATE",
+      "mv": 12005454.79,
+      "shares": 427697
+    },
+    {
+      "t": "SU",
+      "n": "Suncor Energy Inc.",
+      "weight": 2.22,
+      "isin": "CA8672241079",
+      "sector": "ENERGY",
+      "mv": 42370209.76,
+      "shares": 449599
+    },
+    {
+      "t": "TD",
+      "n": "The Toronto-Dominion Bank",
+      "weight": 7,
+      "isin": "CA8911605092",
+      "sector": "FINANCIALS",
+      "mv": 133521225.7,
+      "shares": 805801
+    },
+    {
+      "t": "TRP",
+      "n": "TC Energy Corporation",
+      "weight": 1.95,
+      "isin": "CA87807B1076",
+      "sector": "ENERGY",
+      "mv": 37293396,
+      "shares": 405363
+    },
+    {
+      "t": "WCP",
+      "n": "Whitecap Resources Inc.",
+      "weight": 1.62,
+      "isin": "CA96467A2002",
+      "sector": "ENERGY",
+      "mv": 30932220.15,
+      "shares": 1857791
+    },
+    {
+      "t": "WPM",
+      "n": "Wheaton Precious Metals Corp.",
+      "weight": 1.24,
+      "isin": "CA9628791027",
+      "sector": "MATERIALS",
+      "mv": 23662392.82,
+      "shares": 127891
+    },
+    {
+      "t": "X",
+      "n": "TMX Group Limited",
+      "weight": 1.12,
+      "isin": "CA87262K1057",
+      "sector": "FINANCIALS",
+      "mv": 21284802.96,
+      "shares": 339146
+    }
+  ]
+}
