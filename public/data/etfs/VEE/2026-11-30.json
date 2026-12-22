@@ -1,0 +1,40 @@
+{
+  "id": 4,
+  "as_of_date": "2026-11-30",
+  "source": "url",
+  "source_url": "https://www.vanguard.ca/en/product/etf/equity/9556/vanguard-ftse-emerging-markets-all-cap-index-etf",
+  "created_at": "2026-12-22T19:22:08.482Z",
+  "partial": false,
+  "content_hash": "4f20662dd0b0b14d6081794b0ea21b6e327165d9167b91cadaece3b55716074f",
+  "holdings": [
+    {
+      "t": "CAD",
+      "n": "Canadian Dollar",
+      "weight": 0.01423,
+      "region": "CA"
+    },
+    {
+      "t": "CAD",
+      "n": "CAD/USD FWD 20261201",
+      "weight": -0.01038
+    },
+    {
+      "t": "USD",
+      "n": "US Dollar",
+      "weight": 0.02728,
+      "region": "US"
+    },
+    {
+      "t": "USD",
+      "n": "USD/CAD FWD 20261201",
+      "weight": 0.01038
+    },
+    {
+      "t": "VWO",
+      "n": "Vanguard FTSE Emerging Markets ETF",
+      "weight": 99.95849,
+      "isin": "US9220428588",
+      "region": "US"
+    }
+  ]
+}

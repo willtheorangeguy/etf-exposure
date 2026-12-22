@@ -1,0 +1,32 @@
+{
+  "id": 11,
+  "as_of_date": "2026-12-22",
+  "source": "url",
+  "source_url": "https://www.td.com/ca/en/asset-management/funds/solutions/etfs/fundcard?fundId=6905",
+  "created_at": "2026-12-22T19:22:08.482Z",
+  "partial": false,
+  "content_hash": "adb99f85651c4ca9ee8c4fa21f37836e82f23790f94df9d95cdd5d189c797386",
+  "holdings": [
+    {
+      "t": "CAD CURRENCY",
+      "n": "CAD Currency",
+      "weight": 0.15
+    },
+    {
+      "t": "CASH",
+      "n": "CASH",
+      "weight": 0.06
+    },
+    {
+      "t": "EUR CURRENCY",
+      "n": "EUR Currency",
+      "weight": -0.01
+    },
+    {
+      "t": "TD INTERNATIONAL EQUITY INDEX ETF (TPE)",
+      "n": "TD International Equity Index ETF (TPE)",
+      "weight": 99.8
+    }
+  ],
+  "date_basis": "retrieved"
+}

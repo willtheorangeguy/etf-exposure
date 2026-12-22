@@ -1,0 +1,717 @@
+{
+  "id": 4,
+  "as_of_date": "2026-11-30",
+  "source": "url",
+  "source_url": "https://www.vanguard.ca/en/product/etf/equity/9554/vanguard-ftse-canada-index-etf",
+  "created_at": "2026-12-22T19:22:08.482Z",
+  "partial": true,
+  "content_hash": "81afde638cbe6e99752192873c948f49fd7d70b3c5d4806068e921ed17e38b8e",
+  "holdings": [
+    {
+      "t": "ABX",
+      "n": "Barrick Mining Corp",
+      "weight": 1.9321,
+      "isin": "CA06849F1080",
+      "sector": "Materials",
+      "region": "CA"
+    },
+    {
+      "t": "AEM",
+      "n": "Agnico Eagle Mines Ltd",
+      "weight": 2.81297,
+      "isin": "CA0084741085",
+      "sector": "Materials",
+      "region": "CA"
+    },
+    {
+      "t": "AG",
+      "n": "First Majestic Silver Corp",
+      "weight": 0.19231,
+      "isin": "CA32076V1031",
+      "sector": "Materials",
+      "region": "CA"
+    },
+    {
+      "t": "AGI",
+      "n": "Alamos Gold Inc",
+      "weight": 0.38238,
+      "isin": "CA0115321089",
+      "sector": "Materials",
+      "region": "CA"
+    },
+    {
+      "t": "ALA",
+      "n": "AltaGas Ltd",
+      "weight": 0.39231,
+      "isin": "CA0213611001",
+      "sector": "Utilities",
+      "region": "CA"
+    },
+    {
+      "t": "ATD",
+      "n": "Alimentation Couche-Tard Inc",
+      "weight": 1.42128,
+      "isin": "CA01626P1484",
+      "sector": "Consumer Staples",
+      "region": "CA"
+    },
+    {
+      "t": "ATRL",
+      "n": "AtkinsRealis Group Inc",
+      "weight": 0.33122,
+      "isin": "CA04764T1049",
+      "sector": "Industrials",
+      "region": "CA"
+    },
+    {
+      "t": "ATZ",
+      "n": "Aritzia Inc",
+      "weight": 0.35711,
+      "isin": "CA04045U1021",
+      "sector": "Consumer Discretionary",
+      "region": "CA"
+    },
+    {
+      "t": "BAM",
+      "n": "Brookfield Asset Management Ltd",
+      "weight": 0.65093,
+      "isin": "CA1130041058",
+      "sector": "Financials",
+      "region": "CA"
+    },
+    {
+      "t": "BBD/A",
+      "n": "Bombardier Inc",
+      "weight": 0.01744,
+      "isin": "CA0977518798",
+      "sector": "Industrials",
+      "region": "CA"
+    },
+    {
+      "t": "BBD/B",
+      "n": "Bombardier Inc",
+      "weight": 0.64425,
+      "isin": "CA0977518616",
+      "sector": "Industrials",
+      "region": "CA"
+    },
+    {
+      "t": "BCE",
+      "n": "BCE Inc",
+      "weight": 0.64985,
+      "isin": "CA05534B7604",
+      "sector": "Communication Services",
+      "region": "CA"
+    },
+    {
+      "t": "BMO",
+      "n": "Bank of Montreal",
+      "weight": 3.64212,
+      "isin": "CA0636711016",
+      "sector": "Financials",
+      "region": "CA"
+    },
+    {
+      "t": "BNS",
+      "n": "The Bank of Nova Scotia",
+      "weight": 3.38109,
+      "isin": "CA0641491075",
+      "sector": "Financials",
+      "region": "CA"
+    },
+    {
+      "t": "CAD",
+      "n": "Canadian Dollar",
+      "weight": 0.20247,
+      "region": "CA"
+    },
+    {
+      "t": "CAE",
+      "n": "CAE Inc",
+      "weight": 0.29275,
+      "isin": "CA1247651088",
+      "sector": "Industrials",
+      "region": "CA"
+    },
+    {
+      "t": "CCO",
+      "n": "Cameco Corp",
+      "weight": 0.92805,
+      "isin": "CA13321L1085",
+      "sector": "Energy",
+      "region": "CA"
+    },
+    {
+      "t": "CLS",
+      "n": "Celestica Inc",
+      "weight": 0.88814,
+      "isin": "CA15101Q2071",
+      "sector": "Information Technology",
+      "region": "CA"
+    },
+    {
+      "t": "CM",
+      "n": "Canadian Imperial Bank of Commerce",
+      "weight": 3.10502,
+      "isin": "CA1360691010",
+      "sector": "Financials",
+      "region": "CA"
+    },
+    {
+      "t": "CNQ",
+      "n": "Canadian Natural Resources Ltd",
+      "weight": 3.11145,
+      "isin": "CA1363851017",
+      "sector": "Energy",
+      "region": "CA"
+    },
+    {
+      "t": "CNR",
+      "n": "Canadian National Railway Co",
+      "weight": 2.20784,
+      "isin": "CA1363751027",
+      "sector": "Industrials",
+      "region": "CA"
+    },
+    {
+      "t": "CP",
+      "n": "Canadian Pacific Kansas City Ltd",
+      "weight": 2.68852,
+      "isin": "CA13646K1084",
+      "sector": "Industrials",
+      "region": "CA"
+    },
+    {
+      "t": "CSU",
+      "n": "Constellation Software Inc/Canada",
+      "weight": 1.39843,
+      "isin": "CA21037X1006",
+      "sector": "Information Technology",
+      "region": "CA"
+    },
+    {
+      "t": "CTC/A",
+      "n": "Canadian Tire Corp Ltd",
+      "weight": 0.24722,
+      "isin": "CA1366812024",
+      "sector": "Consumer Discretionary",
+      "region": "CA"
+    },
+    {
+      "t": "CVE",
+      "n": "Cenovus Energy Inc",
+      "weight": 1.20498,
+      "isin": "CA15135U1093",
+      "sector": "Energy",
+      "region": "CA"
+    },
+    {
+      "t": "DOL",
+      "n": "Dollarama Inc",
+      "weight": 1.32609,
+      "isin": "CA25675T1075",
+      "sector": "Consumer Discretionary",
+      "region": "CA"
+    },
+    {
+      "t": "DSG",
+      "n": "The Descartes Systems Group Inc",
+      "weight": 0.2545,
+      "isin": "CA2499061083",
+      "sector": "Information Technology",
+      "region": "CA"
+    },
+    {
+      "t": "EFN",
+      "n": "Element Fleet Management Corp",
+      "weight": 0.18081,
+      "isin": "CA2861812014",
+      "sector": "Industrials",
+      "region": "CA"
+    },
+    {
+      "t": "EMA",
+      "n": "Emera Inc",
+      "weight": 0.50468,
+      "isin": "CA2908761018",
+      "sector": "Utilities",
+      "region": "CA"
+    },
+    {
+      "t": "ENB",
+      "n": "Enbridge Inc",
+      "weight": 3.42672,
+      "isin": "CA29250N1050",
+      "sector": "Energy",
+      "region": "CA"
+    },
+    {
+      "t": "EQX",
+      "n": "Equinox Gold Corp",
+      "weight": 0.33266,
+      "isin": "CA29446Y5020",
+      "sector": "Materials",
+      "region": "CA"
+    },
+    {
+      "t": "FFH",
+      "n": "Fairfax Financial Holdings Ltd",
+      "weight": 1.30078,
+      "isin": "CA3039011026",
+      "sector": "Financials",
+      "region": "CA"
+    },
+    {
+      "t": "FM",
+      "n": "First Quantum Minerals Ltd",
+      "weight": 0.42489,
+      "isin": "CA3359341052",
+      "sector": "Materials",
+      "region": "CA"
+    },
+    {
+      "t": "FNV",
+      "n": "Franco-Nevada Corp",
+      "weight": 1.61144,
+      "isin": "CA3518581051",
+      "sector": "Materials",
+      "region": "CA"
+    },
+    {
+      "t": "FSV",
+      "n": "FirstService Corp",
+      "weight": 0.21398,
+      "isin": "CA33767E2024",
+      "sector": "Real Estate",
+      "region": "CA"
+    },
+    {
+      "t": "FTS",
+      "n": "Fortis Inc/Canada",
+      "weight": 0.96761,
+      "isin": "CA3495531079",
+      "sector": "Utilities",
+      "region": "CA"
+    },
+    {
+      "t": "FTT",
+      "n": "Finning International Inc",
+      "weight": 0.26213,
+      "isin": "CA3180714048",
+      "sector": "Industrials",
+      "region": "CA"
+    },
+    {
+      "t": "GFL",
+      "n": "GFL Environmental Inc",
+      "weight": 0.48095,
+      "isin": "CA36168Q1046",
+      "sector": "Industrials",
+      "region": "CA"
+    },
+    {
+      "t": "GIB/A",
+      "n": "CGI Inc",
+      "weight": 0.48784,
+      "isin": "CA12532H1047",
+      "sector": "Information Technology",
+      "region": "CA"
+    },
+    {
+      "t": "GIL",
+      "n": "Gildan Activewear Inc",
+      "weight": 0.21362,
+      "isin": "CA3759161035",
+      "sector": "Consumer Discretionary",
+      "region": "CA"
+    },
+    {
+      "t": "GWO",
+      "n": "Great-West Lifeco Inc",
+      "weight": 0.52088,
+      "isin": "CA39138C1068",
+      "sector": "Financials",
+      "region": "CA"
+    },
+    {
+      "t": "H",
+      "n": "Hydro One Ltd",
+      "weight": 0.40597,
+      "isin": "CA4488112083",
+      "sector": "Utilities",
+      "region": "CA"
+    },
+    {
+      "t": "HBM",
+      "n": "Hudbay Minerals Inc",
+      "weight": 0.26005,
+      "isin": "CA4436281022",
+      "sector": "Materials",
+      "region": "CA"
+    },
+    {
+      "t": "IAG",
+      "n": "iA Financial Corp Inc",
+      "weight": 0.4355,
+      "isin": "CA45075E1043",
+      "sector": "Financials",
+      "region": "CA"
+    },
+    {
+      "t": "IFC",
+      "n": "Intact Financial Corp",
+      "weight": 1.10769,
+      "isin": "CA45823T1066",
+      "sector": "Financials",
+      "region": "CA"
+    },
+    {
+      "t": "IGM",
+      "n": "IGM Financial Inc",
+      "weight": 0.14684,
+      "isin": "CA4495861060",
+      "sector": "Financials",
+      "region": "CA"
+    },
+    {
+      "t": "IMG",
+      "n": "IAMGOLD Corp",
+      "weight": 0.32305,
+      "isin": "CA4509131088",
+      "sector": "Materials",
+      "region": "CA"
+    },
+    {
+      "t": "IMO",
+      "n": "Imperial Oil Ltd",
+      "weight": 0.57679,
+      "isin": "CA4530384086",
+      "sector": "Energy",
+      "region": "CA"
+    },
+    {
+      "t": "IVN",
+      "n": "Ivanhoe Mines Ltd",
+      "weight": 0.1205,
+      "isin": "CA46579R1047",
+      "sector": "Materials",
+      "region": "CA"
+    },
+    {
+      "t": "K",
+      "n": "Kinross Gold Corp",
+      "weight": 0.75575,
+      "isin": "CA4969024047",
+      "sector": "Materials",
+      "region": "CA"
+    },
+    {
+      "t": "KEY",
+      "n": "Keyera Corp",
+      "weight": 0.36336,
+      "isin": "CA4932711001",
+      "sector": "Energy",
+      "region": "CA"
+    },
+    {
+      "t": "L",
+      "n": "Loblaw Cos Ltd",
+      "weight": 0.87983,
+      "isin": "CA5394811015",
+      "sector": "Consumer Staples",
+      "region": "CA"
+    },
+    {
+      "t": "LUG",
+      "n": "Lundin Gold Inc",
+      "weight": 0.21155,
+      "isin": "CA5503711080",
+      "sector": "Materials",
+      "region": "CA"
+    },
+    {
+      "t": "LUN",
+      "n": "Lundin Mining Corp",
+      "weight": 0.37903,
+      "isin": "CA5503721063",
+      "sector": "Materials",
+      "region": "CA"
+    },
+    {
+      "t": "LUNR",
+      "n": "LunR Royalties Corp",
+      "weight": 0.01887,
+      "isin": "CA5504281067",
+      "sector": "Materials",
+      "region": "CA"
+    },
+    {
+      "t": "MFC",
+      "n": "Manulife Financial Corp",
+      "weight": 2.30281,
+      "isin": "CA56501R1064",
+      "sector": "Financials",
+      "region": "CA"
+    },
+    {
+      "t": "MG",
+      "n": "Magna International Inc",
+      "weight": 0.5145,
+      "isin": "CA5592224011",
+      "sector": "Consumer Discretionary",
+      "region": "CA"
+    },
+    {
+      "t": "MRU",
+      "n": "Metro Inc/CN",
+      "weight": 0.41244,
+      "isin": "CA59162N1096",
+      "sector": "Consumer Staples",
+      "region": "CA"
+    },
+    {
+      "t": "NA",
+      "n": "National Bank of Canada",
+      "weight": 1.76435,
+      "isin": "CA6330671034",
+      "sector": "Financials",
+      "region": "CA"
+    },
+    {
+      "t": "NTR",
+      "n": "Nutrien Ltd",
+      "weight": 1.05197,
+      "isin": "CA67077M1086",
+      "sector": "Materials",
+      "region": "CA"
+    },
+    {
+      "t": "OTEX",
+      "n": "Open Text Corp",
+      "weight": 0.19021,
+      "isin": "CA6837151068",
+      "sector": "Information Technology",
+      "region": "CA"
+    },
+    {
+      "t": "PAAS",
+      "n": "Pan American Silver Corp",
+      "weight": 0.46872,
+      "isin": "CA6979001089",
+      "sector": "Materials",
+      "region": "CA"
+    },
+    {
+      "t": "POW",
+      "n": "Power Corp of Canada",
+      "weight": 1.13613,
+      "isin": "CA7392391016",
+      "sector": "Financials",
+      "region": "CA"
+    },
+    {
+      "t": "PPL",
+      "n": "Pembina Pipeline Corp",
+      "weight": 0.94204,
+      "isin": "CA7063271034",
+      "sector": "Energy",
+      "region": "CA"
+    },
+    {
+      "t": "PTZ6",
+      "n": "Montreal Exchange S&P/TSX 60 Index Future",
+      "weight": 0.19258,
+      "region": "CA"
+    },
+    {
+      "t": "QBR/B",
+      "n": "Quebecor Inc",
+      "weight": 0.20733,
+      "isin": "CA7481932084",
+      "sector": "Communication Services",
+      "region": "CA"
+    },
+    {
+      "t": "QSR",
+      "n": "Restaurant Brands International Inc",
+      "weight": 0.84745,
+      "isin": "CA76131D1033",
+      "sector": "Consumer Discretionary",
+      "region": "CA"
+    },
+    {
+      "t": "RBA",
+      "n": "RB Global Inc",
+      "weight": 0.5779,
+      "isin": "CA74935Q1072",
+      "sector": "Industrials",
+      "region": "CA"
+    },
+    {
+      "t": "RY",
+      "n": "Royal Bank of Canada",
+      "weight": 8.53134,
+      "isin": "CA7800871021",
+      "sector": "Financials",
+      "region": "CA"
+    },
+    {
+      "t": "SAP",
+      "n": "Saputo Inc",
+      "weight": 0.23481,
+      "isin": "CA8029121057",
+      "sector": "Consumer Staples",
+      "region": "CA"
+    },
+    {
+      "t": "SHOP",
+      "n": "Shopify Inc",
+      "weight": 5.44935,
+      "isin": "CA82509L1076",
+      "sector": "Information Technology",
+      "region": "CA"
+    },
+    {
+      "t": "SLF",
+      "n": "Sun Life Financial Inc",
+      "weight": 1.27531,
+      "isin": "CA8667961053",
+      "sector": "Financials",
+      "region": "CA"
+    },
+    {
+      "t": "STN",
+      "n": "Stantec Inc",
+      "weight": 0.31466,
+      "isin": "CA85472N1096",
+      "sector": "Industrials",
+      "region": "CA"
+    },
+    {
+      "t": "SU",
+      "n": "Suncor Energy Inc",
+      "weight": 2.54071,
+      "isin": "CA8672241079",
+      "sector": "Energy",
+      "region": "CA"
+    },
+    {
+      "t": "T",
+      "n": "TELUS Corp",
+      "weight": 0.53488,
+      "isin": "CA87971M1032",
+      "sector": "Communication Services",
+      "region": "CA"
+    },
+    {
+      "t": "TD",
+      "n": "The Toronto-Dominion Bank",
+      "weight": 6.18813,
+      "isin": "CA8911605092",
+      "sector": "Financials",
+      "region": "CA"
+    },
+    {
+      "t": "TECK/B",
+      "n": "Teck Resources Ltd",
+      "weight": 0.83337,
+      "isin": "CA8787422044",
+      "sector": "Materials",
+      "region": "CA"
+    },
+    {
+      "t": "TFII",
+      "n": "TFI International Inc",
+      "weight": 0.23404,
+      "isin": "CA87241L1094",
+      "sector": "Industrials",
+      "region": "CA"
+    },
+    {
+      "t": "TIH",
+      "n": "Toromont Industries Ltd",
+      "weight": 0.36563,
+      "isin": "CA8911021050",
+      "sector": "Industrials",
+      "region": "CA"
+    },
+    {
+      "t": "TOU",
+      "n": "Tourmaline Oil Corp",
+      "weight": 0.54305,
+      "isin": "CA89156V1067",
+      "sector": "Energy",
+      "region": "CA"
+    },
+    {
+      "t": "TRI",
+      "n": "Thomson Reuters Corp",
+      "weight": 0.46299,
+      "isin": "CA8849038812",
+      "sector": "Industrials",
+      "region": "CA"
+    },
+    {
+      "t": "TRP",
+      "n": "TC Energy Corp",
+      "weight": 2.17408,
+      "isin": "CA87807B1076",
+      "sector": "Energy",
+      "region": "CA"
+    },
+    {
+      "t": "USD",
+      "n": "US Dollar",
+      "weight": 0.05337,
+      "region": "US"
+    },
+    {
+      "t": "WCN",
+      "n": "Waste Connections Inc",
+      "weight": 1.49778,
+      "isin": "CA94106B1013",
+      "sector": "Industrials",
+      "region": "CA"
+    },
+    {
+      "t": "WCP",
+      "n": "Whitecap Resources Inc",
+      "weight": 0.4561,
+      "isin": "CA96467A2002",
+      "sector": "Energy",
+      "region": "CA"
+    },
+    {
+      "t": "WN",
+      "n": "George Weston Ltd",
+      "weight": 0.40776,
+      "isin": "CA9611485090",
+      "sector": "Consumer Staples",
+      "region": "CA"
+    },
+    {
+      "t": "WPM",
+      "n": "Wheaton Precious Metals Corp",
+      "weight": 1.9061,
+      "isin": "CA9628791027",
+      "sector": "Materials",
+      "region": "CA"
+    },
+    {
+      "t": "WSP",
+      "n": "WSP Global Inc",
+      "weight": 0.58315,
+      "isin": "CA92938W2022",
+      "sector": "Industrials",
+      "region": "CA"
+    },
+    {
+      "t": "X",
+      "n": "TMX Group Ltd",
+      "weight": 0.3905,
+      "isin": "CA87262K1057",
+      "sector": "Financials",
+      "region": "CA"
+    }
+  ]
+}

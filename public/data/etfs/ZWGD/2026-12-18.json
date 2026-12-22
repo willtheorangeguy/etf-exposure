@@ -1,0 +1,46 @@
+{
+  "id": 10,
+  "as_of_date": "2026-12-18",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZWGD_20261218.xlsx",
+  "created_at": "2026-12-22T19:22:08.482Z",
+  "partial": false,
+  "content_hash": "ce9674f03466a81e51f42b3c2603f5467d7568b5b428651d936d0094095a326e",
+  "holdings": [
+    {
+      "t": "860929468 BMOMOOTC CALL OPTIONS",
+      "n": "860929468 BMOMOOTC CALL OPTIONS",
+      "weight": -0.3,
+      "sector": "-"
+    },
+    {
+      "t": "860929472 BMOMOOTC CALL OPTIONS",
+      "n": "860929472 BMOMOOTC CALL OPTIONS",
+      "weight": 0.17,
+      "sector": "-"
+    },
+    {
+      "t": "BMO GOLD BULLION ETF CALL OPTIONS",
+      "n": "BMO Gold Bullion ETF CALL OPTIONS",
+      "weight": 0.07,
+      "sector": "-"
+    },
+    {
+      "t": "CA05611P2035",
+      "n": "BMO Gold Bullion ETF",
+      "weight": 99.88,
+      "isin": "CA05611P2035",
+      "sector": "-",
+      "mv": 45057671.41,
+      "shares": 803896
+    },
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": 0.18,
+      "sector": "-",
+      "mv": 83061.48,
+      "shares": 1
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": 4,
+  "as_of_date": "2026-11-30",
+  "source": "url",
+  "source_url": "https://www.vanguard.ca/en/product/etf/equity/9548/vanguard-ftse-global-all-cap-ex-canada-index-etf",
+  "created_at": "2026-12-22T19:22:08.482Z",
+  "partial": false,
+  "content_hash": "636d9e3fc9dd58c7f6fd70b26634d66f4edfcb388a1a5aca819269ec69d526c0",
+  "holdings": [
+    {
+      "t": "CAD",
+      "n": "Canadian Dollar",
+      "weight": 0.013329998667000133,
+      "region": "CA"
+    },
+    {
+      "t": "CAD",
+      "n": "CAD/USD FWD 20261216",
+      "weight": -0.011229998877000111
+    },
+    {
+      "t": "USD",
+      "n": "US Dollar",
+      "weight": 0.023779997622000237,
+      "region": "US"
+    },
+    {
+      "t": "USD",
+      "n": "USD/CAD FWD 20261216",
+      "weight": 0.011619998838000115
+    },
+    {
+      "t": "VB",
+      "n": "Vanguard Morningstar Small-Cap ETF",
+      "weight": 6.822969317703068,
+      "isin": "US9229087518",
+      "region": "US"
+    },
+    {
+      "t": "VIU",
+      "n": "Vanguard FTSE Developed All Cap ex-North America Index ETF",
+      "weight": 25.14633748536625,
+      "isin": "CA92204G1054",
+      "region": "CA"
+    },
+    {
+      "t": "VV",
+      "n": "Vanguard Morningstar Large-Cap ETF",
+      "weight": 57.776624222337574,
+      "isin": "US9229086379",
+      "region": "US"
+    },
+    {
+      "t": "VWO",
+      "n": "Vanguard FTSE Emerging Markets ETF",
+      "weight": 10.216568978343103,
+      "isin": "US9220428588",
+      "region": "US"
+    }
+  ]
+}

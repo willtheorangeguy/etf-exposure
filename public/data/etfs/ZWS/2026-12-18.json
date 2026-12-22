@@ -1,0 +1,28 @@
+{
+  "id": 10,
+  "as_of_date": "2026-12-18",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZWS_20261218.xlsx",
+  "created_at": "2026-12-22T19:22:08.482Z",
+  "partial": false,
+  "content_hash": "80ab8d4c4005957843625eb6a3bd158a56ba026a67b1fca5a7ed8c9acda2f263",
+  "holdings": [
+    {
+      "t": "CA05579F1062",
+      "n": "BMO US High Dividend Covered Call ETF",
+      "weight": 101.22,
+      "isin": "CA05579F1062",
+      "sector": "-",
+      "mv": 122765841.16,
+      "shares": 4638495
+    },
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -1.22,
+      "sector": "-",
+      "mv": -1478236.66,
+      "shares": 1
+    }
+  ]
+}

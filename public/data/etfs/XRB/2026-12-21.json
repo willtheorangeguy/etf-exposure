@@ -1,0 +1,107 @@
+{
+  "id": 9,
+  "as_of_date": "2026-12-21",
+  "source": "url",
+  "source_url": "https://www.blackrock.com/ca/investors/en/products/239490/ishares-canadian-real-return-bond-index-etf/1464253357814.ajax?fileType=csv&fileName=XRB_holdings&dataType=fund",
+  "created_at": "2026-12-22T19:22:08.482Z",
+  "partial": false,
+  "content_hash": "eddc22a44bca0ce52a75c00b2b704f14fd6b69c14d3c4a684022741b981a95d9",
+  "holdings": [
+    {
+      "t": "CAD",
+      "n": "CAD CASH",
+      "weight": 0.13999999999999999,
+      "sector": "Cash and/or Derivatives",
+      "mv": 296037.34,
+      "shares": 296037
+    },
+    {
+      "t": "CANRRB",
+      "n": "CANADA (GOVERNMENT)",
+      "weight": 17.809999999999995,
+      "sector": "Federal",
+      "mv": 36639078.67,
+      "shares": 32567687
+    },
+    {
+      "t": "CANRRB",
+      "n": "CANADA (GOVERNMENT)",
+      "weight": 17.139999999999997,
+      "sector": "Federal",
+      "mv": 35250565.16,
+      "shares": 31263995
+    },
+    {
+      "t": "CANRRB",
+      "n": "CANADA (GOVERNMENT)",
+      "weight": 15.229999999999999,
+      "sector": "Federal",
+      "mv": 31329624.22,
+      "shares": 33431541
+    },
+    {
+      "t": "CANRRB",
+      "n": "CANADA (GOVERNMENT)",
+      "weight": 14.579999999999998,
+      "sector": "Federal",
+      "mv": 29992896.2,
+      "shares": 29297216
+    },
+    {
+      "t": "CANRRB",
+      "n": "CANADA (GOVERNMENT)",
+      "weight": 13.339999999999998,
+      "sector": "Federal",
+      "mv": 27433887.52,
+      "shares": 31448374
+    },
+    {
+      "t": "CANRRB",
+      "n": "CANADA (GOVERNMENT OF)",
+      "weight": 10.619999999999997,
+      "sector": "Federal",
+      "mv": 21848563.16,
+      "shares": 30848115
+    },
+    {
+      "t": "CANRRB",
+      "n": "CANADA (GOVERNMENT OF)",
+      "weight": 2.4099999999999997,
+      "sector": "Federal",
+      "mv": 4967617.63,
+      "shares": 7917405
+    },
+    {
+      "t": "MP",
+      "n": "MANITOBA (PROVINCE OF)",
+      "weight": 0.8699999999999999,
+      "sector": "Provincial",
+      "mv": 1789902.37,
+      "shares": 1862736
+    },
+    {
+      "t": "ONT",
+      "n": "ONTARIO (PROVINCE OF)",
+      "weight": 5.059999999999999,
+      "sector": "Provincial",
+      "mv": 10400314.26,
+      "shares": 10607803
+    },
+    {
+      "t": "Q",
+      "n": "QUEBEC PROVINCE",
+      "weight": 1.9399999999999997,
+      "sector": "Provincial",
+      "mv": 3995152.94,
+      "shares": 3583920
+    },
+    {
+      "t": "Q",
+      "n": "QUEBEC (PROVINCE OF)",
+      "weight": 0.8599999999999999,
+      "sector": "Provincial",
+      "mv": 1763791.78,
+      "shares": 1619959
+    }
+  ]
+}

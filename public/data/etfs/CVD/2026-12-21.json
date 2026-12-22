@@ -1,0 +1,43 @@
+{
+  "id": 9,
+  "as_of_date": "2026-12-21",
+  "source": "url",
+  "source_url": "https://www.blackrock.com/ca/investors/en/products/239435/ishares-convertible-bond-index-etf/1464253357814.ajax?fileType=csv&fileName=CVD_holdings&dataType=fund",
+  "created_at": "2026-12-22T19:22:08.482Z",
+  "partial": false,
+  "content_hash": "3c03b17c1b449da966594c9bae5c329f8e8982fddc45955d6b253296fcd89e34",
+  "holdings": [
+    {
+      "t": "CAD",
+      "n": "CAD CASH",
+      "weight": 0.14,
+      "sector": "Cash and/or Derivatives",
+      "mv": 95929.2,
+      "shares": 95929
+    },
+    {
+      "t": "CMR",
+      "n": "ISHARES PREMIUM MONEY MARKET COMMO",
+      "weight": 79.76,
+      "sector": "ETFs",
+      "mv": 55066728.37,
+      "shares": 1099246
+    },
+    {
+      "t": "MRTUCN",
+      "n": "MORGUARD REAL ESTATE INVESTMENT TR",
+      "weight": 9.16,
+      "sector": "Reits",
+      "mv": 6326422.84,
+      "shares": 6181000
+    },
+    {
+      "t": "NFICN",
+      "n": "NFI GROUP INC",
+      "weight": 10.94,
+      "sector": "Capital Goods",
+      "mv": 7551813.68,
+      "shares": 7395000
+    }
+  ]
+}

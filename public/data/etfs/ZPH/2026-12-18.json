@@ -1,0 +1,28 @@
+{
+  "id": 10,
+  "as_of_date": "2026-12-18",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZPH_20261218.xlsx",
+  "created_at": "2026-12-22T19:22:08.482Z",
+  "partial": false,
+  "content_hash": "1ab8ec7e8f0a33f570a8282668c3f53e211b2be26675d5abe6cfb7f71d1e74a8",
+  "holdings": [
+    {
+      "t": "CA05581B1013",
+      "n": "BMO US Put Write ETF",
+      "weight": 101.19,
+      "isin": "CA05581B1013",
+      "sector": "-",
+      "mv": 36894343,
+      "shares": 2270804
+    },
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -1.19,
+      "sector": "-",
+      "mv": -432804.26,
+      "shares": 1
+    }
+  ]
+}

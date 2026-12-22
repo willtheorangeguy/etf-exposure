@@ -1,0 +1,936 @@
+{
+  "id": 10,
+  "as_of_date": "2026-12-18",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZLU_20261218.xlsx",
+  "created_at": "2026-12-22T19:22:08.482Z",
+  "partial": false,
+  "content_hash": "0d5ef3e90e94d0a477c8db96da0a4e301121ff325edb37ba37318c06b9b54262",
+  "holdings": [
+    {
+      "t": "AAPL",
+      "n": "Apple Inc.",
+      "weight": 1.81,
+      "isin": "US0378331005",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 51108719.56,
+      "shares": 104888
+    },
+    {
+      "t": "ABBV",
+      "n": "AbbVie Inc.",
+      "weight": 1.86,
+      "isin": "US00287Y1091",
+      "sector": "HEALTH CARE",
+      "mv": 52446158.62,
+      "shares": 127482
+    },
+    {
+      "t": "AEE",
+      "n": "Ameren Corporation",
+      "weight": 0.7,
+      "isin": "US0236081024",
+      "sector": "UTILITIES",
+      "mv": 19803054.59,
+      "shares": 128625
+    },
+    {
+      "t": "AEP",
+      "n": "American Electric Power Company, Inc.",
+      "weight": 0.8,
+      "isin": "US0255371017",
+      "sector": "UTILITIES",
+      "mv": 22537638.06,
+      "shares": 125987
+    },
+    {
+      "t": "AJG",
+      "n": "Arthur J. Gallagher & Co.",
+      "weight": 0.81,
+      "isin": "US3635761097",
+      "sector": "FINANCIALS",
+      "mv": 22958159.91,
+      "shares": 56736
+    },
+    {
+      "t": "AKAM",
+      "n": "Akamai Technologies, Inc.",
+      "weight": 2.32,
+      "isin": "US00971T1016",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 65517737.43,
+      "shares": 381093
+    },
+    {
+      "t": "ALL",
+      "n": "The Allstate Corporation",
+      "weight": 0.96,
+      "isin": "US0200021014",
+      "sector": "FINANCIALS",
+      "mv": 27030987.19,
+      "shares": 73123
+    },
+    {
+      "t": "AMGN",
+      "n": "Amgen Inc.",
+      "weight": 0.82,
+      "isin": "US0311621009",
+      "sector": "HEALTH CARE",
+      "mv": 23153089.08,
+      "shares": 33749
+    },
+    {
+      "t": "AWK",
+      "n": "American Water Works Company, Inc.",
+      "weight": 1.19,
+      "isin": "US0304201033",
+      "sector": "UTILITIES",
+      "mv": 33533754.92,
+      "shares": 151076
+    },
+    {
+      "t": "AZO",
+      "n": "AutoZone, Inc.",
+      "weight": 0.38,
+      "isin": "US0533321024",
+      "sector": "CONSUMER DISCRETIONARY",
+      "mv": 10742009.99,
+      "shares": 2542
+    },
+    {
+      "t": "BAX",
+      "n": "Baxter International Inc.",
+      "weight": 0.5,
+      "isin": "US0718131099",
+      "sector": "HEALTH CARE",
+      "mv": 14131561.03,
+      "shares": 380410
+    },
+    {
+      "t": "BDX",
+      "n": "Becton, Dickinson and Company",
+      "weight": 0.83,
+      "isin": "US0758871091",
+      "sector": "HEALTH CARE",
+      "mv": 23459770.57,
+      "shares": 78207
+    },
+    {
+      "t": "BMY",
+      "n": "Bristol-Myers Squibb Company",
+      "weight": 1.27,
+      "isin": "US1101221083",
+      "sector": "HEALTH CARE",
+      "mv": 35848699.32,
+      "shares": 451968
+    },
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": 0.05,
+      "sector": "-",
+      "mv": 1421653.08,
+      "shares": 1
+    },
+    {
+      "t": "CB",
+      "n": "Chubb Limited",
+      "weight": 1.16,
+      "isin": "CH0044328745",
+      "sector": "FINANCIALS",
+      "mv": 32814643.4,
+      "shares": 64153
+    },
+    {
+      "t": "CBOE",
+      "n": "Cboe Global Markets, Inc.",
+      "weight": 2.09,
+      "isin": "US12503M1080",
+      "sector": "FINANCIALS",
+      "mv": 58998084.78,
+      "shares": 110323
+    },
+    {
+      "t": "CHRW",
+      "n": "C.H. Robinson Worldwide, Inc.",
+      "weight": 0.51,
+      "isin": "US12541W2098",
+      "sector": "INDUSTRIALS",
+      "mv": 14534360.83,
+      "shares": 70384
+    },
+    {
+      "t": "CL",
+      "n": "Colgate-Palmolive Company",
+      "weight": 0.71,
+      "isin": "US1941621039",
+      "sector": "CONSUMER STAPLES",
+      "mv": 20050994.19,
+      "shares": 145995
+    },
+    {
+      "t": "CLX",
+      "n": "The Clorox Company",
+      "weight": 0.27,
+      "isin": "US1890541097",
+      "sector": "CONSUMER STAPLES",
+      "mv": 7514673.51,
+      "shares": 47714
+    },
+    {
+      "t": "CME",
+      "n": "CME Group Inc.",
+      "weight": 1.14,
+      "isin": "US12572Q1058",
+      "sector": "FINANCIALS",
+      "mv": 32311080.94,
+      "shares": 71721
+    },
+    {
+      "t": "CMS",
+      "n": "CMS Energy Corporation",
+      "weight": 1.05,
+      "isin": "US1258961002",
+      "sector": "UTILITIES",
+      "mv": 29631066.8,
+      "shares": 298017
+    },
+    {
+      "t": "CNC",
+      "n": "Centene Corporation",
+      "weight": 0.91,
+      "isin": "US15135B1017",
+      "sector": "HEALTH CARE",
+      "mv": 25647852.89,
+      "shares": 285137
+    },
+    {
+      "t": "CNP",
+      "n": "CenterPoint Energy, Inc.",
+      "weight": 0.63,
+      "isin": "US15189T1079",
+      "sector": "UTILITIES",
+      "mv": 17867470.41,
+      "shares": 311420
+    },
+    {
+      "t": "COP",
+      "n": "ConocoPhillips",
+      "weight": 1.05,
+      "isin": "US20825C1045",
+      "sector": "ENERGY",
+      "mv": 29580482.76,
+      "shares": 157956
+    },
+    {
+      "t": "COR",
+      "n": "Cencora, Inc.",
+      "weight": 1.51,
+      "isin": "US03073E1055",
+      "sector": "HEALTH CARE",
+      "mv": 42570112.53,
+      "shares": 83847
+    },
+    {
+      "t": "COST",
+      "n": "Costco Wholesale Corporation",
+      "weight": 0.15,
+      "isin": "US22160K1051",
+      "sector": "CONSUMER STAPLES",
+      "mv": 4110501.88,
+      "shares": 2737
+    },
+    {
+      "t": "CRWD",
+      "n": "CrowdStrike Holdings, Inc.",
+      "weight": 1.73,
+      "isin": "US22788C1053",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 48867102.49,
+      "shares": 132763
+    },
+    {
+      "t": "CTB",
+      "n": "Canada T Bill 0.01 % 12/30/2026",
+      "weight": 0.02,
+      "isin": "CA1350Z7ER12",
+      "sector": "-",
+      "mv": 599485.32,
+      "shares": 600000
+    },
+    {
+      "t": "CVS",
+      "n": "CVS Health Corporation",
+      "weight": 0.99,
+      "isin": "US1266501006",
+      "sector": "HEALTH CARE",
+      "mv": 27842361.16,
+      "shares": 244266
+    },
+    {
+      "t": "D",
+      "n": "Dominion Energy, Inc.",
+      "weight": 0.73,
+      "isin": "US25746U1097",
+      "sector": "UTILITIES",
+      "mv": 20738050.25,
+      "shares": 219868
+    },
+    {
+      "t": "DG",
+      "n": "Dollar General Corporation",
+      "weight": 0.25,
+      "isin": "US2566771059",
+      "sector": "CONSUMER STAPLES",
+      "mv": 7162268.45,
+      "shares": 35158
+    },
+    {
+      "t": "DGX",
+      "n": "Quest Diagnostics Incorporated",
+      "weight": 1.7,
+      "isin": "US74834L1008",
+      "sector": "HEALTH CARE",
+      "mv": 47929254,
+      "shares": 122229
+    },
+    {
+      "t": "DPZ",
+      "n": "Domino's Pizza, Inc.",
+      "weight": 0.76,
+      "isin": "US25754A2015",
+      "sector": "CONSUMER DISCRETIONARY",
+      "mv": 21381602.68,
+      "shares": 40244
+    },
+    {
+      "t": "DTE",
+      "n": "DTE Energy Company",
+      "weight": 0.65,
+      "isin": "US2333311072",
+      "sector": "UTILITIES",
+      "mv": 18230421.03,
+      "shares": 93835
+    },
+    {
+      "t": "DUK",
+      "n": "Duke Energy Corporation",
+      "weight": 2.16,
+      "isin": "US26441C2044",
+      "sector": "UTILITIES",
+      "mv": 61074326.42,
+      "shares": 337383
+    },
+    {
+      "t": "DVN",
+      "n": "Devon Energy Corporation",
+      "weight": 0.61,
+      "isin": "US25179M1036",
+      "sector": "ENERGY",
+      "mv": 17326120.01,
+      "shares": 293426
+    },
+    {
+      "t": "ED",
+      "n": "Consolidated Edison, Inc.",
+      "weight": 1.4,
+      "isin": "US2091151041",
+      "sector": "UTILITIES",
+      "mv": 39670281.25,
+      "shares": 239198
+    },
+    {
+      "t": "EG",
+      "n": "EVEREST GROUP LTD",
+      "weight": 0.6,
+      "isin": "BMG3223R1088",
+      "sector": "FINANCIALS",
+      "mv": 16897536.47,
+      "shares": 30063
+    },
+    {
+      "t": "EIX",
+      "n": "Edison International",
+      "weight": 0.39,
+      "isin": "US2810201077",
+      "sector": "UTILITIES",
+      "mv": 11014934.85,
+      "shares": 119862
+    },
+    {
+      "t": "ES",
+      "n": "Eversource Energy",
+      "weight": 0.49,
+      "isin": "US30040W1080",
+      "sector": "UTILITIES",
+      "mv": 13904618.25,
+      "shares": 138064
+    },
+    {
+      "t": "ETR",
+      "n": "Entergy Corporation",
+      "weight": 0.44,
+      "isin": "US29364G1031",
+      "sector": "UTILITIES",
+      "mv": 12408628.63,
+      "shares": 83378
+    },
+    {
+      "t": "EXC",
+      "n": "Exelon Corporation",
+      "weight": 1.1,
+      "isin": "US30161N1019",
+      "sector": "UTILITIES",
+      "mv": 31078344.58,
+      "shares": 496029
+    },
+    {
+      "t": "FE",
+      "n": "FirstEnergy Corp.",
+      "weight": 0.72,
+      "isin": "US3379321074",
+      "sector": "UTILITIES",
+      "mv": 20402249.11,
+      "shares": 316522
+    },
+    {
+      "t": "GILD",
+      "n": "Gilead Sciences, Inc.",
+      "weight": 1.07,
+      "isin": "US3755581036",
+      "sector": "HEALTH CARE",
+      "mv": 30270155.15,
+      "shares": 134021
+    },
+    {
+      "t": "GIS",
+      "n": "General Mills, Inc.",
+      "weight": 0.63,
+      "isin": "US3703341046",
+      "sector": "CONSUMER STAPLES",
+      "mv": 17860360.74,
+      "shares": 413640
+    },
+    {
+      "t": "GLW",
+      "n": "Corning Incorporated",
+      "weight": 1.71,
+      "isin": "US2193501051",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 48305196.32,
+      "shares": 299979
+    },
+    {
+      "t": "HPE",
+      "n": "Hewlett Packard Enterprise Company",
+      "weight": 1.68,
+      "isin": "US42824C1099",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 47332238.1,
+      "shares": 678999
+    },
+    {
+      "t": "HSY",
+      "n": "The Hershey Company",
+      "weight": 0.97,
+      "isin": "US4278661081",
+      "sector": "CONSUMER STAPLES",
+      "mv": 27299837.71,
+      "shares": 112132
+    },
+    {
+      "t": "HUM",
+      "n": "Humana Inc.",
+      "weight": 0.9,
+      "isin": "US4448591028",
+      "sector": "HEALTH CARE",
+      "mv": 25360536.23,
+      "shares": 40716
+    },
+    {
+      "t": "IBM",
+      "n": "International Business Machines Corporation",
+      "weight": 2,
+      "isin": "US4592001014",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 56532669.9,
+      "shares": 141683
+    },
+    {
+      "t": "IE00BLP1HW54",
+      "n": "Aon plc",
+      "weight": 0.68,
+      "isin": "IE00BLP1HW54",
+      "sector": "FINANCIALS",
+      "mv": 19092049.66,
+      "shares": 41355
+    },
+    {
+      "t": "JKHY",
+      "n": "Jack Henry & Associates, Inc.",
+      "weight": 0.51,
+      "isin": "US4262811015",
+      "sector": "FINANCIALS",
+      "mv": 14310618.65,
+      "shares": 65094
+    },
+    {
+      "t": "JNJ",
+      "n": "Johnson & Johnson",
+      "weight": 2.64,
+      "isin": "US4781601046",
+      "sector": "HEALTH CARE",
+      "mv": 74672181.81,
+      "shares": 203693
+    },
+    {
+      "t": "KHC",
+      "n": "The Kraft Heinz Company",
+      "weight": 0.56,
+      "isin": "US5007541064",
+      "sector": "CONSUMER STAPLES",
+      "mv": 15731349.26,
+      "shares": 464218
+    },
+    {
+      "t": "KMB",
+      "n": "Kimberly-Clark Corporation",
+      "weight": 0.43,
+      "isin": "US4943681035",
+      "sector": "CONSUMER STAPLES",
+      "mv": 12235124.87,
+      "shares": 82476
+    },
+    {
+      "t": "KO",
+      "n": "The Coca-Cola Company",
+      "weight": 0.67,
+      "isin": "US1912161007",
+      "sector": "CONSUMER STAPLES",
+      "mv": 19026424.59,
+      "shares": 141235
+    },
+    {
+      "t": "KR",
+      "n": "The Kroger Co.",
+      "weight": 0.72,
+      "isin": "US5010441013",
+      "sector": "CONSUMER STAPLES",
+      "mv": 20460591.2,
+      "shares": 206263
+    },
+    {
+      "t": "LHX",
+      "n": "L3Harris Technologies, Inc.",
+      "weight": 0.51,
+      "isin": "US5024311095",
+      "sector": "INDUSTRIALS",
+      "mv": 14444266.59,
+      "shares": 37924
+    },
+    {
+      "t": "LLY",
+      "n": "Eli Lilly and Company",
+      "weight": 0.65,
+      "isin": "US5324571083",
+      "sector": "HEALTH CARE",
+      "mv": 18490885.07,
+      "shares": 9747
+    },
+    {
+      "t": "LMT",
+      "n": "Lockheed Martin Corporation",
+      "weight": 2.62,
+      "isin": "US5398301094",
+      "sector": "INDUSTRIALS",
+      "mv": 74061698.92,
+      "shares": 85397
+    },
+    {
+      "t": "MCD",
+      "n": "McDonald's Corporation",
+      "weight": 1.44,
+      "isin": "US5801351017",
+      "sector": "CONSUMER DISCRETIONARY",
+      "mv": 40781519.8,
+      "shares": 100030
+    },
+    {
+      "t": "MKC",
+      "n": "McCormick & Company, Incorporated",
+      "weight": 0.48,
+      "isin": "US5797802064",
+      "sector": "CONSUMER STAPLES",
+      "mv": 13510544.87,
+      "shares": 198497
+    },
+    {
+      "t": "MO",
+      "n": "Altria Group, Inc.",
+      "weight": 0.72,
+      "isin": "US02209S1033",
+      "sector": "CONSUMER STAPLES",
+      "mv": 20359093.16,
+      "shares": 184740
+    },
+    {
+      "t": "MRK",
+      "n": "Merck & Co., Inc.",
+      "weight": 1.58,
+      "isin": "US58933Y1055",
+      "sector": "HEALTH CARE",
+      "mv": 44563467.14,
+      "shares": 227099
+    },
+    {
+      "t": "MSI",
+      "n": "Motorola Solutions, Inc.",
+      "weight": 1.98,
+      "isin": "US6200763075",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 55800234.27,
+      "shares": 69270
+    },
+    {
+      "t": "NEE",
+      "n": "NextEra Energy, Inc.",
+      "weight": 0.38,
+      "isin": "US65339F1012",
+      "sector": "UTILITIES",
+      "mv": 10770341.56,
+      "shares": 90779
+    },
+    {
+      "t": "NEM",
+      "n": "Newmont Corporation",
+      "weight": 0.41,
+      "isin": "US6516391066",
+      "sector": "MATERIALS",
+      "mv": 11687044.24,
+      "shares": 76339
+    },
+    {
+      "t": "NI",
+      "n": "NiSource Inc.",
+      "weight": 0.43,
+      "isin": "US65473P1057",
+      "sector": "UTILITIES",
+      "mv": 12183411.61,
+      "shares": 197918
+    },
+    {
+      "t": "NOC",
+      "n": "Northrop Grumman Corporation",
+      "weight": 1.56,
+      "isin": "US6668071029",
+      "sector": "INDUSTRIALS",
+      "mv": 44139784.77,
+      "shares": 54571
+    },
+    {
+      "t": "ORLY",
+      "n": "O'Reilly Automotive, Inc.",
+      "weight": 0.51,
+      "isin": "US67103H1077",
+      "sector": "CONSUMER DISCRETIONARY",
+      "mv": 14343659.71,
+      "shares": 115303
+    },
+    {
+      "t": "PEG",
+      "n": "Public Service Enterprise Group Incorporated",
+      "weight": 0.39,
+      "isin": "US7445731067",
+      "sector": "UTILITIES",
+      "mv": 11088194.31,
+      "shares": 104614
+    },
+    {
+      "t": "PEP",
+      "n": "PepsiCo, Inc.",
+      "weight": 0.57,
+      "isin": "US7134481081",
+      "sector": "CONSUMER STAPLES",
+      "mv": 16202189.67,
+      "shares": 80583
+    },
+    {
+      "t": "PFE",
+      "n": "Pfizer Inc.",
+      "weight": 1.01,
+      "isin": "US7170811035",
+      "sector": "HEALTH CARE",
+      "mv": 28608840.56,
+      "shares": 768932
+    },
+    {
+      "t": "PG",
+      "n": "The Procter & Gamble Company",
+      "weight": 0.48,
+      "isin": "US7427181091",
+      "sector": "CONSUMER STAPLES",
+      "mv": 13666459.59,
+      "shares": 54356
+    },
+    {
+      "t": "PGR",
+      "n": "The Progressive Corporation",
+      "weight": 1.81,
+      "isin": "US7433151039",
+      "sector": "FINANCIALS",
+      "mv": 51003032.87,
+      "shares": 156377
+    },
+    {
+      "t": "PM",
+      "n": "Philip Morris International Inc.",
+      "weight": 0.44,
+      "isin": "US7181721090",
+      "sector": "CONSUMER STAPLES",
+      "mv": 12499830.6,
+      "shares": 47886
+    },
+    {
+      "t": "PNW",
+      "n": "Pinnacle West Capital Corporation",
+      "weight": 0.69,
+      "isin": "US7234841010",
+      "sector": "UTILITIES",
+      "mv": 19465573.76,
+      "shares": 136859
+    },
+    {
+      "t": "PPL",
+      "n": "PPL Corporation",
+      "weight": 0.58,
+      "isin": "US69351T1060",
+      "sector": "UTILITIES",
+      "mv": 16347868.32,
+      "shares": 345167
+    },
+    {
+      "t": "ROP",
+      "n": "Roper Technologies, Inc.",
+      "weight": 1.78,
+      "isin": "US7766961061",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 50256110.45,
+      "shares": 76497
+    },
+    {
+      "t": "ROYAL BANK OF CANADA 4.05 % 12/21/2026",
+      "n": "Royal Bank of Canada 4.05 % 12/21/2026",
+      "weight": 0.54,
+      "sector": "-",
+      "mv": 15293810.79,
+      "shares": 10600000
+    },
+    {
+      "t": "RSG",
+      "n": "Republic Services, Inc.",
+      "weight": 1.63,
+      "isin": "US7607591002",
+      "sector": "INDUSTRIALS",
+      "mv": 46053629.41,
+      "shares": 131500
+    },
+    {
+      "t": "SJM",
+      "n": "The J. M. Smucker Company",
+      "weight": 1.97,
+      "isin": "US8326964058",
+      "sector": "CONSUMER STAPLES",
+      "mv": 55737311.89,
+      "shares": 307827
+    },
+    {
+      "t": "SO",
+      "n": "The Southern Company",
+      "weight": 1.35,
+      "isin": "US8425871071",
+      "sector": "UTILITIES",
+      "mv": 38192498.59,
+      "shares": 288449
+    },
+    {
+      "t": "SRE",
+      "n": "Sempra",
+      "weight": 0.38,
+      "isin": "US8168511090",
+      "sector": "UTILITIES",
+      "mv": 10764641.71,
+      "shares": 95663
+    },
+    {
+      "t": "T",
+      "n": "AT&T Inc.",
+      "weight": 1.11,
+      "isin": "US00206R1023",
+      "sector": "COMMUNICATION SERVICES",
+      "mv": 31416762.7,
+      "shares": 921978
+    },
+    {
+      "t": "TMUS",
+      "n": "T-Mobile US, Inc.",
+      "weight": 0.68,
+      "isin": "US8725901040",
+      "sector": "COMMUNICATION SERVICES",
+      "mv": 19238028.36,
+      "shares": 80839
+    },
+    {
+      "t": "TRV",
+      "n": "The Travelers Companies, Inc.",
+      "weight": 0.72,
+      "isin": "US89417E1091",
+      "sector": "FINANCIALS",
+      "mv": 20347993.36,
+      "shares": 37091
+    },
+    {
+      "t": "TXN",
+      "n": "Texas Instruments Incorporated",
+      "weight": 1.89,
+      "isin": "US8825081040",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 53396023.13,
+      "shares": 123416
+    },
+    {
+      "t": "US22822V1017",
+      "n": "CROWN CASTLE INC",
+      "weight": 0.63,
+      "isin": "US22822V1017",
+      "sector": "REAL ESTATE",
+      "mv": 17754969.15,
+      "shares": 136701
+    },
+    {
+      "t": "US2567461080",
+      "n": "Dollar Tree, Inc.",
+      "weight": 0.14,
+      "isin": "US2567461080",
+      "sector": "CONSUMER STAPLES",
+      "mv": 3818135.58,
+      "shares": 17511
+    },
+    {
+      "t": "US29444U7000",
+      "n": "Equinix Inc",
+      "weight": 0.32,
+      "isin": "US29444U7000",
+      "sector": "REAL ESTATE",
+      "mv": 8954128.9,
+      "shares": 5887
+    },
+    {
+      "t": "US29476L1070",
+      "n": "VIVMARK RESIDENTIAL",
+      "weight": 0.46,
+      "isin": "US29476L1070",
+      "sector": "REAL ESTATE",
+      "mv": 12895522.84,
+      "shares": 136013
+    },
+    {
+      "t": "US7561091049",
+      "n": "REALTY INCOME CORP",
+      "weight": 0.91,
+      "isin": "US7561091049",
+      "sector": "REAL ESTATE",
+      "mv": 25718126,
+      "shares": 306622
+    },
+    {
+      "t": "US8793601050",
+      "n": "Teledyne Technologies Incorporated",
+      "weight": 2.87,
+      "isin": "US8793601050",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 80989832.99,
+      "shares": 84295
+    },
+    {
+      "t": "US9026531049",
+      "n": "UDR INC",
+      "weight": 0.44,
+      "isin": "US9026531049",
+      "sector": "REAL ESTATE",
+      "mv": 12535165.05,
+      "shares": 234394
+    },
+    {
+      "t": "US95040Q1040",
+      "n": "Welltower Inc.",
+      "weight": 0.67,
+      "isin": "US95040Q1040",
+      "sector": "REAL ESTATE",
+      "mv": 18897382.19,
+      "shares": 51679
+    },
+    {
+      "t": "VZ",
+      "n": "Verizon Communications Inc..",
+      "weight": 1.14,
+      "isin": "US92343V1044",
+      "sector": "COMMUNICATION SERVICES",
+      "mv": 32160905.29,
+      "shares": 444880
+    },
+    {
+      "t": "WEC",
+      "n": "WEC Energy Group, Inc.",
+      "weight": 1.02,
+      "isin": "US92939U1060",
+      "sector": "UTILITIES",
+      "mv": 28690209.51,
+      "shares": 173490
+    },
+    {
+      "t": "WM",
+      "n": "Waste Management, Inc.",
+      "weight": 1.99,
+      "isin": "US94106L1098",
+      "sector": "INDUSTRIALS",
+      "mv": 56146197.09,
+      "shares": 164652
+    },
+    {
+      "t": "WMT",
+      "n": "Walmart Inc.",
+      "weight": 0.25,
+      "isin": "US9311421039",
+      "sector": "CONSUMER STAPLES",
+      "mv": 7168512.47,
+      "shares": 40803
+    },
+    {
+      "t": "WTW",
+      "n": "WILLIS TOWERS WATSON PLC",
+      "weight": 0.75,
+      "isin": "IE00BDB6Q211",
+      "sector": "FINANCIALS",
+      "mv": 21101960.33,
+      "shares": 42383
+    },
+    {
+      "t": "XEL",
+      "n": "Xcel Energy Inc.",
+      "weight": 0.73,
+      "isin": "US98389B1008",
+      "sector": "UTILITIES",
+      "mv": 20483415.54,
+      "shares": 182125
+    },
+    {
+      "t": "YUM",
+      "n": "Yum! Brands, Inc.",
+      "weight": 0.99,
+      "isin": "US9884981013",
+      "sector": "CONSUMER DISCRETIONARY",
+      "mv": 28037499.68,
+      "shares": 117324
+    }
+  ]
+}

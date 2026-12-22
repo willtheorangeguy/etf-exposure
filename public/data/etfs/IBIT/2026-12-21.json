@@ -1,0 +1,35 @@
+{
+  "id": 9,
+  "as_of_date": "2026-12-21",
+  "source": "url",
+  "source_url": "https://www.blackrock.com/ca/investors/en/products/340780/fund/1464253357814.ajax?fileType=csv&fileName=IBIT_holdings&dataType=fund",
+  "created_at": "2026-12-22T19:22:08.482Z",
+  "partial": false,
+  "content_hash": "79de74197977e244b2f35e1221641d1d2eac3170fbedc254c27cfea2038628f3",
+  "holdings": [
+    {
+      "t": "BTC",
+      "n": "BITCOIN",
+      "weight": 99.98000199980001,
+      "sector": "-",
+      "mv": 335224178.3,
+      "shares": 698460.85
+    },
+    {
+      "t": "CAD",
+      "n": "CAD CASH",
+      "weight": 0.009999000099990002,
+      "sector": "-",
+      "mv": 22787.09,
+      "shares": 228
+    },
+    {
+      "t": "USD",
+      "n": "USD CASH",
+      "weight": 0.009999000099990002,
+      "sector": "-",
+      "mv": 17307.54,
+      "shares": 11561.16
+    }
+  ]
+}

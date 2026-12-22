@@ -1,0 +1,60 @@
+{
+  "id": 4,
+  "as_of_date": "2026-11-30",
+  "source": "url",
+  "source_url": "https://www.vanguard.ca/en/product/etf/equity/9563/vanguard-sp-500-index-etf",
+  "created_at": "2026-12-22T19:22:08.482Z",
+  "partial": false,
+  "content_hash": "3ea1e448fd7fe60d6796df2c6f52f2b805a77550cde97251530bfbe37388b1a1",
+  "holdings": [
+    {
+      "t": "CAD",
+      "n": "Canadian Dollar",
+      "weight": 0.01199,
+      "region": "CA"
+    },
+    {
+      "t": "CAD",
+      "n": "CAD/USD FWD 20261201",
+      "weight": -0.01018
+    },
+    {
+      "t": "CAD",
+      "n": "CAD/USD FWD 20261201",
+      "weight": -0.01018
+    },
+    {
+      "t": "CAD",
+      "n": "CAD/USD FWD 20261201",
+      "weight": -0.04073
+    },
+    {
+      "t": "USD",
+      "n": "USD/CAD FWD 20261201",
+      "weight": 0.04073
+    },
+    {
+      "t": "USD",
+      "n": "USD/CAD FWD 20261201",
+      "weight": 0.01018
+    },
+    {
+      "t": "USD",
+      "n": "USD/CAD FWD 20261201",
+      "weight": 0.01018
+    },
+    {
+      "t": "USD",
+      "n": "US Dollar",
+      "weight": 0.00165,
+      "region": "US"
+    },
+    {
+      "t": "VOO",
+      "n": "Vanguard S&P 500 ETF",
+      "weight": 99.98635,
+      "isin": "US9229083632",
+      "region": "US"
+    }
+  ]
+}

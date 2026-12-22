@@ -1,0 +1,55 @@
+{
+  "id": 10,
+  "as_of_date": "2026-12-18",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZAPR_20261218.xlsx",
+  "created_at": "2026-12-22T19:22:08.482Z",
+  "partial": false,
+  "content_hash": "ed2ae8a4fbc9417f6e4f8dc342d3bc5669f7aaa76c7a5acea7e2150a7e59e054",
+  "holdings": [
+    {
+      "t": "733140062 BMOMOOTC PUT OPTIONS",
+      "n": "733140062 BMOMOOTC PUT OPTIONS",
+      "weight": 1.23,
+      "sector": "-"
+    },
+    {
+      "t": "733140074 BMOMOOTC PUT OPTIONS",
+      "n": "733140074 BMOMOOTC PUT OPTIONS",
+      "weight": -0.36,
+      "sector": "-"
+    },
+    {
+      "t": "733140082 BMOMOOTC CALL OPTIONS",
+      "n": "733140082 BMOMOOTC CALL OPTIONS",
+      "weight": -3.95,
+      "sector": "-"
+    },
+    {
+      "t": "CA05574C1086",
+      "n": "BMO S&P 500 Hedged to CAD Index ETF",
+      "weight": 103.11,
+      "isin": "CA05574C1086",
+      "sector": "-",
+      "mv": 121114724.41,
+      "shares": 1248600
+    },
+    {
+      "t": "CA05602J1093",
+      "n": "BMO Money Market Fund (ETF Series)",
+      "weight": 0.06,
+      "isin": "CA05602J1093",
+      "sector": "-",
+      "mv": 72145.76,
+      "shares": 1446
+    },
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -0.09,
+      "sector": "-",
+      "mv": -106698.39,
+      "shares": 1
+    }
+  ]
+}

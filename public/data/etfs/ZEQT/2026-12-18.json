@@ -1,0 +1,73 @@
+{
+  "id": 10,
+  "as_of_date": "2026-12-18",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZEQT_20261218.xlsx",
+  "created_at": "2026-12-22T19:22:08.482Z",
+  "partial": false,
+  "content_hash": "d67dde07f1bf3c61dd78e0eb5057ed834aa85e684b9daa6b3c753d74a0115810",
+  "holdings": [
+    {
+      "t": "CA05574G1090",
+      "n": "BMO S&P/TSX Capped Composite Index ETF",
+      "weight": 25.09,
+      "isin": "CA05574G1090",
+      "sector": "-",
+      "mv": 321003501.69,
+      "shares": 6871937
+    },
+    {
+      "t": "CA05575T1003",
+      "n": "BMO S&P 500 Index ETF",
+      "weight": 46.75,
+      "isin": "CA05575T1003",
+      "sector": "-",
+      "mv": 598022228.56,
+      "shares": 5176390
+    },
+    {
+      "t": "CA05576Y1088",
+      "n": "BMO MSCI Emerging Markets Index ETF",
+      "weight": 8.39,
+      "isin": "CA05576Y1088",
+      "sector": "-",
+      "mv": 107299604.56,
+      "shares": 3587742
+    },
+    {
+      "t": "CA05579E1097",
+      "n": "BMO MSCI EAFE Index ETF",
+      "weight": 16.09,
+      "isin": "CA05579E1097",
+      "sector": "-",
+      "mv": 205890046.99,
+      "shares": 6822198
+    },
+    {
+      "t": "CA05589W2067",
+      "n": "BMO S&P US Small Cap Index ETF",
+      "weight": 1.22,
+      "isin": "CA05589W2067",
+      "sector": "-",
+      "mv": 15627864.97,
+      "shares": 305216
+    },
+    {
+      "t": "CA05589X1050",
+      "n": "BMO S&P US Mid Cap Index ETF",
+      "weight": 2.46,
+      "isin": "CA05589X1050",
+      "sector": "-",
+      "mv": 31484188.46,
+      "shares": 570405
+    },
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -0.01,
+      "sector": "-",
+      "mv": -99213.19,
+      "shares": 1
+    }
+  ]
+}

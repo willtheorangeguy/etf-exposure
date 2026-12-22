@@ -1,0 +1,28 @@
+{
+  "id": 10,
+  "as_of_date": "2026-12-18",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZXLR_20261218.xlsx",
+  "created_at": "2026-12-22T19:22:08.482Z",
+  "partial": false,
+  "content_hash": "d7ff0d98f07372f46af5ae8f66300270e207e98701424f46c9cf1666a5421061",
+  "holdings": [
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -0.36,
+      "sector": "-",
+      "mv": -57582.32,
+      "shares": 1
+    },
+    {
+      "t": "US81369Y8600",
+      "n": "STATE STREET REAL ESTATE SELECT SECTOR SPDR ETF",
+      "weight": 100.36,
+      "isin": "US81369Y8600",
+      "sector": "-",
+      "mv": 15959837.58,
+      "shares": 249726
+    }
+  ]
+}

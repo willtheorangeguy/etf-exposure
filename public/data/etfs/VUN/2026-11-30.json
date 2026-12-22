@@ -1,0 +1,50 @@
+{
+  "id": 4,
+  "as_of_date": "2026-11-30",
+  "source": "url",
+  "source_url": "https://www.vanguard.ca/en/product/etf/equity/9557/vanguard-morningstar-us-total-market-index-etf",
+  "created_at": "2026-12-22T19:22:08.482Z",
+  "partial": false,
+  "content_hash": "8e94718ccc0dea27600dda3a58aee9c291e877e32b252ab47c99c6b39093d6a4",
+  "holdings": [
+    {
+      "t": "CAD",
+      "n": "Canadian Dollar",
+      "weight": 0.00945,
+      "region": "CA"
+    },
+    {
+      "t": "CAD",
+      "n": "CAD/USD FWD 20261216",
+      "weight": 0.00676
+    },
+    {
+      "t": "CAD",
+      "n": "CAD/USD FWD 20261216",
+      "weight": -0.00699
+    },
+    {
+      "t": "CAD",
+      "n": "CAD/USD FWD 20261201",
+      "weight": -0.02055
+    },
+    {
+      "t": "USD",
+      "n": "USD/CAD FWD 20261201",
+      "weight": 0.02055
+    },
+    {
+      "t": "USD",
+      "n": "US Dollar",
+      "weight": 0.00842,
+      "region": "US"
+    },
+    {
+      "t": "VTI",
+      "n": "Vanguard Morningstar Total Stock Market ETF",
+      "weight": 99.98236,
+      "isin": "US9229087690",
+      "region": "US"
+    }
+  ]
+}

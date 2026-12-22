@@ -1,0 +1,28 @@
+{
+  "id": 10,
+  "as_of_date": "2026-12-18",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZXLY_20261218.xlsx",
+  "created_at": "2026-12-22T19:22:08.482Z",
+  "partial": false,
+  "content_hash": "dd63ce841368889dc96d967ab2764203958123f35879566f7048b7a120383424",
+  "holdings": [
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -0.82,
+      "sector": "-",
+      "mv": -86000.89,
+      "shares": 1
+    },
+    {
+      "t": "US81369Y4070",
+      "n": "STATE STREET CONSUMER DISCRETIONARY SELECT SECTOR SPDR ETF",
+      "weight": 100.82,
+      "isin": "US81369Y4070",
+      "sector": "-",
+      "mv": 10603168.59,
+      "shares": 62461
+    }
+  ]
+}

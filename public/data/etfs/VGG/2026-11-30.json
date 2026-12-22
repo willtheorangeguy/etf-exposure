@@ -1,0 +1,30 @@
+{
+  "id": 4,
+  "as_of_date": "2026-11-30",
+  "source": "url",
+  "source_url": "https://www.vanguard.ca/en/product/etf/equity/9566/vanguard-us-dividend-appreciation-index-etf",
+  "created_at": "2026-12-22T19:22:08.482Z",
+  "partial": false,
+  "content_hash": "1f626cc2d687583917bd1f547303b6aadaae1ab3450f656420531b217ed61c3f",
+  "holdings": [
+    {
+      "t": "CAD",
+      "n": "Canadian Dollar",
+      "weight": 0.00832,
+      "region": "CA"
+    },
+    {
+      "t": "USD",
+      "n": "US Dollar",
+      "weight": 0.01819,
+      "region": "US"
+    },
+    {
+      "t": "VIG",
+      "n": "Vanguard Dividend Appreciation ETF",
+      "weight": 99.97349,
+      "isin": "US9219088443",
+      "region": "US"
+    }
+  ]
+}
