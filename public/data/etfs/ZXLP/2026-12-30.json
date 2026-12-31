@@ -1,0 +1,28 @@
+{
+  "id": 11,
+  "as_of_date": "2026-12-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZXLP_20261230.xlsx",
+  "created_at": "2026-12-31T21:20:56.196Z",
+  "partial": false,
+  "content_hash": "632112933a66211f3a310bede5e510f3db009aee1e8659dc5ce03fe935da305f",
+  "holdings": [
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -3.17,
+      "sector": "-",
+      "mv": -491872.84,
+      "shares": 1
+    },
+    {
+      "t": "US81369Y3080",
+      "n": "STATE STREET CONSUMER STAPLES SELECT SECTOR SPDR ETF",
+      "weight": 103.17,
+      "isin": "US81369Y3080",
+      "sector": "-",
+      "mv": 16012259.48,
+      "shares": 125971
+    }
+  ]
+}

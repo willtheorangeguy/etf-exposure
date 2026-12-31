@@ -1,0 +1,91 @@
+{
+  "id": 10,
+  "as_of_date": "2026-12-30",
+  "source": "url",
+  "source_url": "https://www.blackrock.com/ca/investors/en/products/239838/ishares-sptsx-capped-consumer-staples-index-etf/1464253357814.ajax?fileType=csv&fileName=XST_holdings&dataType=fund",
+  "created_at": "2026-12-31T21:20:56.196Z",
+  "partial": false,
+  "content_hash": "fe6a6b9b9faabaeaed462ca964c83853c75fb919365bdc298ba1d26a3e424e4b",
+  "holdings": [
+    {
+      "t": "ATD",
+      "n": "ALIMENTATION COUCHE TARD INC",
+      "weight": 26.054789042191562,
+      "sector": "Consumer Staples",
+      "mv": 115942775.14,
+      "shares": 1296754
+    },
+    {
+      "t": "CAD",
+      "n": "CAD CASH",
+      "weight": 0.09998000399920016,
+      "sector": "Cash and/or Derivatives",
+      "mv": 439413.17,
+      "shares": 439413
+    },
+    {
+      "t": "EMP.A",
+      "n": "EMPIRE CLASS A",
+      "weight": 4.319136172765448,
+      "sector": "Consumer Staples",
+      "mv": 19221942.96,
+      "shares": 434984
+    },
+    {
+      "t": "L",
+      "n": "LOBLAW COMPANIES LTD",
+      "weight": 24.615076984603082,
+      "sector": "Consumer Staples",
+      "mv": 109521324.79,
+      "shares": 1537573
+    },
+    {
+      "t": "MFI",
+      "n": "MAPLE LEAF FOODS",
+      "weight": 1.6796640671865626,
+      "sector": "Consumer Staples",
+      "mv": 7454889,
+      "shares": 261300
+    },
+    {
+      "t": "MRU",
+      "n": "METRO",
+      "weight": 15.516896620675865,
+      "sector": "Consumer Staples",
+      "mv": 69023180.16,
+      "shares": 726254
+    },
+    {
+      "t": "NWC",
+      "n": "NORTH WEST COMPANY INC",
+      "weight": 2.4195160967806437,
+      "sector": "Consumer Staples",
+      "mv": 10751698.5,
+      "shares": 166693
+    },
+    {
+      "t": "PBH",
+      "n": "PREMIUM BRANDS HOLDINGS",
+      "weight": 3.009398120375925,
+      "sector": "Consumer Staples",
+      "mv": 13370560,
+      "shares": 164500
+    },
+    {
+      "t": "SAP",
+      "n": "SAPUTO",
+      "weight": 7.988402319536093,
+      "sector": "Consumer Staples",
+      "mv": 35527596.3,
+      "shares": 812245
+    },
+    {
+      "t": "WN",
+      "n": "GEORGE WESTON",
+      "weight": 14.297140571885624,
+      "sector": "Consumer Staples",
+      "mv": 63608757.7,
+      "shares": 535202
+    }
+  ]
+}

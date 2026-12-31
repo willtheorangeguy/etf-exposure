@@ -1,0 +1,226 @@
+{
+  "id": 11,
+  "as_of_date": "2026-12-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZBK_20261230.xlsx",
+  "created_at": "2026-12-31T21:20:56.196Z",
+  "partial": false,
+  "content_hash": "33d48415ebd16443d279e8d88402a2a4df0d6c49eb6ef9c2c2756eaab958858f",
+  "holdings": [
+    {
+      "t": "BAC",
+      "n": "Bank of America Corporation",
+      "weight": 4,
+      "isin": "US0605051046",
+      "sector": "FINANCIALS",
+      "mv": 19347743.56,
+      "shares": 287149
+    },
+    {
+      "t": "C",
+      "n": "Citigroup Inc.",
+      "weight": 4.31,
+      "isin": "US1729674242",
+      "sector": "FINANCIALS",
+      "mv": 20863792.93,
+      "shares": 130688
+    },
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -0.48,
+      "sector": "-",
+      "mv": -2336125.72,
+      "shares": 1
+    },
+    {
+      "t": "CFG",
+      "n": "Citizens Financial Group, Inc.",
+      "weight": 4.17,
+      "isin": "US1746101054",
+      "sector": "FINANCIALS",
+      "mv": 20178928.67,
+      "shares": 254290
+    },
+    {
+      "t": "CFR",
+      "n": "Cullen/Frost Bankers, Inc.",
+      "weight": 4.17,
+      "isin": "US2298991090",
+      "sector": "FINANCIALS",
+      "mv": 20184520.38,
+      "shares": 110679
+    },
+    {
+      "t": "EWBC",
+      "n": "East West Bancorp, Inc.",
+      "weight": 4.64,
+      "isin": "US27579R1041",
+      "sector": "FINANCIALS",
+      "mv": 22457713.44,
+      "shares": 137637
+    },
+    {
+      "t": "FHN",
+      "n": "First Horizon Corporation",
+      "weight": 4.34,
+      "isin": "US3205171057",
+      "sector": "FINANCIALS",
+      "mv": 21001808.87,
+      "shares": 721680
+    },
+    {
+      "t": "FITB",
+      "n": "Fifth Third Bancorp",
+      "weight": 4.54,
+      "isin": "US3167731005",
+      "sector": "FINANCIALS",
+      "mv": 21960002.36,
+      "shares": 328026
+    },
+    {
+      "t": "GS",
+      "n": "The Goldman Sachs Group, Inc.",
+      "weight": 4.15,
+      "isin": "US38141G1040",
+      "sector": "FINANCIALS",
+      "mv": 20083491.2,
+      "shares": 17330
+    },
+    {
+      "t": "HBAN",
+      "n": "Huntington Bancshares Incorporated",
+      "weight": 4.18,
+      "isin": "US4461501045",
+      "sector": "FINANCIALS",
+      "mv": 20219767.58,
+      "shares": 1056882
+    },
+    {
+      "t": "JPM",
+      "n": "JPMorgan Chase & Co.",
+      "weight": 4.61,
+      "isin": "US46625H1005",
+      "sector": "FINANCIALS",
+      "mv": 22316815.58,
+      "shares": 50184
+    },
+    {
+      "t": "KEY",
+      "n": "KeyCorp",
+      "weight": 4.32,
+      "isin": "US4932671088",
+      "sector": "FINANCIALS",
+      "mv": 20922333.12,
+      "shares": 811483
+    },
+    {
+      "t": "MTB",
+      "n": "M&T Bank Corporation",
+      "weight": 4.23,
+      "isin": "US55261F1049",
+      "sector": "FINANCIALS",
+      "mv": 20470184.74,
+      "shares": 75044
+    },
+    {
+      "t": "PNC",
+      "n": "The PNC Financial Services Group, Inc.",
+      "weight": 4.38,
+      "isin": "US6934751057",
+      "sector": "FINANCIALS",
+      "mv": 21191817.73,
+      "shares": 73286
+    },
+    {
+      "t": "PNFP",
+      "n": "Pinnacle Financial Partners, Inc.",
+      "weight": 4.54,
+      "isin": "US72348N1090",
+      "sector": "FINANCIALS",
+      "mv": 21968433.58,
+      "shares": 178189
+    },
+    {
+      "t": "RF",
+      "n": "Regions Financial Corporation",
+      "weight": 4.26,
+      "isin": "US7591EP1005",
+      "sector": "FINANCIALS",
+      "mv": 20607457.7,
+      "shares": 591672
+    },
+    {
+      "t": "SSB",
+      "n": "SouthState Bank Corporation",
+      "weight": 4.29,
+      "isin": "US84472E1029",
+      "sector": "FINANCIALS",
+      "mv": 20764175.82,
+      "shares": 166685
+    },
+    {
+      "t": "TFC",
+      "n": "Truist Financial Corporation",
+      "weight": 4.37,
+      "isin": "US89832Q1094",
+      "sector": "FINANCIALS",
+      "mv": 21136859.86,
+      "shares": 348475
+    },
+    {
+      "t": "UMBF",
+      "n": "UMB Financial Corporation",
+      "weight": 4.22,
+      "isin": "US9027881088",
+      "sector": "FINANCIALS",
+      "mv": 20400993.08,
+      "shares": 125198
+    },
+    {
+      "t": "US31946M1036",
+      "n": "First Citizens BancShares, Inc.",
+      "weight": 4.83,
+      "isin": "US31946M1036",
+      "sector": "FINANCIALS",
+      "mv": 23383141.33,
+      "shares": 8148
+    },
+    {
+      "t": "USB",
+      "n": "U.S. Bancorp",
+      "weight": 4.46,
+      "isin": "US9029733048",
+      "sector": "FINANCIALS",
+      "mv": 21558966.91,
+      "shares": 284023
+    },
+    {
+      "t": "WFC",
+      "n": "Wells Fargo & Company",
+      "weight": 4.68,
+      "isin": "US9497461015",
+      "sector": "FINANCIALS",
+      "mv": 22652303.28,
+      "shares": 200054
+    },
+    {
+      "t": "WTFC",
+      "n": "Wintrust Financial Corporation",
+      "weight": 4.5,
+      "isin": "US97650W1080",
+      "sector": "FINANCIALS",
+      "mv": 21773047.34,
+      "shares": 116784
+    },
+    {
+      "t": "ZION",
+      "n": "Zions Bancorporation, National Association",
+      "weight": 4.28,
+      "isin": "US9897011071",
+      "sector": "FINANCIALS",
+      "mv": 20723954.45,
+      "shares": 259460
+    }
+  ]
+}

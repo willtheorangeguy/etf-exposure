@@ -1,0 +1,99 @@
+{
+  "id": 10,
+  "as_of_date": "2026-12-30",
+  "source": "url",
+  "source_url": "https://www.blackrock.com/ca/investors/en/products/239532/ishares-equal-weight-banc-lifeco-etf/1464253357814.ajax?fileType=csv&fileName=CEW_holdings&dataType=fund",
+  "created_at": "2026-12-31T21:20:56.196Z",
+  "partial": false,
+  "content_hash": "99c2780bf7181bf6c650808bb2fcde9205743b1a519dd11016779d0e171b7f00",
+  "holdings": [
+    {
+      "t": "BMO",
+      "n": "BANK OF MONTREAL",
+      "weight": 9.55,
+      "sector": "Financials",
+      "mv": 38402452.27,
+      "shares": 179543
+    },
+    {
+      "t": "BNS",
+      "n": "BANK OF NOVA SCOTIA",
+      "weight": 9.75,
+      "sector": "Financials",
+      "mv": 39200775.87,
+      "shares": 337269
+    },
+    {
+      "t": "CAD",
+      "n": "CAD CASH",
+      "weight": 0.35,
+      "sector": "Cash and/or Derivatives",
+      "mv": 1411043.42,
+      "shares": 1411043
+    },
+    {
+      "t": "CM",
+      "n": "CANADIAN IMPERIAL BANK OF COMMERCE",
+      "weight": 10.22,
+      "sector": "Financials",
+      "mv": 41114673.6,
+      "shares": 273824
+    },
+    {
+      "t": "GWO",
+      "n": "GREAT WEST LIFECO INC",
+      "weight": 10.21,
+      "sector": "Financials",
+      "mv": 41049262.72,
+      "shares": 432644
+    },
+    {
+      "t": "IAG",
+      "n": "IA FINANCIAL INC",
+      "weight": 10.08,
+      "sector": "Financials",
+      "mv": 40541485.98,
+      "shares": 187666
+    },
+    {
+      "t": "MFC",
+      "n": "MANULIFE FINANCIAL",
+      "weight": 9.83,
+      "sector": "Financials",
+      "mv": 39536253.9,
+      "shares": 671814
+    },
+    {
+      "t": "NA",
+      "n": "NATIONAL BANK OF CANADA",
+      "weight": 10.5,
+      "sector": "Financials",
+      "mv": 42211439.45,
+      "shares": 202385
+    },
+    {
+      "t": "RY",
+      "n": "ROYAL BANK OF CANADA",
+      "weight": 9.91,
+      "sector": "Financials",
+      "mv": 39846952.88,
+      "shares": 151717
+    },
+    {
+      "t": "SLF",
+      "n": "SUN LIFE FINANCIAL INC",
+      "weight": 9.93,
+      "sector": "Financials",
+      "mv": 39936591.63,
+      "shares": 401817
+    },
+    {
+      "t": "TD",
+      "n": "TORONTO DOMINION",
+      "weight": 9.66,
+      "sector": "Financials",
+      "mv": 38863032.28,
+      "shares": 246062
+    }
+  ]
+}

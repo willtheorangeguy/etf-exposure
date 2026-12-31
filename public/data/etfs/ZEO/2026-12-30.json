@@ -1,0 +1,118 @@
+{
+  "id": 11,
+  "as_of_date": "2026-12-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZEO_20261230.xlsx",
+  "created_at": "2026-12-31T21:20:56.196Z",
+  "partial": false,
+  "content_hash": "79f37fe842005b8cb82b2accf3049a84ff834649b2cb197676f63f913f0ee728",
+  "holdings": [
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -0.37996200379962003,
+      "sector": "-",
+      "mv": -1775929.66,
+      "shares": 1
+    },
+    {
+      "t": "CNQ",
+      "n": "Canadian Natural Resources Limited",
+      "weight": 8.64913508649135,
+      "isin": "CA1363851017",
+      "sector": "ENERGY",
+      "mv": 40137243.27,
+      "shares": 600767
+    },
+    {
+      "t": "CVE",
+      "n": "Cenovus Energy Inc.",
+      "weight": 7.669233076692331,
+      "isin": "CA15135U1093",
+      "sector": "ENERGY",
+      "mv": 35590781.38,
+      "shares": 935123
+    },
+    {
+      "t": "ENB",
+      "n": "Enbridge Inc.",
+      "weight": 9.26907309269073,
+      "isin": "CA29250N1050",
+      "sector": "ENERGY",
+      "mv": 43016152.02,
+      "shares": 604754
+    },
+    {
+      "t": "IMO",
+      "n": "Imperial Oil Limited",
+      "weight": 8.729127087291271,
+      "isin": "CA4530384086",
+      "sector": "ENERGY",
+      "mv": 40487263.2,
+      "shares": 235528
+    },
+    {
+      "t": "KEY",
+      "n": "Keyera Corp.",
+      "weight": 9.24907509249075,
+      "isin": "CA4932711001",
+      "sector": "ENERGY",
+      "mv": 42896437.32,
+      "shares": 744213
+    },
+    {
+      "t": "PPL",
+      "n": "Pembina Pipeline Corporation",
+      "weight": 10.27897210278972,
+      "isin": "CA7063271034",
+      "sector": "ENERGY",
+      "mv": 47682236.3,
+      "shares": 626162
+    },
+    {
+      "t": "SOBO",
+      "n": "South Bow Corporation",
+      "weight": 9.329067093290671,
+      "isin": "CA83671M1059",
+      "sector": "ENERGY",
+      "mv": 43294408.32,
+      "shares": 817184
+    },
+    {
+      "t": "SU",
+      "n": "Suncor Energy Inc.",
+      "weight": 9.58904109589041,
+      "isin": "CA8672241079",
+      "sector": "ENERGY",
+      "mv": 44491594.2,
+      "shares": 450092
+    },
+    {
+      "t": "TOU",
+      "n": "Tourmaline Oil Corp.",
+      "weight": 9.049095090490951,
+      "isin": "CA89156V1067",
+      "sector": "ENERGY",
+      "mv": 41974966.89,
+      "shares": 667647
+    },
+    {
+      "t": "TRP",
+      "n": "TC Energy Corporation",
+      "weight": 10.33896610338966,
+      "isin": "CA87807B1076",
+      "sector": "ENERGY",
+      "mv": 47972615.48,
+      "shares": 484474
+    },
+    {
+      "t": "WCP",
+      "n": "Whitecap Resources Inc.",
+      "weight": 8.229177082291772,
+      "isin": "CA96467A2002",
+      "sector": "ENERGY",
+      "mv": 38167719.05,
+      "shares": 2331565
+    }
+  ]
+}

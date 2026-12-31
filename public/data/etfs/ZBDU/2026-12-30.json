@@ -1,0 +1,442 @@
+{
+  "id": 11,
+  "as_of_date": "2026-12-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZBDU_20261230.xlsx",
+  "created_at": "2026-12-31T21:20:56.196Z",
+  "partial": false,
+  "content_hash": "ca05a271b0866673b2316dcae9cb00e9b9791c6efb8db14b8b82e4403e62310c",
+  "holdings": [
+    {
+      "t": "AAPL",
+      "n": "Apple Inc.",
+      "weight": 3.578926322103369,
+      "isin": "US0378331005",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 399776.36,
+      "shares": 815
+    },
+    {
+      "t": "ABBV",
+      "n": "AbbVie Inc.",
+      "weight": 4.458662401279616,
+      "isin": "US00287Y1091",
+      "sector": "HEALTH CARE",
+      "mv": 498799.28,
+      "shares": 1184
+    },
+    {
+      "t": "ABT",
+      "n": "Abbott Laboratories",
+      "weight": 2.0393881835449363,
+      "isin": "US0028241000",
+      "sector": "HEALTH CARE",
+      "mv": 228476.38,
+      "shares": 1421
+    },
+    {
+      "t": "ADI",
+      "n": "Analog Devices, Inc.",
+      "weight": 0.859742077376787,
+      "isin": "US0326541051",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 96684.68,
+      "shares": 189
+    },
+    {
+      "t": "BAC",
+      "n": "Bank of America Corporation",
+      "weight": 3.2690192942117364,
+      "isin": "US0605051046",
+      "sector": "FINANCIALS",
+      "mv": 365799.29,
+      "shares": 5429
+    },
+    {
+      "t": "BLK",
+      "n": "BlackRock, Inc.",
+      "weight": 2.1593521943416976,
+      "isin": "US09290D1019",
+      "sector": "FINANCIALS",
+      "mv": 241191.52,
+      "shares": 149
+    },
+    {
+      "t": "C",
+      "n": "Citigroup Inc.",
+      "weight": 1.3196041187643708,
+      "isin": "US1729674242",
+      "sector": "FINANCIALS",
+      "mv": 147353.09,
+      "shares": 923
+    },
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -0.08997300809757072,
+      "sector": "-",
+      "mv": -9835.54,
+      "shares": 1
+    },
+    {
+      "t": "CSCO",
+      "n": "Cisco Systems, Inc.",
+      "weight": 4.788563430970672,
+      "isin": "US17275R1023",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 535370.24,
+      "shares": 2701
+    },
+    {
+      "t": "CVX",
+      "n": "Chevron Corporation",
+      "weight": 2.5192442267319803,
+      "isin": "US1667641005",
+      "sector": "ENERGY",
+      "mv": 281967.9,
+      "shares": 917
+    },
+    {
+      "t": "EQH",
+      "n": "Equitable Holdings, Inc.",
+      "weight": 2.6691992402279316,
+      "isin": "US29452E1010",
+      "sector": "FINANCIALS",
+      "mv": 298518.87,
+      "shares": 4153
+    },
+    {
+      "t": "GILD",
+      "n": "Gilead Sciences, Inc.",
+      "weight": 3.129061281615515,
+      "isin": "US3755581036",
+      "sector": "HEALTH CARE",
+      "mv": 350268.92,
+      "shares": 1475
+    },
+    {
+      "t": "GOOGL",
+      "n": "Alphabet Inc.",
+      "weight": 1.4695591322603219,
+      "isin": "US02079K3059",
+      "sector": "COMMUNICATION SERVICES",
+      "mv": 163997.52,
+      "shares": 403
+    },
+    {
+      "t": "GS",
+      "n": "The Goldman Sachs Group, Inc.",
+      "weight": 1.0896730980705789,
+      "isin": "US38141G1040",
+      "sector": "FINANCIALS",
+      "mv": 121683.01,
+      "shares": 105
+    },
+    {
+      "t": "HON",
+      "n": "Honeywell International Inc.",
+      "weight": 0.6298110566829951,
+      "isin": "US4385162056",
+      "sector": "INDUSTRIALS",
+      "mv": 69986.88,
+      "shares": 208
+    },
+    {
+      "t": "HONA",
+      "n": "HONEYWELL AEROSPACE INC",
+      "weight": 0.44986504048785364,
+      "isin": "US43849R1059",
+      "sector": "INDUSTRIALS",
+      "mv": 50828.88,
+      "shares": 207
+    },
+    {
+      "t": "IBM",
+      "n": "International Business Machines Corporation",
+      "weight": 1.0896730980705789,
+      "isin": "US4592001014",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 121554.53,
+      "shares": 295
+    },
+    {
+      "t": "JNJ",
+      "n": "Johnson & Johnson",
+      "weight": 4.088773367989603,
+      "isin": "US4781601046",
+      "sector": "HEALTH CARE",
+      "mv": 457361.79,
+      "shares": 1229
+    },
+    {
+      "t": "JPM",
+      "n": "JPMorgan Chase & Co.",
+      "weight": 2.9191242627211835,
+      "isin": "US46625H1005",
+      "sector": "FINANCIALS",
+      "mv": 325964.97,
+      "shares": 733
+    },
+    {
+      "t": "LHX",
+      "n": "L3Harris Technologies, Inc.",
+      "weight": 1.4495651304608617,
+      "isin": "US5024311095",
+      "sector": "INDUSTRIALS",
+      "mv": 161621.68,
+      "shares": 406
+    },
+    {
+      "t": "LIN",
+      "n": "Linde plc",
+      "weight": 1.1996401079676096,
+      "isin": "IE000S9YS762",
+      "sector": "MATERIALS",
+      "mv": 134402.13,
+      "shares": 184
+    },
+    {
+      "t": "LOW",
+      "n": "Lowe's Companies, Inc.",
+      "weight": 1.5795261421573528,
+      "isin": "US5486611073",
+      "sector": "CONSUMER DISCRETIONARY",
+      "mv": 176334.47,
+      "shares": 567
+    },
+    {
+      "t": "MCD",
+      "n": "McDonald's Corporation",
+      "weight": 1.8094571628511447,
+      "isin": "US5801351017",
+      "sector": "CONSUMER DISCRETIONARY",
+      "mv": 202034.13,
+      "shares": 485
+    },
+    {
+      "t": "MCHP",
+      "n": "Microchip Technology Incorporated",
+      "weight": 1.7294811556533038,
+      "isin": "US5950171042",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 192918.38,
+      "shares": 2029
+    },
+    {
+      "t": "MET",
+      "n": "MetLife, Inc.",
+      "weight": 1.9494151754473656,
+      "isin": "US59156R1086",
+      "sector": "FINANCIALS",
+      "mv": 217512.78,
+      "shares": 1636
+    },
+    {
+      "t": "MRK",
+      "n": "Merck & Co., Inc.",
+      "weight": 2.829151254623613,
+      "isin": "US58933Y1055",
+      "sector": "HEALTH CARE",
+      "mv": 316723.46,
+      "shares": 1600
+    },
+    {
+      "t": "MS",
+      "n": "Morgan Stanley",
+      "weight": 2.849145256423073,
+      "isin": "US6174464486",
+      "sector": "FINANCIALS",
+      "mv": 318496.53,
+      "shares": 1343
+    },
+    {
+      "t": "MSFT",
+      "n": "Microsoft Corporation",
+      "weight": 3.8388483454963507,
+      "isin": "US5949181045",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 429431.36,
+      "shares": 644
+    },
+    {
+      "t": "NEE",
+      "n": "NextEra Energy, Inc.",
+      "weight": 1.7694691592522243,
+      "isin": "US65339F1012",
+      "sector": "UTILITIES",
+      "mv": 197517.36,
+      "shares": 1647
+    },
+    {
+      "t": "NXST",
+      "n": "Nexstar Media Group, Inc.",
+      "weight": 0.9597120863740877,
+      "isin": "US65336K1034",
+      "sector": "COMMUNICATION SERVICES",
+      "mv": 107762.73,
+      "shares": 350
+    },
+    {
+      "t": "PEP",
+      "n": "PepsiCo, Inc.",
+      "weight": 1.719484154753574,
+      "isin": "US7134481081",
+      "sector": "CONSUMER STAPLES",
+      "mv": 191822.05,
+      "shares": 958
+    },
+    {
+      "t": "PFE",
+      "n": "Pfizer Inc.",
+      "weight": 1.3296011196641009,
+      "isin": "US7170811035",
+      "sector": "HEALTH CARE",
+      "mv": 148935.05,
+      "shares": 3888
+    },
+    {
+      "t": "PG",
+      "n": "The Procter & Gamble Company",
+      "weight": 2.4292712186344096,
+      "isin": "US7427181091",
+      "sector": "CONSUMER STAPLES",
+      "mv": 271649.73,
+      "shares": 1083
+    },
+    {
+      "t": "PM",
+      "n": "Philip Morris International Inc.",
+      "weight": 2.379286214135759,
+      "isin": "US7181721090",
+      "sector": "CONSUMER STAPLES",
+      "mv": 266167.74,
+      "shares": 1000
+    },
+    {
+      "t": "RF",
+      "n": "Regions Financial Corporation",
+      "weight": 1.8294511646506049,
+      "isin": "US7591EP1005",
+      "sector": "FINANCIALS",
+      "mv": 204934.97,
+      "shares": 5884
+    },
+    {
+      "t": "RTX",
+      "n": "RTX Corporation",
+      "weight": 3.2490252924122762,
+      "isin": "US75513E1010",
+      "sector": "INDUSTRIALS",
+      "mv": 362977.6,
+      "shares": 1202
+    },
+    {
+      "t": "SO",
+      "n": "The Southern Company",
+      "weight": 1.24962511246626,
+      "isin": "US8425871071",
+      "sector": "UTILITIES",
+      "mv": 140087.32,
+      "shares": 1041
+    },
+    {
+      "t": "TFC",
+      "n": "Truist Financial Corporation",
+      "weight": 0.8297510746775967,
+      "isin": "US89832Q1094",
+      "sector": "FINANCIALS",
+      "mv": 92863.28,
+      "shares": 1531
+    },
+    {
+      "t": "TGT",
+      "n": "Target Corporation",
+      "weight": 2.3492952114365693,
+      "isin": "US87612E1064",
+      "sector": "CONSUMER STAPLES",
+      "mv": 263294.15,
+      "shares": 1152
+    },
+    {
+      "t": "TMUS",
+      "n": "T-Mobile US, Inc.",
+      "weight": 0.5498350494851545,
+      "isin": "US8725901040",
+      "sector": "COMMUNICATION SERVICES",
+      "mv": 61353.97,
+      "shares": 253
+    },
+    {
+      "t": "TXN",
+      "n": "Texas Instruments Incorporated",
+      "weight": 2.0893731880435866,
+      "isin": "US8825081040",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 233194.05,
+      "shares": 563
+    },
+    {
+      "t": "UNH",
+      "n": "UnitedHealth Group Incorporated",
+      "weight": 3.1390582825152453,
+      "isin": "US91324P1021",
+      "sector": "HEALTH CARE",
+      "mv": 350963.99,
+      "shares": 696
+    },
+    {
+      "t": "US0584981064",
+      "n": "Ball Corporation",
+      "weight": 0.7997600719784065,
+      "isin": "US0584981064",
+      "sector": "MATERIALS",
+      "mv": 89258.68,
+      "shares": 955
+    },
+    {
+      "t": "US59522J1034",
+      "n": "MID-AMERICA APARTMENT COMMUNITIES INC",
+      "weight": 1.3096071178646407,
+      "isin": "US59522J1034",
+      "sector": "REAL ESTATE",
+      "mv": 146536.21,
+      "shares": 847
+    },
+    {
+      "t": "US74340W1036",
+      "n": "Prologis Inc",
+      "weight": 2.5392382285314405,
+      "isin": "US74340W1036",
+      "sector": "REAL ESTATE",
+      "mv": 283802.28,
+      "shares": 1518
+    },
+    {
+      "t": "V",
+      "n": "Visa Inc.",
+      "weight": 1.9694091772468258,
+      "isin": "US92826C8394",
+      "sector": "FINANCIALS",
+      "mv": 220565.09,
+      "shares": 345
+    },
+    {
+      "t": "VZ",
+      "n": "Verizon Communications Inc..",
+      "weight": 3.2690192942117364,
+      "isin": "US92343V1044",
+      "sector": "COMMUNICATION SERVICES",
+      "mv": 365138.34,
+      "shares": 4940
+    },
+    {
+      "t": "WM",
+      "n": "Waste Management, Inc.",
+      "weight": 2.5692292312306306,
+      "isin": "US94106L1098",
+      "sector": "INDUSTRIALS",
+      "mv": 286974.07,
+      "shares": 826
+    }
+  ]
+}

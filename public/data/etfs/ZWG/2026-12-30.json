@@ -1,0 +1,463 @@
+{
+  "id": 11,
+  "as_of_date": "2026-12-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZWG_20261230.xlsx",
+  "created_at": "2026-12-31T21:20:56.196Z",
+  "partial": false,
+  "content_hash": "5ea45b1dec8d66209487349099f57f97389b442599ea4331683cc250a9932d67",
+  "holdings": [
+    {
+      "t": "4768",
+      "n": "OTSUKA CORP",
+      "weight": 0.699720111955218,
+      "isin": "JP3188200004",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 2253810.88,
+      "shares": 59131
+    },
+    {
+      "t": "7203",
+      "n": "Toyota Motor Corporation",
+      "weight": 2.0491803278688523,
+      "isin": "JP3633400001",
+      "sector": "CONSUMER DISCRETIONARY",
+      "mv": 6600180.97,
+      "shares": 205498
+    },
+    {
+      "t": "8058",
+      "n": "MITSUBISHI CORP",
+      "weight": 1.4994002399040385,
+      "isin": "JP3898400001",
+      "sector": "INDUSTRIALS",
+      "mv": 4840401.57,
+      "shares": 103423
+    },
+    {
+      "t": "8306",
+      "n": "Mitsubishi UFJ Financial Group, Inc.",
+      "weight": 1.9692123150739707,
+      "isin": "JP3902900004",
+      "sector": "FINANCIALS",
+      "mv": 6339011.6,
+      "shares": 233538
+    },
+    {
+      "t": "858724910 BMOMOOTC CALL OPTIONS",
+      "n": "858724910 BMOMOOTC CALL OPTIONS",
+      "weight": -0.009996001599360257,
+      "sector": "-"
+    },
+    {
+      "t": "869490156 BMOMOOTC CALL OPTIONS",
+      "n": "869490156 BMOMOOTC CALL OPTIONS",
+      "weight": -0.009996001599360257,
+      "sector": "-"
+    },
+    {
+      "t": "AAPL",
+      "n": "Apple Inc.",
+      "weight": 5.317872850859657,
+      "isin": "US0378331005",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 17131520.81,
+      "shares": 34925
+    },
+    {
+      "t": "ABBV",
+      "n": "AbbVie Inc.",
+      "weight": 5.297880847660936,
+      "isin": "US00287Y1091",
+      "sector": "HEALTH CARE",
+      "mv": 17071236.7,
+      "shares": 40522
+    },
+    {
+      "t": "ABBVIE INC CALL OPTIONS",
+      "n": "ABBVIE INC CALL OPTIONS",
+      "weight": -0.009996001599360257,
+      "sector": "-"
+    },
+    {
+      "t": "ADI",
+      "n": "Analog Devices, Inc.",
+      "weight": 1.4894042383046782,
+      "isin": "US0326541051",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 4801494.35,
+      "shares": 9386
+    },
+    {
+      "t": "ALV",
+      "n": "ALLIANZ SE",
+      "weight": 2.019192323070772,
+      "isin": "DE0008404005",
+      "sector": "FINANCIALS",
+      "mv": 6494137.47,
+      "shares": 8733
+    },
+    {
+      "t": "ASML",
+      "n": "ASML holding nv",
+      "weight": 1.319472211115554,
+      "isin": "NL0010273215",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 4233789.91,
+      "shares": 2143
+    },
+    {
+      "t": "AVGO",
+      "n": "Broadcom Inc.",
+      "weight": 4.148340663734507,
+      "isin": "US11135F1012",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 13364278.85,
+      "shares": 23528
+    },
+    {
+      "t": "BMO",
+      "n": "Bank of Montreal",
+      "weight": 1.8792483006797283,
+      "isin": "CA0636711016",
+      "sector": "FINANCIALS",
+      "mv": 6041109.16,
+      "shares": 28244
+    },
+    {
+      "t": "BROADCOM INC CALL OPTIONS",
+      "n": "BROADCOM INC CALL OPTIONS",
+      "weight": -0.02998800479808077,
+      "sector": "-"
+    },
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": 1.479408236705318,
+      "sector": "-",
+      "mv": 4757239.91,
+      "shares": 1
+    },
+    {
+      "t": "CHEVRON CORP CALL OPTIONS",
+      "n": "CHEVRON CORP CALL OPTIONS",
+      "weight": -0.019992003198720514,
+      "sector": "-"
+    },
+    {
+      "t": "CISCO SYSTEMS INC CALL OPTIONS",
+      "n": "CISCO SYSTEMS INC CALL OPTIONS",
+      "weight": -0.13994402239104362,
+      "sector": "-"
+    },
+    {
+      "t": "CSCO",
+      "n": "Cisco Systems, Inc.",
+      "weight": 4.878048780487806,
+      "isin": "US17275R1023",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 15707299.17,
+      "shares": 79245
+    },
+    {
+      "t": "CVX",
+      "n": "Chevron Corporation",
+      "weight": 3.138744502199121,
+      "isin": "US1667641005",
+      "sector": "ENERGY",
+      "mv": 10114560.8,
+      "shares": 32894
+    },
+    {
+      "t": "DTE",
+      "n": "Deutsche Telekom AG",
+      "weight": 1.9392243102758897,
+      "isin": "DE0005557508",
+      "sector": "COMMUNICATION SERVICES",
+      "mv": 6234943.28,
+      "shares": 138845
+    },
+    {
+      "t": "DUK",
+      "n": "Duke Energy Corporation",
+      "weight": 2.908836465413835,
+      "isin": "US26441C2044",
+      "sector": "UTILITIES",
+      "mv": 9370219.27,
+      "shares": 50742
+    },
+    {
+      "t": "EXXONMOBIL HOLDINGS CORP CALL OPTIONS",
+      "n": "EXXONMOBIL HOLDINGS CORP CALL OPTIONS",
+      "weight": -0.009996001599360257,
+      "sector": "-"
+    },
+    {
+      "t": "HAS",
+      "n": "Hasbro, Inc.",
+      "weight": 3.3386645341863255,
+      "isin": "US4180561072",
+      "sector": "CONSUMER DISCRETIONARY",
+      "mv": 10762117.61,
+      "shares": 71792
+    },
+    {
+      "t": "HSBA",
+      "n": "HSBC Holdings plc",
+      "weight": 1.8492602958816475,
+      "isin": "GB0005405286",
+      "sector": "FINANCIALS",
+      "mv": 5968548.92,
+      "shares": 268057
+    },
+    {
+      "t": "JPM",
+      "n": "JPMorgan Chase & Co.",
+      "weight": 4.0483806477409034,
+      "isin": "US46625H1005",
+      "sector": "FINANCIALS",
+      "mv": 13031928.11,
+      "shares": 29305
+    },
+    {
+      "t": "JPMORGAN CHASE & CO CALL OPTIONS",
+      "n": "JPMORGAN CHASE & CO CALL OPTIONS",
+      "weight": -0.009996001599360257,
+      "sector": "-"
+    },
+    {
+      "t": "LMT",
+      "n": "Lockheed Martin Corporation",
+      "weight": 3.6585365853658542,
+      "isin": "US5398301094",
+      "sector": "INDUSTRIALS",
+      "mv": 11786635.01,
+      "shares": 12879
+    },
+    {
+      "t": "LOCKHEED MARTIN CORP CALL OPTIONS",
+      "n": "LOCKHEED MARTIN CORP CALL OPTIONS",
+      "weight": -0.02998800479808077,
+      "sector": "-"
+    },
+    {
+      "t": "MERCK & CO INC CALL OPTIONS",
+      "n": "MERCK & CO INC CALL OPTIONS",
+      "weight": -0.009996001599360257,
+      "sector": "-"
+    },
+    {
+      "t": "META",
+      "n": "Meta Platforms, Inc.",
+      "weight": 1.4994002399040385,
+      "isin": "US30303M1027",
+      "sector": "COMMUNICATION SERVICES",
+      "mv": 4818634.36,
+      "shares": 4736
+    },
+    {
+      "t": "META PLATFORMS INC CALL OPTIONS",
+      "n": "META PLATFORMS INC CALL OPTIONS",
+      "weight": -0.019992003198720514,
+      "sector": "-"
+    },
+    {
+      "t": "MRK",
+      "n": "Merck & Co., Inc.",
+      "weight": 4.338264694122351,
+      "isin": "US58933Y1055",
+      "sector": "HEALTH CARE",
+      "mv": 13958794.52,
+      "shares": 70516
+    },
+    {
+      "t": "MSFT",
+      "n": "Microsoft Corporation",
+      "weight": 4.108356657337066,
+      "isin": "US5949181045",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 13229019.69,
+      "shares": 19839
+    },
+    {
+      "t": "NEE",
+      "n": "NextEra Energy, Inc.",
+      "weight": 2.459016393442623,
+      "isin": "US65339F1012",
+      "sector": "UTILITIES",
+      "mv": 7928517.04,
+      "shares": 66112
+    },
+    {
+      "t": "PEP",
+      "n": "PepsiCo, Inc.",
+      "weight": 2.878848460615754,
+      "isin": "US7134481081",
+      "sector": "CONSUMER STAPLES",
+      "mv": 9272733.92,
+      "shares": 46310
+    },
+    {
+      "t": "PHILIP MORRIS INTERNATIONAL IN CALL OPTIONS",
+      "n": "PHILIP MORRIS INTERNATIONAL IN CALL OPTIONS",
+      "weight": -0.009996001599360257,
+      "sector": "-"
+    },
+    {
+      "t": "PM",
+      "n": "Philip Morris International Inc.",
+      "weight": 3.388644542183127,
+      "isin": "US7181721090",
+      "sector": "CONSUMER STAPLES",
+      "mv": 10912079.01,
+      "shares": 40997
+    },
+    {
+      "t": "RIO",
+      "n": "Rio Tinto Group",
+      "weight": 1.0695721711315476,
+      "isin": "GB0007188757",
+      "sector": "MATERIALS",
+      "mv": 3431547.06,
+      "shares": 31226
+    },
+    {
+      "t": "ROP",
+      "n": "Roche Holdings AG",
+      "weight": 1.709316273490604,
+      "isin": "CH1499059983",
+      "sector": "HEALTH CARE",
+      "mv": 5515933.96,
+      "shares": 8138
+    },
+    {
+      "t": "RY",
+      "n": "Royal Bank of Canada",
+      "weight": 1.9192323070771693,
+      "isin": "CA7800871021",
+      "sector": "FINANCIALS",
+      "mv": 6184121.44,
+      "shares": 23546
+    },
+    {
+      "t": "SAN",
+      "n": "SANOFI SA",
+      "weight": 1.2495001999200321,
+      "isin": "FR0000120578",
+      "sector": "HEALTH CARE",
+      "mv": 4016954.04,
+      "shares": 26236
+    },
+    {
+      "t": "SIE",
+      "n": "SIEMENS AG",
+      "weight": 2.029188324670132,
+      "isin": "DE0007236101",
+      "sector": "INDUSTRIALS",
+      "mv": 6519900.36,
+      "shares": 15992
+    },
+    {
+      "t": "TEXAS INSTRUMENTS INC CALL OPTIONS",
+      "n": "TEXAS INSTRUMENTS INC CALL OPTIONS",
+      "weight": -0.009996001599360257,
+      "sector": "-"
+    },
+    {
+      "t": "TTE",
+      "n": "TotalEnergies SE SE",
+      "weight": 1.8392642942822874,
+      "isin": "FR0000120271",
+      "sector": "ENERGY",
+      "mv": 5923646.52,
+      "shares": 48034
+    },
+    {
+      "t": "TXN",
+      "n": "Texas Instruments Incorporated",
+      "weight": 1.9992003198720514,
+      "isin": "US8825081040",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 6425469.46,
+      "shares": 15513
+    },
+    {
+      "t": "ULVR",
+      "n": "Unilever PLC",
+      "weight": 0.8496601359456218,
+      "isin": "GB00BVZK7T90",
+      "sector": "CONSUMER STAPLES",
+      "mv": 2734010.82,
+      "shares": 29403
+    },
+    {
+      "t": "UPS",
+      "n": "United Parcel Service, Inc.",
+      "weight": 2.0091963214714115,
+      "isin": "US9113121068",
+      "sector": "INDUSTRIALS",
+      "mv": 6457348.43,
+      "shares": 39105
+    },
+    {
+      "t": "US0886061086",
+      "n": "BHP Group Limited",
+      "weight": 1.359456217512995,
+      "isin": "US0886061086",
+      "sector": "MATERIALS",
+      "mv": 4372638.41,
+      "shares": 40850
+    },
+    {
+      "t": "US29444U7000",
+      "n": "Equinix Inc",
+      "weight": 1.9692123150739707,
+      "isin": "US29444U7000",
+      "sector": "REAL ESTATE",
+      "mv": 6345130.26,
+      "shares": 4130
+    },
+    {
+      "t": "US8288061091",
+      "n": "Simon Property Group Inc",
+      "weight": 2.209116353458617,
+      "isin": "US8288061091",
+      "sector": "REAL ESTATE",
+      "mv": 7099805.74,
+      "shares": 22167
+    },
+    {
+      "t": "VERIZON COMMUNICATIONS INC. CALL OPTIONS",
+      "n": "Verizon Communications Inc. CALL OPTIONS",
+      "weight": -0.019992003198720514,
+      "sector": "-"
+    },
+    {
+      "t": "VZ",
+      "n": "Verizon Communications Inc..",
+      "weight": 3.538584566173531,
+      "isin": "US92343V1044",
+      "sector": "COMMUNICATION SERVICES",
+      "mv": 11398820.74,
+      "shares": 154216
+    },
+    {
+      "t": "WMB",
+      "n": "The Williams Companies, Inc.",
+      "weight": 1.94922031187525,
+      "isin": "US9694571004",
+      "sector": "ENERGY",
+      "mv": 6263999.19,
+      "shares": 58638
+    },
+    {
+      "t": "XOM",
+      "n": "Exxon Mobil Corporation",
+      "weight": 1.0395841663334668,
+      "isin": "US30233Q1085",
+      "sector": "ENERGY",
+      "mv": 3351310.66,
+      "shares": 14355
+    }
+  ]
+}

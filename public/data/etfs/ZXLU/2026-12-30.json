@@ -1,0 +1,28 @@
+{
+  "id": 11,
+  "as_of_date": "2026-12-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZXLU_20261230.xlsx",
+  "created_at": "2026-12-31T21:20:56.196Z",
+  "partial": false,
+  "content_hash": "cd8cf3bfd811645c2c3325f9bb918301816ba73ca410412a71fecfd87fd822f0",
+  "holdings": [
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -3.39,
+      "sector": "-",
+      "mv": -2743695.93,
+      "shares": 1
+    },
+    {
+      "t": "US81369Y8865",
+      "n": "STATE STREET UTILITIES SELECT SECTOR SPDR ETF",
+      "weight": 103.39,
+      "isin": "US81369Y8865",
+      "sector": "-",
+      "mv": 83773090.12,
+      "shares": 1350299
+    }
+  ]
+}

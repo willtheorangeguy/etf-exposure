@@ -1,0 +1,26 @@
+{
+  "id": 11,
+  "as_of_date": "2026-12-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZHP_20261230.xlsx",
+  "created_at": "2026-12-31T21:20:56.196Z",
+  "partial": false,
+  "content_hash": "6706ca9fbc1f90c13ae4b9194fd3c796d13d0fbcbbe3e6727297c009bee3cf93",
+  "holdings": [
+    {
+      "t": "CA05591C1077",
+      "n": "BMO US Preferred Share Index ETF",
+      "weight": 101.22,
+      "isin": "CA05591C1077",
+      "sector": "-",
+      "mv": 20396582.51
+    },
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -1.22,
+      "sector": "-",
+      "mv": -245113.56
+    }
+  ]
+}

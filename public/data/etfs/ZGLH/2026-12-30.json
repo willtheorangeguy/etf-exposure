@@ -1,0 +1,28 @@
+{
+  "id": 11,
+  "as_of_date": "2026-12-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZGLH_20261230.xlsx",
+  "created_at": "2026-12-31T21:20:56.196Z",
+  "partial": false,
+  "content_hash": "52f1f6106576e5ca80ea3971d0d2f6495637d9add2e3eefa3a4266168fd90cc2",
+  "holdings": [
+    {
+      "t": "CA05611P2035",
+      "n": "BMO Gold Bullion ETF",
+      "weight": 101.23,
+      "isin": "CA05611P2035",
+      "sector": "-",
+      "mv": 149543570.69,
+      "shares": 2724540
+    },
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -1.23,
+      "sector": "-",
+      "mv": -1810755.2,
+      "shares": 1
+    }
+  ]
+}

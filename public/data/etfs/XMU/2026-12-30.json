@@ -1,0 +1,1419 @@
+{
+  "id": 10,
+  "as_of_date": "2026-12-30",
+  "source": "url",
+  "source_url": "https://www.blackrock.com/ca/investors/en/products/239694/ishares-msci-usa-minimum-volatility-index-etf/1464253357814.ajax?fileType=csv&fileName=XMU_holdings&dataType=fund",
+  "created_at": "2026-12-31T21:20:56.196Z",
+  "partial": false,
+  "content_hash": "19620462d58c57fedb71a22da1037c5e87aca308737269f13eff8ab4516f852c",
+  "holdings": [
+    {
+      "t": "AAPL",
+      "n": "APPLE",
+      "weight": 1.2198780121987798,
+      "sector": "Information Technology",
+      "mv": 4203561.54,
+      "shares": 8588
+    },
+    {
+      "t": "ABBV",
+      "n": "ABBVIE",
+      "weight": 0.7999200079991999,
+      "sector": "Health Care",
+      "mv": 2760201.97,
+      "shares": 6566
+    },
+    {
+      "t": "ABT",
+      "n": "ABBOTT LABORATORIES",
+      "weight": 0.75992400759924,
+      "sector": "Health Care",
+      "mv": 2603943.93,
+      "shares": 16230
+    },
+    {
+      "t": "ACGL",
+      "n": "ARCH CAPITAL GROUP",
+      "weight": 0.049995000499949996,
+      "sector": "Financials",
+      "mv": 174736.84,
+      "shares": 1173
+    },
+    {
+      "t": "ACN",
+      "n": "ACCENTURE PLC CLASS A",
+      "weight": 0.8899110088991099,
+      "sector": "Information Technology",
+      "mv": 3074281.39,
+      "shares": 9234
+    },
+    {
+      "t": "ADBE",
+      "n": "ADOBE INC",
+      "weight": 0.8399160083991598,
+      "sector": "Information Technology",
+      "mv": 2890354.26,
+      "shares": 9949
+    },
+    {
+      "t": "ADI",
+      "n": "ANALOG DEVICES",
+      "weight": 0.65993400659934,
+      "sector": "Information Technology",
+      "mv": 2272568.06,
+      "shares": 4452
+    },
+    {
+      "t": "ADP",
+      "n": "AUTOMATIC DATA PROCESSING",
+      "weight": 0.08999100089990998,
+      "sector": "Industrials",
+      "mv": 300407.79,
+      "shares": 649
+    },
+    {
+      "t": "ADSK",
+      "n": "AUTODESK",
+      "weight": 0.6299370062993699,
+      "sector": "Information Technology",
+      "mv": 2168469.99,
+      "shares": 6967
+    },
+    {
+      "t": "AEE",
+      "n": "AMEREN",
+      "weight": 0.25997400259973996,
+      "sector": "Utilities",
+      "mv": 901433.63,
+      "shares": 5798
+    },
+    {
+      "t": "AEP",
+      "n": "AMERICAN ELECTRIC POWER INC",
+      "weight": 0.45995400459953995,
+      "sector": "Utilities",
+      "mv": 1581896.29,
+      "shares": 8800
+    },
+    {
+      "t": "AJG",
+      "n": "ARTHUR J GALLAGHER",
+      "weight": 0.3699630036996299,
+      "sector": "Financials",
+      "mv": 1270619.1,
+      "shares": 3098
+    },
+    {
+      "t": "ALAB",
+      "n": "ASTERA LABS",
+      "weight": 0.08999100089990998,
+      "sector": "Information Technology",
+      "mv": 323183.18,
+      "shares": 1151
+    },
+    {
+      "t": "ALL",
+      "n": "ALLSTATE",
+      "weight": 0.5699430056994299,
+      "sector": "Financials",
+      "mv": 1966469.93,
+      "shares": 5186
+    },
+    {
+      "t": "ALNY",
+      "n": "ALNYLAM PHARMACEUTICALS",
+      "weight": 0.38996100389960997,
+      "sector": "Health Care",
+      "mv": 1329331.73,
+      "shares": 5340
+    },
+    {
+      "t": "AMAT",
+      "n": "APPLIED MATERIAL",
+      "weight": 0.3599640035996399,
+      "sector": "Information Technology",
+      "mv": 1226822.37,
+      "shares": 2927
+    },
+    {
+      "t": "AMD",
+      "n": "ADVANCED MICRO DEVICES",
+      "weight": 0.34996500349964993,
+      "sector": "Information Technology",
+      "mv": 1219079.65,
+      "shares": 1790
+    },
+    {
+      "t": "AMGN",
+      "n": "AMGEN",
+      "weight": 0.38996100389960997,
+      "sector": "Health Care",
+      "mv": 1352788.81,
+      "shares": 1987
+    },
+    {
+      "t": "AMZN",
+      "n": "AMAZON.COM INC",
+      "weight": 0.13998600139986,
+      "sector": "Consumer Discretionary",
+      "mv": 474729.44,
+      "shares": 1213
+    },
+    {
+      "t": "ANET",
+      "n": "ARISTA NETWORKS",
+      "weight": 0.6499350064993499,
+      "sector": "Information Technology",
+      "mv": 2230690.36,
+      "shares": 6643
+    },
+    {
+      "t": "AON",
+      "n": "AON PLC CLASS A",
+      "weight": 0.4199580041995799,
+      "sector": "Financials",
+      "mv": 1439500.17,
+      "shares": 3068
+    },
+    {
+      "t": "APH",
+      "n": "AMPHENOL CORP CLASS A",
+      "weight": 1.2498750124987499,
+      "sector": "Information Technology",
+      "mv": 4315942.38,
+      "shares": 38557
+    },
+    {
+      "t": "ATO",
+      "n": "ATMOS ENERGY",
+      "weight": 0.05999400059993999,
+      "sector": "Utilities",
+      "mv": 199745.33,
+      "shares": 843
+    },
+    {
+      "t": "AVGO",
+      "n": "BROADCOM INC",
+      "weight": 0.9899010098990099,
+      "sector": "Information Technology",
+      "mv": 3404173.73,
+      "shares": 6006
+    },
+    {
+      "t": "AWK",
+      "n": "AMERICAN WATER WORKS",
+      "weight": 0.17998200179981996,
+      "sector": "Utilities",
+      "mv": 623445.38,
+      "shares": 2848
+    },
+    {
+      "t": "AZO",
+      "n": "AUTOZONE",
+      "weight": 0.7199280071992799,
+      "sector": "Consumer Discretionary",
+      "mv": 2477189.05,
+      "shares": 564
+    },
+    {
+      "t": "BNY",
+      "n": "BANK OF NEW YORK MELLON CORP",
+      "weight": 0.8699130086991299,
+      "sector": "Financials",
+      "mv": 2979309.48,
+      "shares": 14754
+    },
+    {
+      "t": "BRK B",
+      "n": "BERKSHIRE HATHAWAY INC CLASS B",
+      "weight": 1.51984801519848,
+      "sector": "Financials",
+      "mv": 5219816.86,
+      "shares": 6131
+    },
+    {
+      "t": "BSX",
+      "n": "BOSTON SCIENTIFIC CORP",
+      "weight": 0.08999100089990998,
+      "sector": "Health Care",
+      "mv": 308752.63,
+      "shares": 4731
+    },
+    {
+      "t": "CAD",
+      "n": "CAD CASH",
+      "weight": -0.5099490050994899,
+      "sector": "Cash and/or Derivatives",
+      "mv": -1768055.32,
+      "shares": -1768055
+    },
+    {
+      "t": "CAH",
+      "n": "CARDINAL HEALTH",
+      "weight": 0.09999000099989999,
+      "sector": "Health Care",
+      "mv": 359281.57,
+      "shares": 882
+    },
+    {
+      "t": "CB",
+      "n": "CHUBB",
+      "weight": 1.4498550144985498,
+      "sector": "Financials",
+      "mv": 4979006.43,
+      "shares": 9495
+    },
+    {
+      "t": "CBOE",
+      "n": "CBOE GLOBAL MARKETS",
+      "weight": 0.42995700429956996,
+      "sector": "Financials",
+      "mv": 1493462.26,
+      "shares": 2713
+    },
+    {
+      "t": "CDNS",
+      "n": "CADENCE DESIGN SYSTEMS",
+      "weight": 0.25997400259973996,
+      "sector": "Information Technology",
+      "mv": 901956.65,
+      "shares": 2302
+    },
+    {
+      "t": "CDW",
+      "n": "CDW",
+      "weight": 0.05999400059993999,
+      "sector": "Information Technology",
+      "mv": 191360.04,
+      "shares": 701
+    },
+    {
+      "t": "CHD",
+      "n": "CHURCH AND DWIGHT",
+      "weight": 0.5999400059993999,
+      "sector": "Consumer Staples",
+      "mv": 2071071.78,
+      "shares": 13403
+    },
+    {
+      "t": "CI",
+      "n": "CIGNA",
+      "weight": 0.27997200279972,
+      "sector": "Health Care",
+      "mv": 951482.25,
+      "shares": 2501
+    },
+    {
+      "t": "CIEN",
+      "n": "CIENA",
+      "weight": 0.18998100189981,
+      "sector": "Information Technology",
+      "mv": 655980.52,
+      "shares": 1745
+    },
+    {
+      "t": "CL",
+      "n": "COLGATE-PALMOLIVE",
+      "weight": 0.9099090090990899,
+      "sector": "Consumer Staples",
+      "mv": 3134714.67,
+      "shares": 23114
+    },
+    {
+      "t": "CME",
+      "n": "CME GROUP CLASS A",
+      "weight": 0.9799020097990199,
+      "sector": "Financials",
+      "mv": 3368747.9,
+      "shares": 7217
+    },
+    {
+      "t": "CMS",
+      "n": "CMS ENERGY",
+      "weight": 0.17998200179981996,
+      "sector": "Utilities",
+      "mv": 619054.16,
+      "shares": 6155
+    },
+    {
+      "t": "CNC",
+      "n": "CENTENE CORP",
+      "weight": 0.43995600439955995,
+      "sector": "Health Care",
+      "mv": 1499938.57,
+      "shares": 16223
+    },
+    {
+      "t": "COP",
+      "n": "CONOCOPHILLIPS",
+      "weight": 0.6199380061993799,
+      "sector": "Energy",
+      "mv": 2134060.53,
+      "shares": 10711
+    },
+    {
+      "t": "COR",
+      "n": "CENCORA",
+      "weight": 1.4098590140985898,
+      "sector": "Health Care",
+      "mv": 4844446.53,
+      "shares": 9200
+    },
+    {
+      "t": "COST",
+      "n": "COSTCO WHOLESALE CORP",
+      "weight": 0.5399460053994599,
+      "sector": "Consumer Staples",
+      "mv": 1850982.84,
+      "shares": 1220
+    },
+    {
+      "t": "CRDO",
+      "n": "CREDO TECHNOLOGY GROUP HOLDING LTD",
+      "weight": 0.06999300069993,
+      "sector": "Information Technology",
+      "mv": 233852.53,
+      "shares": 1841
+    },
+    {
+      "t": "CRM",
+      "n": "SALESFORCE",
+      "weight": 0.7099290070992899,
+      "sector": "Information Technology",
+      "mv": 2431251.55,
+      "shares": 11041
+    },
+    {
+      "t": "CRWD",
+      "n": "CROWDSTRIKE HOLDINGS CLASS A",
+      "weight": 0.34996500349964993,
+      "sector": "Information Technology",
+      "mv": 1193247.26,
+      "shares": 3046
+    },
+    {
+      "t": "CSCO",
+      "n": "CISCO SYSTEMS INC",
+      "weight": 1.6698330166983297,
+      "sector": "Information Technology",
+      "mv": 5732233.45,
+      "shares": 28982
+    },
+    {
+      "t": "CTSH",
+      "n": "COGNIZANT TECHNOLOGY SOLUTIONS CLA",
+      "weight": 0.4099590040995899,
+      "sector": "Information Technology",
+      "mv": 1409121.92,
+      "shares": 16040
+    },
+    {
+      "t": "CVX",
+      "n": "CHEVRON",
+      "weight": 1.5298470152984698,
+      "sector": "Energy",
+      "mv": 5250148.69,
+      "shares": 17111
+    },
+    {
+      "t": "D",
+      "n": "DOMINION ENERGY",
+      "weight": 0.23997600239975997,
+      "sector": "Utilities",
+      "mv": 824208.67,
+      "shares": 8640
+    },
+    {
+      "t": "DASH",
+      "n": "DOORDASH CLASS A",
+      "weight": 0.18998100189981,
+      "sector": "Consumer Discretionary",
+      "mv": 656386.08,
+      "shares": 2645
+    },
+    {
+      "t": "DDOG",
+      "n": "DATADOG INC CLASS A",
+      "weight": 0.07999200079991999,
+      "sector": "Information Technology",
+      "mv": 284749.45,
+      "shares": 977
+    },
+    {
+      "t": "DUK",
+      "n": "DUKE ENERGY CORP",
+      "weight": 1.4198580141985797,
+      "sector": "Utilities",
+      "mv": 4876631.53,
+      "shares": 26465
+    },
+    {
+      "t": "ED",
+      "n": "CONSOLIDATED EDISON",
+      "weight": 1.2698730126987299,
+      "sector": "Utilities",
+      "mv": 4370508.99,
+      "shares": 26033
+    },
+    {
+      "t": "ELV",
+      "n": "ELEVANCE HEALTH",
+      "weight": 0.28997100289970995,
+      "sector": "Health Care",
+      "mv": 994019.66,
+      "shares": 1761
+    },
+    {
+      "t": "EOG",
+      "n": "EOG RESOURCES",
+      "weight": 0.3699630036996299,
+      "sector": "Energy",
+      "mv": 1263953,
+      "shares": 5874
+    },
+    {
+      "t": "EXE",
+      "n": "EXPAND ENERGY",
+      "weight": 0.20997900209978995,
+      "sector": "Energy",
+      "mv": 720752.66,
+      "shares": 6066
+    },
+    {
+      "t": "EXPD",
+      "n": "EXPEDITORS INTERNATIONAL OF WASHIN",
+      "weight": 0.12998700129986998,
+      "sector": "Industrials",
+      "mv": 455191.89,
+      "shares": 1551
+    },
+    {
+      "t": "FAST",
+      "n": "FASTENAL",
+      "weight": 0.049995000499949996,
+      "sector": "Industrials",
+      "mv": 164002.63,
+      "shares": 2197
+    },
+    {
+      "t": "FCNCA",
+      "n": "FIRST CITIZENS BANCSHARES CLASS A",
+      "weight": 0.43995600439955995,
+      "sector": "Financials",
+      "mv": 1500544.89,
+      "shares": 524
+    },
+    {
+      "t": "FFIV",
+      "n": "F5",
+      "weight": 0.6299370062993699,
+      "sector": "Information Technology",
+      "mv": 2166170.6,
+      "shares": 3230
+    },
+    {
+      "t": "FICO",
+      "n": "FAIR ISAAC",
+      "weight": 0.14998500149984997,
+      "sector": "Information Technology",
+      "mv": 499741.49,
+      "shares": 574
+    },
+    {
+      "t": "FSLR",
+      "n": "FIRST SOLAR",
+      "weight": 0.24997500249974997,
+      "sector": "Information Technology",
+      "mv": 869633.34,
+      "shares": 4122
+    },
+    {
+      "t": "FTNT",
+      "n": "FORTINET INC",
+      "weight": 1.0198980101989799,
+      "sector": "Information Technology",
+      "mv": 3524513.33,
+      "shares": 11396
+    },
+    {
+      "t": "FWONK",
+      "n": "LIBERTY MEDIA SERIES C",
+      "weight": 0.55994400559944,
+      "sector": "Communication",
+      "mv": 1913508.32,
+      "shares": 11787
+    },
+    {
+      "t": "GD",
+      "n": "GENERAL DYNAMICS",
+      "weight": 0.06999300069993,
+      "sector": "Industrials",
+      "mv": 234261.51,
+      "shares": 425
+    },
+    {
+      "t": "GILD",
+      "n": "GILEAD SCIENCES INC",
+      "weight": 0.9399060093990598,
+      "sector": "Health Care",
+      "mv": 3250857.3,
+      "shares": 13719
+    },
+    {
+      "t": "GLW",
+      "n": "CORNING",
+      "weight": 0.16998300169983,
+      "sector": "Information Technology",
+      "mv": 573180.97,
+      "shares": 3812
+    },
+    {
+      "t": "GOOG",
+      "n": "ALPHABET CLASS C",
+      "weight": 0.29997000299969995,
+      "sector": "Communication",
+      "mv": 1044479.8,
+      "shares": 2606
+    },
+    {
+      "t": "GWW",
+      "n": "WW GRAINGER INC",
+      "weight": 0.07999200079991999,
+      "sector": "Industrials",
+      "mv": 284057.92,
+      "shares": 139
+    },
+    {
+      "t": "HCA",
+      "n": "HCA HEALTHCARE",
+      "weight": 0.27997200279972,
+      "sector": "Health Care",
+      "mv": 949771.13,
+      "shares": 1288
+    },
+    {
+      "t": "HD",
+      "n": "HOME DEPOT INC",
+      "weight": 0.06999300069993,
+      "sector": "Consumer Discretionary",
+      "mv": 249467.85,
+      "shares": 534
+    },
+    {
+      "t": "HIG",
+      "n": "HARTFORD INSURANCE GROUP",
+      "weight": 0.11998800119987998,
+      "sector": "Financials",
+      "mv": 421519.87,
+      "shares": 2279
+    },
+    {
+      "t": "HPQ",
+      "n": "HP INC",
+      "weight": 0.05999400059993999,
+      "sector": "Information Technology",
+      "mv": 190606.72,
+      "shares": 4136
+    },
+    {
+      "t": "HSY",
+      "n": "HERSHEY FOODS",
+      "weight": 0.19998000199979998,
+      "sector": "Consumer Staples",
+      "mv": 700845.67,
+      "shares": 2770
+    },
+    {
+      "t": "IBM",
+      "n": "INTERNATIONAL BUSINESS MACHINES",
+      "weight": 0.48995100489950993,
+      "sector": "Information Technology",
+      "mv": 1672203.67,
+      "shares": 4067
+    },
+    {
+      "t": "ICE",
+      "n": "INTERCONTINENTAL EXCHANGE INC",
+      "weight": 0.29997000299969995,
+      "sector": "Financials",
+      "mv": 1018087.6,
+      "shares": 3908
+    },
+    {
+      "t": "INCY",
+      "n": "INCYTE CORP",
+      "weight": 0.4199580041995799,
+      "sector": "Health Care",
+      "mv": 1432342.38,
+      "shares": 8788
+    },
+    {
+      "t": "INTU",
+      "n": "INTUIT",
+      "weight": 0.45995400459953995,
+      "sector": "Information Technology",
+      "mv": 1569839.52,
+      "shares": 3955
+    },
+    {
+      "t": "IOT",
+      "n": "SAMSARA CLASS A",
+      "weight": 0.11998800119987998,
+      "sector": "Information Technology",
+      "mv": 401251.3,
+      "shares": 6256
+    },
+    {
+      "t": "JNJ",
+      "n": "JOHNSON & JOHNSON",
+      "weight": 1.3898610138986096,
+      "sector": "Health Care",
+      "mv": 4783625.34,
+      "shares": 12882
+    },
+    {
+      "t": "KDP",
+      "n": "KEURIG DR PEPPER INC",
+      "weight": 0.17998200179981996,
+      "sector": "Consumer Staples",
+      "mv": 633035.97,
+      "shares": 13288
+    },
+    {
+      "t": "KEYS",
+      "n": "KEYSIGHT TECHNOLOGIES",
+      "weight": 0.24997500249974997,
+      "sector": "Information Technology",
+      "mv": 874401.81,
+      "shares": 2027
+    },
+    {
+      "t": "KO",
+      "n": "COCA-COLA",
+      "weight": 1.31986801319868,
+      "sector": "Consumer Staples",
+      "mv": 4544069.22,
+      "shares": 33538
+    },
+    {
+      "t": "KR",
+      "n": "KROGER",
+      "weight": 0.6499350064993499,
+      "sector": "Consumer Staples",
+      "mv": 2246730.62,
+      "shares": 22919
+    },
+    {
+      "t": "L",
+      "n": "LOEWS",
+      "weight": 0.55994400559944,
+      "sector": "Financials",
+      "mv": 1922535.76,
+      "shares": 12636
+    },
+    {
+      "t": "LIN",
+      "n": "LINDE PLC",
+      "weight": 0.6399360063993599,
+      "sector": "Materials",
+      "mv": 2218701.34,
+      "shares": 3044
+    },
+    {
+      "t": "LLY",
+      "n": "ELI LILLY",
+      "weight": 0.8799120087991199,
+      "sector": "Health Care",
+      "mv": 3015576.9,
+      "shares": 1564
+    },
+    {
+      "t": "LMT",
+      "n": "LOCKHEED MARTIN",
+      "weight": 0.8999100089990999,
+      "sector": "Industrials",
+      "mv": 3087583.66,
+      "shares": 3381
+    },
+    {
+      "t": "LNG",
+      "n": "CHENIERE ENERGY",
+      "weight": 0.22997700229976997,
+      "sector": "Energy",
+      "mv": 782993.02,
+      "shares": 1711
+    },
+    {
+      "t": "LRCX",
+      "n": "LAM RESEARCH",
+      "weight": 0.07999200079991999,
+      "sector": "Information Technology",
+      "mv": 277713.06,
+      "shares": 1097
+    },
+    {
+      "t": "MA",
+      "n": "MASTERCARD CLASS A",
+      "weight": 1.4298570142985698,
+      "sector": "Financials",
+      "mv": 4917654.53,
+      "shares": 5049
+    },
+    {
+      "t": "MCD",
+      "n": "MCDONALDS CORP",
+      "weight": 1.1298870112988697,
+      "sector": "Consumer Discretionary",
+      "mv": 3894829.62,
+      "shares": 9370
+    },
+    {
+      "t": "MCK",
+      "n": "MCKESSON CORP",
+      "weight": 1.4998500149984997,
+      "sector": "Health Care",
+      "mv": 5169901.15,
+      "shares": 3249
+    },
+    {
+      "t": "MDLZ",
+      "n": "MONDELEZ INTERNATIONAL CLASS A",
+      "weight": 0.7099290070992899,
+      "sector": "Consumer Staples",
+      "mv": 2432255.79,
+      "shares": 26744
+    },
+    {
+      "t": "MDT",
+      "n": "MEDTRONIC PLC",
+      "weight": 0.12998700129986998,
+      "sector": "Health Care",
+      "mv": 460539.3,
+      "shares": 3440
+    },
+    {
+      "t": "MELI",
+      "n": "MERCADOLIBRE",
+      "weight": 0.28997100289970995,
+      "sector": "Consumer Discretionary",
+      "mv": 989209.78,
+      "shares": 469
+    },
+    {
+      "t": "META",
+      "n": "META PLATFORMS CLASS A",
+      "weight": 0.08999100089990998,
+      "sector": "Communication",
+      "mv": 320822.81,
+      "shares": 316
+    },
+    {
+      "t": "MNST",
+      "n": "MONSTER BEVERAGE",
+      "weight": 0.75992400759924,
+      "sector": "Consumer Staples",
+      "mv": 2621610.82,
+      "shares": 41451
+    },
+    {
+      "t": "MPC",
+      "n": "MARATHON PETROLEUM",
+      "weight": 0.10998900109988999,
+      "sector": "Energy",
+      "mv": 377435.51,
+      "shares": 697
+    },
+    {
+      "t": "MPWR",
+      "n": "MONOLITHIC POWER SYSTEMS",
+      "weight": 0.24997500249974997,
+      "sector": "Information Technology",
+      "mv": 874449.82,
+      "shares": 432
+    },
+    {
+      "t": "MRK",
+      "n": "MERCK & CO",
+      "weight": 1.3298670132986699,
+      "sector": "Health Care",
+      "mv": 4571166.13,
+      "shares": 23142
+    },
+    {
+      "t": "MRSH",
+      "n": "MARSH INC",
+      "weight": 0.9799020097990199,
+      "sector": "Financials",
+      "mv": 3375175.9,
+      "shares": 10994
+    },
+    {
+      "t": "MRVL",
+      "n": "MARVELL TECHNOLOGY",
+      "weight": 0.11998800119987998,
+      "sector": "Information Technology",
+      "mv": 421854.85,
+      "shares": 1855
+    },
+    {
+      "t": "MSFT",
+      "n": "MICROSOFT",
+      "weight": 1.33986601339866,
+      "sector": "Information Technology",
+      "mv": 4611126.01,
+      "shares": 6930
+    },
+    {
+      "t": "MSI",
+      "n": "MOTOROLA SOLUTIONS",
+      "weight": 1.60983901609839,
+      "sector": "Information Technology",
+      "mv": 5546636.31,
+      "shares": 6716
+    },
+    {
+      "t": "MU",
+      "n": "MICRON TECHNOLOGY INC",
+      "weight": 0.5199480051994799,
+      "sector": "Information Technology",
+      "mv": 1802372.61,
+      "shares": 1793
+    },
+    {
+      "t": "NEE",
+      "n": "NEXTERA ENERGY",
+      "weight": 0.09999000099989999,
+      "sector": "Utilities",
+      "mv": 353857.87,
+      "shares": 2957
+    },
+    {
+      "t": "NEM",
+      "n": "NEWMONT",
+      "weight": 0.3599640035996399,
+      "sector": "Materials",
+      "mv": 1235508.89,
+      "shares": 8191
+    },
+    {
+      "t": "NET",
+      "n": "CLOUDFLARE INC CLASS A",
+      "weight": 0.5999400059993999,
+      "sector": "Information Technology",
+      "mv": 2063469.27,
+      "shares": 3437
+    },
+    {
+      "t": "NFLX",
+      "n": "NETFLIX",
+      "weight": 0.13998600139986,
+      "sector": "Communication",
+      "mv": 487954.3,
+      "shares": 5442
+    },
+    {
+      "t": "NOC",
+      "n": "NORTHROP GRUMMAN CORP",
+      "weight": 0.5399460053994599,
+      "sector": "Industrials",
+      "mv": 1865866.75,
+      "shares": 2205
+    },
+    {
+      "t": "NOW",
+      "n": "SERVICENOW",
+      "weight": 0.5799420057994199,
+      "sector": "Information Technology",
+      "mv": 1982373.18,
+      "shares": 16995
+    },
+    {
+      "t": "NVDA",
+      "n": "NVIDIA CORP",
+      "weight": 0.9299070092990699,
+      "sector": "Information Technology",
+      "mv": 3183835.03,
+      "shares": 16181
+    },
+    {
+      "t": "NXPI",
+      "n": "NXP SEMICONDUCTORS NV",
+      "weight": 0.12998700129986998,
+      "sector": "Information Technology",
+      "mv": 435533.44,
+      "shares": 1136
+    },
+    {
+      "t": "O",
+      "n": "REALTY INCOME REIT",
+      "weight": 0.6099390060993899,
+      "sector": "Real Estate",
+      "mv": 2094789.54,
+      "shares": 24699
+    },
+    {
+      "t": "ORCL",
+      "n": "ORACLE",
+      "weight": 0.18998100189981,
+      "sector": "Information Technology",
+      "mv": 661654.22,
+      "shares": 4052
+    },
+    {
+      "t": "ORLY",
+      "n": "OREILLY AUTOMOTIVE INC",
+      "weight": 0.6899310068993099,
+      "sector": "Consumer Discretionary",
+      "mv": 2385941.41,
+      "shares": 18459
+    },
+    {
+      "t": "OXY",
+      "n": "OCCIDENTAL PETROLEUM",
+      "weight": 0.049995000499949996,
+      "sector": "Energy",
+      "mv": 167742.61,
+      "shares": 2205
+    },
+    {
+      "t": "PANW",
+      "n": "PALO ALTO NETWORKS",
+      "weight": 0.48995100489950993,
+      "sector": "Information Technology",
+      "mv": 1681862.26,
+      "shares": 2234
+    },
+    {
+      "t": "PEP",
+      "n": "PEPSICO",
+      "weight": 0.8199180081991798,
+      "sector": "Consumer Staples",
+      "mv": 2828191.17,
+      "shares": 14155
+    },
+    {
+      "t": "PG",
+      "n": "PROCTER & GAMBLE",
+      "weight": 1.20987901209879,
+      "sector": "Consumer Staples",
+      "mv": 4153593.17,
+      "shares": 16595
+    },
+    {
+      "t": "PGR",
+      "n": "PROGRESSIVE",
+      "weight": 0.7199280071992799,
+      "sector": "Financials",
+      "mv": 2476687.48,
+      "shares": 7423
+    },
+    {
+      "t": "PLTR",
+      "n": "PALANTIR TECHNOLOGIES CLASS A",
+      "weight": 0.8699130086991299,
+      "sector": "Information Technology",
+      "mv": 2993372.12,
+      "shares": 9765
+    },
+    {
+      "t": "PM",
+      "n": "PHILIP MORRIS INTERNATIONAL",
+      "weight": 0.5399460053994599,
+      "sector": "Consumer Staples",
+      "mv": 1851999.9,
+      "shares": 6973
+    },
+    {
+      "t": "PPL",
+      "n": "PPL CORP",
+      "weight": 0.049995000499949996,
+      "sector": "Utilities",
+      "mv": 159102.83,
+      "shares": 3359
+    },
+    {
+      "t": "PSX",
+      "n": "PHILLIPS 66",
+      "weight": 0.12998700129986998,
+      "sector": "Energy",
+      "mv": 450177.32,
+      "shares": 1202
+    },
+    {
+      "t": "PTC",
+      "n": "PTC",
+      "weight": 0.66993300669933,
+      "sector": "Information Technology",
+      "mv": 2311166.28,
+      "shares": 8143
+    },
+    {
+      "t": "Q",
+      "n": "QNITY ELECTRONICS",
+      "weight": 0.13998600139986,
+      "sector": "Information Technology",
+      "mv": 468254.94,
+      "shares": 3034
+    },
+    {
+      "t": "QCOM",
+      "n": "QUALCOMM",
+      "weight": 0.10998900109988999,
+      "sector": "Information Technology",
+      "mv": 366898.65,
+      "shares": 1589
+    },
+    {
+      "t": "REGN",
+      "n": "REGENERON PHARMACEUTICALS INC",
+      "weight": 0.08999100089990998,
+      "sector": "Health Care",
+      "mv": 325859.54,
+      "shares": 218
+    },
+    {
+      "t": "ROL",
+      "n": "ROLLINS INC",
+      "weight": 0.25997400259973996,
+      "sector": "Industrials",
+      "mv": 897986.61,
+      "shares": 16088
+    },
+    {
+      "t": "ROP",
+      "n": "ROPER TECHNOLOGIES",
+      "weight": 1.1798820117988198,
+      "sector": "Information Technology",
+      "mv": 4052006.34,
+      "shares": 6174
+    },
+    {
+      "t": "RSG",
+      "n": "REPUBLIC SERVICES",
+      "weight": 1.3998600139985997,
+      "sector": "Industrials",
+      "mv": 4824039.59,
+      "shares": 13341
+    },
+    {
+      "t": "RTX",
+      "n": "RTX",
+      "weight": 0.13998600139986,
+      "sector": "Industrials",
+      "mv": 477908.13,
+      "shares": 1586
+    },
+    {
+      "t": "SNDK",
+      "n": "SANDISK",
+      "weight": 0.05999400059993999,
+      "sector": "Information Technology",
+      "mv": 221206.74,
+      "shares": 1796
+    },
+    {
+      "t": "SNOW",
+      "n": "SNOWFLAKE",
+      "weight": 0.5099490050994899,
+      "sector": "Information Technology",
+      "mv": 1746110.31,
+      "shares": 3952
+    },
+    {
+      "t": "SNPS",
+      "n": "SYNOPSYS",
+      "weight": 0.31996800319967994,
+      "sector": "Information Technology",
+      "mv": 1090437.14,
+      "shares": 1841
+    },
+    {
+      "t": "SO",
+      "n": "SOUTHERN",
+      "weight": 1.3698630136986298,
+      "sector": "Utilities",
+      "mv": 4702111.44,
+      "shares": 35017
+    },
+    {
+      "t": "STX",
+      "n": "SEAGATE TECHNOLOGY HOLDINGS PLC",
+      "weight": 0.25997400259973996,
+      "sector": "Information Technology",
+      "mv": 907351.66,
+      "shares": 1039
+    },
+    {
+      "t": "T",
+      "n": "AT&T",
+      "weight": 0.8499150084991499,
+      "sector": "Communication",
+      "mv": 2920581.64,
+      "shares": 83792
+    },
+    {
+      "t": "TDY",
+      "n": "TELEDYNE TECHNOLOGIES",
+      "weight": 0.9599040095990399,
+      "sector": "Information Technology",
+      "mv": 3318907.18,
+      "shares": 3474
+    },
+    {
+      "t": "TEL",
+      "n": "TE CONNECTIVITY PLC",
+      "weight": 1.0198980101989799,
+      "sector": "Information Technology",
+      "mv": 3523861.09,
+      "shares": 11294
+    },
+    {
+      "t": "TER",
+      "n": "TERADYNE INC",
+      "weight": 0.07999200079991999,
+      "sector": "Information Technology",
+      "mv": 277654.55,
+      "shares": 888
+    },
+    {
+      "t": "TJX",
+      "n": "TJX",
+      "weight": 0.9499050094990499,
+      "sector": "Consumer Discretionary",
+      "mv": 3263140.52,
+      "shares": 16200
+    },
+    {
+      "t": "TMUS",
+      "n": "T MOBILE US INC",
+      "weight": 0.9299070092990699,
+      "sector": "Communication",
+      "mv": 3188391.41,
+      "shares": 13176
+    },
+    {
+      "t": "TRV",
+      "n": "TRAVELERS COMPANIES",
+      "weight": 0.8099190080991899,
+      "sector": "Financials",
+      "mv": 2792347.21,
+      "shares": 5032
+    },
+    {
+      "t": "TTWO",
+      "n": "TAKE TWO INTERACTIVE SOFTWARE",
+      "weight": 0.06999300069993,
+      "sector": "Communication",
+      "mv": 230195.16,
+      "shares": 777
+    },
+    {
+      "t": "TW",
+      "n": "TRADEWEB MARKETS INC CLASS A",
+      "weight": 0.16998300169983,
+      "sector": "Financials",
+      "mv": 583024.86,
+      "shares": 3198
+    },
+    {
+      "t": "TXN",
+      "n": "TEXAS INSTRUMENT",
+      "weight": 0.7299270072992698,
+      "sector": "Information Technology",
+      "mv": 2522425.29,
+      "shares": 6103
+    },
+    {
+      "t": "UBER",
+      "n": "UBER TECHNOLOGIES",
+      "weight": 0.049995000499949996,
+      "sector": "Industrials",
+      "mv": 174242.27,
+      "shares": 2077
+    },
+    {
+      "t": "UNH",
+      "n": "UNITEDHEALTH GROUP",
+      "weight": 0.33996600339966,
+      "sector": "Health Care",
+      "mv": 1178939.38,
+      "shares": 2343
+    },
+    {
+      "t": "USD",
+      "n": "USD CASH",
+      "weight": 0.55994400559944,
+      "sector": "Cash and/or Derivatives",
+      "mv": 1924605.53,
+      "shares": 1336810
+    },
+    {
+      "t": "UTHR",
+      "n": "UNITED THERAPEUTICS CORP",
+      "weight": 0.4099590040995899,
+      "sector": "Health Care",
+      "mv": 1423188.89,
+      "shares": 1788
+    },
+    {
+      "t": "V",
+      "n": "VISA CLASS A",
+      "weight": 1.1598840115988398,
+      "sector": "Financials",
+      "mv": 4004383.7,
+      "shares": 6277
+    },
+    {
+      "t": "VRSN",
+      "n": "VERISIGN",
+      "weight": 0.8999100089990999,
+      "sector": "Information Technology",
+      "mv": 3081939.8,
+      "shares": 6091
+    },
+    {
+      "t": "VRTX",
+      "n": "VERTEX PHARMACEUTICALS",
+      "weight": 1.3298670132986699,
+      "sector": "Health Care",
+      "mv": 4575600.19,
+      "shares": 6185
+    },
+    {
+      "t": "VTR",
+      "n": "VENTAS REIT",
+      "weight": 0.16998300169983,
+      "sector": "Real Estate",
+      "mv": 571996.41,
+      "shares": 4354
+    },
+    {
+      "t": "VYLR",
+      "n": "VYLOR",
+      "weight": 0.5199480051994799,
+      "sector": "Consumer Staples",
+      "mv": 1773904.08,
+      "shares": 18953
+    },
+    {
+      "t": "VZ",
+      "n": "VERIZON COMMUNICATIONS",
+      "weight": 1.4698530146985298,
+      "sector": "Communication",
+      "mv": 5054855.88,
+      "shares": 68535
+    },
+    {
+      "t": "WCN",
+      "n": "WASTE CONNECTIONS",
+      "weight": 1.2498750124987499,
+      "sector": "Industrials",
+      "mv": 4296249.89,
+      "shares": 17162
+    },
+    {
+      "t": "WDAY",
+      "n": "WORKDAY CLASS A",
+      "weight": 0.47995200479951994,
+      "sector": "Information Technology",
+      "mv": 1660289.54,
+      "shares": 6842
+    },
+    {
+      "t": "WDC",
+      "n": "WESTERN DIGITAL",
+      "weight": 0.14998500149984997,
+      "sector": "Information Technology",
+      "mv": 519637.92,
+      "shares": 1023
+    },
+    {
+      "t": "WEC",
+      "n": "WEC ENERGY GROUP",
+      "weight": 0.8299170082991698,
+      "sector": "Utilities",
+      "mv": 2872496.16,
+      "shares": 17113
+    },
+    {
+      "t": "WELL",
+      "n": "WELLTOWER",
+      "weight": 1.5598440155984399,
+      "sector": "Real Estate",
+      "mv": 5368621.95,
+      "shares": 14248
+    },
+    {
+      "t": "WM",
+      "n": "WASTE MANAGEMENT",
+      "weight": 1.4098590140985898,
+      "sector": "Industrials",
+      "mv": 4858370.16,
+      "shares": 14014
+    },
+    {
+      "t": "WMB",
+      "n": "WILLIAMS",
+      "weight": 0.43995600439955995,
+      "sector": "Energy",
+      "mv": 1509710.48,
+      "shares": 14163
+    },
+    {
+      "t": "WMT",
+      "n": "WALMART",
+      "weight": 0.7499250074992498,
+      "sector": "Consumer Staples",
+      "mv": 2597222.11,
+      "shares": 14631
+    },
+    {
+      "t": "WRB",
+      "n": "WR BERKLEY",
+      "weight": 0.09999000099989999,
+      "sector": "Financials",
+      "mv": 359958.07,
+      "shares": 3343
+    },
+    {
+      "t": "WTW",
+      "n": "WILLIS TOWERS WATSON",
+      "weight": 0.39996000399959997,
+      "sector": "Financials",
+      "mv": 1368490.42,
+      "shares": 2684
+    },
+    {
+      "t": "XEL",
+      "n": "XCEL ENERGY",
+      "weight": 0.47995200479951994,
+      "sector": "Utilities",
+      "mv": 1650376.48,
+      "shares": 14540
+    },
+    {
+      "t": "XOM",
+      "n": "EXXONMOBIL HOLDINGS CORP",
+      "weight": 1.3898610138986096,
+      "sector": "Energy",
+      "mv": 4792409.03,
+      "shares": 20572
+    },
+    {
+      "t": "YUM",
+      "n": "YUM BRANDS",
+      "weight": 0.9399060093990598,
+      "sector": "Consumer Discretionary",
+      "mv": 3223832.79,
+      "shares": 13558
+    },
+    {
+      "t": "ZM",
+      "n": "ZOOM COMMUNICATIONS CLASS A",
+      "weight": 0.5799420057994199,
+      "sector": "Information Technology",
+      "mv": 2005091.67,
+      "shares": 15794
+    }
+  ]
+}

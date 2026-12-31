@@ -1,0 +1,28 @@
+{
+  "id": 11,
+  "as_of_date": "2026-12-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZWE_20261230.xlsx",
+  "created_at": "2026-12-31T21:20:56.196Z",
+  "partial": false,
+  "content_hash": "0f1eceaf93f9c12d43f487e9c552c70c032078697aebcf93270055076e2fdb77",
+  "holdings": [
+    {
+      "t": "CA05585L1058",
+      "n": "BMO Europe High Dividend Covered Call ETF",
+      "weight": 98.01,
+      "isin": "CA05585L1058",
+      "sector": "-",
+      "mv": 757353812.41,
+      "shares": 38048650
+    },
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": 1.99,
+      "sector": "-",
+      "mv": 15360271.1,
+      "shares": 1
+    }
+  ]
+}

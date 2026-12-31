@@ -1,0 +1,28 @@
+{
+  "id": 11,
+  "as_of_date": "2026-12-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZLD_20261230.xlsx",
+  "created_at": "2026-12-31T21:20:56.196Z",
+  "partial": false,
+  "content_hash": "566210ac679fe4aab87764c878f099329002db512be93037e301d0d62f4c71ca",
+  "holdings": [
+    {
+      "t": "CA05581C1095",
+      "n": "BMO Low Volatility International Equity ETF",
+      "weight": 98.65,
+      "isin": "CA05581C1095",
+      "sector": "-",
+      "mv": 36362909.65,
+      "shares": 1120417
+    },
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": 1.35,
+      "sector": "-",
+      "mv": 496585.88,
+      "shares": 1
+    }
+  ]
+}

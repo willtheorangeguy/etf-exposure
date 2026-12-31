@@ -1,0 +1,28 @@
+{
+  "id": 11,
+  "as_of_date": "2026-12-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZUD_20261230.xlsx",
+  "created_at": "2026-12-31T21:20:56.196Z",
+  "partial": false,
+  "content_hash": "49ef602eb3d76ea088a47be54821537b895bcdb7283c24cac70745d6a61341af",
+  "holdings": [
+    {
+      "t": "CA05575X1197",
+      "n": "BMO US Dividend ETF",
+      "weight": 101.27,
+      "isin": "CA05575X1197",
+      "sector": "-",
+      "mv": 159643275.13,
+      "shares": 2721308
+    },
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -1.27,
+      "sector": "-",
+      "mv": -1998320.43,
+      "shares": 1
+    }
+  ]
+}

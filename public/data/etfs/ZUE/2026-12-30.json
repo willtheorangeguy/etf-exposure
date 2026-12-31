@@ -1,0 +1,28 @@
+{
+  "id": 11,
+  "as_of_date": "2026-12-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZUE_20261230.xlsx",
+  "created_at": "2026-12-31T21:20:56.196Z",
+  "partial": false,
+  "content_hash": "d31284ec6dca6ad977bb6c924dfeae0fc8af067bd1d3c0f5b0e9a6aa003e95d1",
+  "holdings": [
+    {
+      "t": "CA05575T1003",
+      "n": "BMO S&P 500 Index ETF",
+      "weight": 101.26,
+      "isin": "CA05575T1003",
+      "sector": "-",
+      "mv": 4871444626.42,
+      "shares": 42182141
+    },
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -1.26,
+      "sector": "-",
+      "mv": -60589309.57,
+      "shares": 1
+    }
+  ]
+}

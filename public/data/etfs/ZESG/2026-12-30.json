@@ -1,0 +1,73 @@
+{
+  "id": 11,
+  "as_of_date": "2026-12-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZESG_20261230.xlsx",
+  "created_at": "2026-12-31T21:20:56.196Z",
+  "partial": false,
+  "content_hash": "d7912d0546fda6c10b805c25086e571068da16fdb097e7cd5fe84799bdf60e98",
+  "holdings": [
+    {
+      "t": "CA05587Y1051",
+      "n": "BMO MSCI Canada Selection Equity Index ETF",
+      "weight": 15.43,
+      "isin": "CA05587Y1051",
+      "sector": "-",
+      "mv": 15321630.11,
+      "shares": 273566
+    },
+    {
+      "t": "CA05589Y1034",
+      "n": "BMO ESG US Corporate Bond Hedged to CAD Index ETF",
+      "weight": 4.97,
+      "isin": "CA05589Y1034",
+      "sector": "-",
+      "mv": 4936505.42,
+      "shares": 222087
+    },
+    {
+      "t": "CA05600C1068",
+      "n": "BMO MSCI USA Selection Equity Index ETF",
+      "weight": 33.64,
+      "isin": "CA05600C1068",
+      "sector": "-",
+      "mv": 33410243.32,
+      "shares": 462533
+    },
+    {
+      "t": "CA05600D1042",
+      "n": "BMO ESG Corporate Bond Index ETF",
+      "weight": 10.01,
+      "isin": "CA05600D1042",
+      "sector": "-",
+      "mv": 9944321.04,
+      "shares": 365553
+    },
+    {
+      "t": "CA05600J1012",
+      "n": "BMO MSCI EAFE Selection Equity Index ETF",
+      "weight": 10.79,
+      "isin": "CA05600J1012",
+      "sector": "-",
+      "mv": 10717375.3,
+      "shares": 245906
+    },
+    {
+      "t": "CA09660R1029",
+      "n": "BMO Government Bond Index ETF",
+      "weight": 25.26,
+      "isin": "CA09660R1029",
+      "sector": "-",
+      "mv": 25088663.99,
+      "shares": 560941
+    },
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -0.11,
+      "sector": "-",
+      "mv": -105317.71,
+      "shares": 1
+    }
+  ]
+}

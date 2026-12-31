@@ -1,0 +1,32 @@
+{
+  "id": 12,
+  "as_of_date": "2026-12-31",
+  "source": "url",
+  "source_url": "https://www.td.com/ca/en/asset-management/funds/solutions/etfs/fundcard?fundId=7279",
+  "created_at": "2026-12-31T21:20:56.196Z",
+  "partial": false,
+  "content_hash": "e19a488118392d905174edf020cefdb95a7e1667fe6091bcc0f4a2acf1c668c1",
+  "holdings": [
+    {
+      "t": "CAD CURRENCY",
+      "n": "CAD Currency",
+      "weight": -2.1997800219978005
+    },
+    {
+      "t": "CASH",
+      "n": "CASH",
+      "weight": 0.8699130086991301
+    },
+    {
+      "t": "TD ACTIVE U.S. ENHANCED DIVIDEND ETF",
+      "n": "TD Active U.S. Enhanced Dividend ETF",
+      "weight": 100.50994900509946
+    },
+    {
+      "t": "USD CURRENCY",
+      "n": "USD Currency",
+      "weight": 0.8199180081991801
+    }
+  ],
+  "date_basis": "retrieved"
+}

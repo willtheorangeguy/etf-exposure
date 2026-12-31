@@ -1,0 +1,515 @@
+{
+  "id": 10,
+  "as_of_date": "2026-12-30",
+  "source": "url",
+  "source_url": "https://www.blackrock.com/ca/investors/en/products/239554/ishares-global-infrastructure-index-fund/1464253357814.ajax?fileType=csv&fileName=CIF_holdings&dataType=fund",
+  "created_at": "2026-12-31T21:20:56.196Z",
+  "partial": false,
+  "content_hash": "2d44bda35867bea8461a5865b41ae493a3155262bdafb505775d258f36665525",
+  "holdings": [
+    {
+      "t": "ACO.X",
+      "n": "ATCO CLASS I",
+      "weight": 4.85,
+      "sector": "Utilities",
+      "mv": 82110650.16,
+      "shares": 899547
+    },
+    {
+      "t": "AGX",
+      "n": "ARGAN",
+      "weight": 1.36,
+      "sector": "Industrials",
+      "mv": 23010436.01,
+      "shares": 45190
+    },
+    {
+      "t": "AQN",
+      "n": "ALGONQUIN POWER UTILITIES",
+      "weight": 1.52,
+      "sector": "Utilities",
+      "mv": 25695065.3,
+      "shares": 3095791
+    },
+    {
+      "t": "ASR",
+      "n": "GRUPO AEROPORTUARIO ADR REPRESENTI",
+      "weight": 0.53,
+      "sector": "Industrials",
+      "mv": 9023775.27,
+      "shares": 25868
+    },
+    {
+      "t": "ATRL",
+      "n": "ATKINSREALIS GROUP INC",
+      "weight": 3.14,
+      "sector": "Industrials",
+      "mv": 53183345.76,
+      "shares": 551237
+    },
+    {
+      "t": "BDGI",
+      "n": "BADGER INFRASTRUCTURE SOLUTIONS LT",
+      "weight": 1.72,
+      "sector": "Industrials",
+      "mv": 29158163.76,
+      "shares": 365116
+    },
+    {
+      "t": "BDT",
+      "n": "BIRD CONSTRUCTION",
+      "weight": 2.5,
+      "sector": "Industrials",
+      "mv": 42247462.24,
+      "shares": 490736
+    },
+    {
+      "t": "CAAP",
+      "n": "CORPORACION AMERICA AIRPORTS SA",
+      "weight": 0.52,
+      "sector": "Industrials",
+      "mv": 8784531.11,
+      "shares": 254235
+    },
+    {
+      "t": "CAD",
+      "n": "CAD CASH",
+      "weight": -0.1,
+      "sector": "Cash and/or Derivatives",
+      "mv": -1735358.82,
+      "shares": -1735359
+    },
+    {
+      "t": "CAT",
+      "n": "CATERPILLAR INC",
+      "weight": 2.83,
+      "sector": "Industrials",
+      "mv": 47880173.79,
+      "shares": 57927
+    },
+    {
+      "t": "CIG",
+      "n": "COMPANHIA ENERGETICA MINAS GERAIS",
+      "weight": 2.12,
+      "sector": "Utilities",
+      "mv": 35910161.14,
+      "shares": 13410112
+    },
+    {
+      "t": "CU",
+      "n": "CANADIAN UTILITIES CLASS A",
+      "weight": 2.46,
+      "sector": "Utilities",
+      "mv": 41577641.07,
+      "shares": 752809
+    },
+    {
+      "t": "DY",
+      "n": "DYCOM INDUSTRIES INC",
+      "weight": 0.46,
+      "sector": "Industrials",
+      "mv": 7829644.31,
+      "shares": 31221
+    },
+    {
+      "t": "ED",
+      "n": "CONSOLIDATED EDISON",
+      "weight": 4.78,
+      "sector": "Utilities",
+      "mv": 80803967.44,
+      "shares": 481310
+    },
+    {
+      "t": "EIX",
+      "n": "EDISON INTERNATIONAL",
+      "weight": 4.98,
+      "sector": "Utilities",
+      "mv": 84193164.52,
+      "shares": 909906
+    },
+    {
+      "t": "ELPC",
+      "n": "COMPANHIA PARANAENSE DE ENERGIA CO",
+      "weight": 0.53,
+      "sector": "Utilities",
+      "mv": 8956755.13,
+      "shares": 587466
+    },
+    {
+      "t": "EME",
+      "n": "EMCOR GROUP",
+      "weight": 1.25,
+      "sector": "Industrials",
+      "mv": 21098831.57,
+      "shares": 21402
+    },
+    {
+      "t": "ENB",
+      "n": "ENBRIDGE",
+      "weight": 0.5,
+      "sector": "Energy",
+      "mv": 8387578.47,
+      "shares": 117919
+    },
+    {
+      "t": "ENIC",
+      "n": "ENEL CHILE ADR REPRESENTING SA",
+      "weight": 3.17,
+      "sector": "Utilities",
+      "mv": 53650207.54,
+      "shares": 9001172
+    },
+    {
+      "t": "ES",
+      "n": "EVERSOURCE ENERGY",
+      "weight": 0.49,
+      "sector": "Utilities",
+      "mv": 8229644.01,
+      "shares": 82688
+    },
+    {
+      "t": "EXC",
+      "n": "EXELON",
+      "weight": 0.73,
+      "sector": "Utilities",
+      "mv": 12326452.93,
+      "shares": 196327
+    },
+    {
+      "t": "FRO",
+      "n": "FRONTLINE PLC",
+      "weight": 1.63,
+      "sector": "Energy",
+      "mv": 27618426.73,
+      "shares": 355052
+    },
+    {
+      "t": "FTS",
+      "n": "FORTIS",
+      "weight": 0.75,
+      "sector": "Utilities",
+      "mv": 12682188.4,
+      "shares": 149660
+    },
+    {
+      "t": "GEI",
+      "n": "GIBSON ENERGY",
+      "weight": 2.92,
+      "sector": "Energy",
+      "mv": 49340895.18,
+      "shares": 1396177
+    },
+    {
+      "t": "GEV",
+      "n": "GE VERNOVA",
+      "weight": 1.13,
+      "sector": "Industrials",
+      "mv": 19127360.53,
+      "shares": 16462
+    },
+    {
+      "t": "H",
+      "n": "HYDRO ONE",
+      "weight": 0.53,
+      "sector": "Utilities",
+      "mv": 8923438.04,
+      "shares": 153932
+    },
+    {
+      "t": "INIO",
+      "n": "INNIO N V NV",
+      "weight": 0.51,
+      "sector": "Industrials",
+      "mv": 8606516.59,
+      "shares": 394587
+    },
+    {
+      "t": "KEN",
+      "n": "KENON HOLDINGS LTD",
+      "weight": 0.87,
+      "sector": "Utilities",
+      "mv": 14731293.01,
+      "shares": 145385
+    },
+    {
+      "t": "KEP",
+      "n": "KOREA ELECTRIC POWER ADR REP",
+      "weight": 1.23,
+      "sector": "Utilities",
+      "mv": 20830994.02,
+      "shares": 1451252
+    },
+    {
+      "t": "KEY",
+      "n": "KEYERA",
+      "weight": 3.18,
+      "sector": "Energy",
+      "mv": 53838469.08,
+      "shares": 934047
+    },
+    {
+      "t": "MDU",
+      "n": "MDU RESOURCES GROUP",
+      "weight": 0.48,
+      "sector": "Utilities",
+      "mv": 8087503.46,
+      "shares": 310702
+    },
+    {
+      "t": "MLPFT",
+      "n": "CASH COLLATERAL USD MLPFT",
+      "weight": 0.04,
+      "sector": "Cash and/or Derivatives",
+      "mv": 757282.2,
+      "shares": 526000
+    },
+    {
+      "t": "NEE",
+      "n": "NEXTERA ENERGY",
+      "weight": 0.5,
+      "sector": "Utilities",
+      "mv": 8496657.68,
+      "shares": 71002
+    },
+    {
+      "t": "NFG",
+      "n": "NATIONAL FUEL GAS",
+      "weight": 0.47,
+      "sector": "Utilities",
+      "mv": 7923774.23,
+      "shares": 78749
+    },
+    {
+      "t": "NGG",
+      "n": "NATIONAL GRID ADR REPSG PLC",
+      "weight": 1.88,
+      "sector": "Utilities",
+      "mv": 31743633.81,
+      "shares": 275197
+    },
+    {
+      "t": "NRG",
+      "n": "NRG ENERGY",
+      "weight": 1.41,
+      "sector": "Utilities",
+      "mv": 23786518.44,
+      "shares": 154786
+    },
+    {
+      "t": "NXT",
+      "n": "NEXTPOWER INC",
+      "weight": 0.51,
+      "sector": "Industrials",
+      "mv": 8689214.53,
+      "shares": 79278
+    },
+    {
+      "t": "OGE",
+      "n": "OGE ENERGY CORP",
+      "weight": 1.52,
+      "sector": "Utilities",
+      "mv": 25750087.42,
+      "shares": 358791
+    },
+    {
+      "t": "OKE",
+      "n": "ONEOK",
+      "weight": 2.22,
+      "sector": "Energy",
+      "mv": 37628314.78,
+      "shares": 275408
+    },
+    {
+      "t": "OTTR",
+      "n": "OTTER TAIL",
+      "weight": 1.51,
+      "sector": "Utilities",
+      "mv": 25616204.32,
+      "shares": 249898
+    },
+    {
+      "t": "PAC",
+      "n": "GRUPO AEROPORTUARIO DEL PACIFICO A",
+      "weight": 0.59,
+      "sector": "Industrials",
+      "mv": 9976888.81,
+      "shares": 31976
+    },
+    {
+      "t": "PNW",
+      "n": "PINNACLE WEST",
+      "weight": 0.52,
+      "sector": "Utilities",
+      "mv": 8721535.45,
+      "shares": 61129
+    },
+    {
+      "t": "POR",
+      "n": "PORTLAND GENERAL ELECTRIC",
+      "weight": 0.47,
+      "sector": "Utilities",
+      "mv": 7909660.24,
+      "shares": 126269
+    },
+    {
+      "t": "PSIX",
+      "n": "POWER SOLUTIONS INTERNATIONAL",
+      "weight": 0.48,
+      "sector": "Industrials",
+      "mv": 8109281.57,
+      "shares": 159700
+    },
+    {
+      "t": "RGSI",
+      "n": "ROCKPOINT GAS STORAGE CLASS A",
+      "weight": 1.53,
+      "sector": "Energy",
+      "mv": 25911470.32,
+      "shares": 1067194
+    },
+    {
+      "t": "SBS",
+      "n": "COMPANHIA DE SANEAMENTO BASICO DO",
+      "weight": 3.34,
+      "sector": "Utilities",
+      "mv": 56421927.16,
+      "shares": 8198757
+    },
+    {
+      "t": "SO",
+      "n": "SOUTHERN",
+      "weight": 0.53,
+      "sector": "Utilities",
+      "mv": 9028773.71,
+      "shares": 67238
+    },
+    {
+      "t": "SPB",
+      "n": "SUPERIOR PLUS",
+      "weight": 0.7,
+      "sector": "Utilities",
+      "mv": 11761717.5,
+      "shares": 2310750
+    },
+    {
+      "t": "STN",
+      "n": "STANTEC",
+      "weight": 4.94,
+      "sector": "Industrials",
+      "mv": 83556016.95,
+      "shares": 634683
+    },
+    {
+      "t": "STNG",
+      "n": "SCORPIO TANKERS",
+      "weight": 3.8,
+      "sector": "Energy",
+      "mv": 64343989.42,
+      "shares": 533007
+    },
+    {
+      "t": "STRL",
+      "n": "STERLING INFRASTRUCTURE",
+      "weight": 2.46,
+      "sector": "Industrials",
+      "mv": 41534796.96,
+      "shares": 101007
+    },
+    {
+      "t": "TA",
+      "n": "TRANSALTA",
+      "weight": 2.46,
+      "sector": "Utilities",
+      "mv": 41565830.14,
+      "shares": 1874023
+    },
+    {
+      "t": "TLN",
+      "n": "TALEN ENERGY",
+      "weight": 0.86,
+      "sector": "Utilities",
+      "mv": 14562650.95,
+      "shares": 23145
+    },
+    {
+      "t": "TNK",
+      "n": "TEEKAY TANKERS LTD CLASS A",
+      "weight": 0.95,
+      "sector": "Energy",
+      "mv": 16038546.47,
+      "shares": 113087
+    },
+    {
+      "t": "TRGP",
+      "n": "TARGA RESOURCES",
+      "weight": 5.02,
+      "sector": "Energy",
+      "mv": 84898852.62,
+      "shares": 185044
+    },
+    {
+      "t": "UGI",
+      "n": "UGI",
+      "weight": 2.8,
+      "sector": "Utilities",
+      "mv": 47335547.42,
+      "shares": 1020129
+    },
+    {
+      "t": "UGP",
+      "n": "ULTRAPAR PARTICIPACOES ADR REPRESE",
+      "weight": 0.57,
+      "sector": "Consumer Discretionary",
+      "mv": 9600837.05,
+      "shares": 1159763
+    },
+    {
+      "t": "USD",
+      "n": "USD CASH",
+      "weight": 0.61,
+      "sector": "Cash and/or Derivatives",
+      "mv": 10323642.23,
+      "shares": 7170690
+    },
+    {
+      "t": "VRT",
+      "n": "VERTIV HOLDINGS CLASS A",
+      "weight": 0.93,
+      "sector": "Industrials",
+      "mv": 15789947.61,
+      "shares": 60735
+    },
+    {
+      "t": "VST",
+      "n": "VISTRA",
+      "weight": 0.55,
+      "sector": "Utilities",
+      "mv": 9338883.22,
+      "shares": 45527
+    },
+    {
+      "t": "WMB",
+      "n": "WILLIAMS",
+      "weight": 0.61,
+      "sector": "Energy",
+      "mv": 10284642.82,
+      "shares": 96483
+    },
+    {
+      "t": "WSP",
+      "n": "WSP GLOBAL",
+      "weight": 0.56,
+      "sector": "Industrials",
+      "mv": 9452288.38,
+      "shares": 45494
+    },
+    {
+      "t": "WTE",
+      "n": "WESTSHORE TERMINALS INVESTMENT",
+      "weight": 1.09,
+      "sector": "Industrials",
+      "mv": 18406607.08,
+      "shares": 408854
+    }
+  ]
+}

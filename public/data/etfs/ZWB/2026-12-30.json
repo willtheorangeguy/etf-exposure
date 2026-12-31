@@ -1,0 +1,118 @@
+{
+  "id": 11,
+  "as_of_date": "2026-12-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZWB_20261230.xlsx",
+  "created_at": "2026-12-31T21:20:56.196Z",
+  "partial": false,
+  "content_hash": "86145786e2cb464191ed7834d25f45eebf2c10cf9fee9ca6facc7a864e6b6fef",
+  "holdings": [
+    {
+      "t": "BANK OF MONTREAL CALL OPTIONS",
+      "n": "Bank of Montreal CALL OPTIONS",
+      "weight": -0.01,
+      "sector": "-"
+    },
+    {
+      "t": "BANK OF NOVA SCOTIA CALL OPTIONS",
+      "n": "Bank Of Nova Scotia CALL OPTIONS",
+      "weight": -0.01,
+      "sector": "-"
+    },
+    {
+      "t": "BMO",
+      "n": "Bank of Montreal",
+      "weight": 13,
+      "isin": "CA0636711016",
+      "sector": "FINANCIALS",
+      "mv": 558717041.3,
+      "shares": 2612170
+    },
+    {
+      "t": "BNS",
+      "n": "The Bank Of Nova Scotia",
+      "weight": 13.12,
+      "isin": "CA0641491075",
+      "sector": "FINANCIALS",
+      "mv": 563931455.34,
+      "shares": 4851858
+    },
+    {
+      "t": "CA0556851016",
+      "n": "BMO Equal Weight Banks Index ETF",
+      "weight": 18.44,
+      "isin": "CA0556851016",
+      "sector": "-",
+      "mv": 792427258.47,
+      "shares": 11452244
+    },
+    {
+      "t": "CANADIAN IMPERIAL BANK OF COMM CALL OPTIONS",
+      "n": "Canadian Imperial Bank OF COMM CALL OPTIONS",
+      "weight": -0.01,
+      "sector": "-"
+    },
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -0.33,
+      "sector": "-",
+      "mv": -14304326.13,
+      "shares": 1
+    },
+    {
+      "t": "CM",
+      "n": "Canadian Imperial Bank Of Commerce",
+      "weight": 13.86,
+      "isin": "CA1360691010",
+      "sector": "FINANCIALS",
+      "mv": 595515170.25,
+      "shares": 3966135
+    },
+    {
+      "t": "NA",
+      "n": "National Bank of Canada",
+      "weight": 14.54,
+      "isin": "CA6330671034",
+      "sector": "FINANCIALS",
+      "mv": 625150823.83,
+      "shares": 2997319
+    },
+    {
+      "t": "NATIONAL BANK OF CANADA CALL OPTIONS",
+      "n": "National Bank of Canada CALL OPTIONS",
+      "weight": -0.01,
+      "sector": "-"
+    },
+    {
+      "t": "ROYAL BANK OF CANADA CALL OPTIONS",
+      "n": "Royal Bank of Canada CALL OPTIONS",
+      "weight": -0.01,
+      "sector": "-"
+    },
+    {
+      "t": "RY",
+      "n": "Royal Bank of Canada",
+      "weight": 13.72,
+      "isin": "CA7800871021",
+      "sector": "FINANCIALS",
+      "mv": 589704804.08,
+      "shares": 2245297
+    },
+    {
+      "t": "TD",
+      "n": "The Toronto-Dominion Bank",
+      "weight": 13.7,
+      "isin": "CA8911605092",
+      "sector": "FINANCIALS",
+      "mv": 589034071.2,
+      "shares": 3729480
+    },
+    {
+      "t": "TORONTO-DOMINION BANK/THE CALL OPTIONS",
+      "n": "Toronto-Dominion Bank/The CALL OPTIONS",
+      "weight": -0.01,
+      "sector": "-"
+    }
+  ]
+}

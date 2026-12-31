@@ -1,0 +1,28 @@
+{
+  "id": 11,
+  "as_of_date": "2026-12-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZLH_20261230.xlsx",
+  "created_at": "2026-12-31T21:20:56.196Z",
+  "partial": false,
+  "content_hash": "798214b91abe7982182bfa6dbbb3ea0a35b7dc97d209229ff88b8880363d1627",
+  "holdings": [
+    {
+      "t": "CA05577D1033",
+      "n": "BMO Low Volatility US Equity ETF",
+      "weight": 101.32,
+      "isin": "CA05577D1033",
+      "sector": "-",
+      "mv": 132447416.47,
+      "shares": 1905877
+    },
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -1.32,
+      "sector": "-",
+      "mv": -1724371.13,
+      "shares": 1
+    }
+  ]
+}

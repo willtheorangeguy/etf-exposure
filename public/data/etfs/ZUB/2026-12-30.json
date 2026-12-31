@@ -1,0 +1,28 @@
+{
+  "id": 11,
+  "as_of_date": "2026-12-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZUB_20261230.xlsx",
+  "created_at": "2026-12-31T21:20:56.196Z",
+  "partial": false,
+  "content_hash": "2440a3d3b8cc88bec9119e6de5a81160f71bb54e939c99a98709e22ded2a5d44",
+  "holdings": [
+    {
+      "t": "CA05590V1067",
+      "n": "BMO Equal Weight US Banks Index ETF",
+      "weight": 101.42,
+      "isin": "CA05590V1067",
+      "sector": "-",
+      "mv": 299650169,
+      "shares": 7345710
+    },
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -1.42,
+      "sector": "-",
+      "mv": -4203039.02,
+      "shares": 1
+    }
+  ]
+}

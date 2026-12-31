@@ -1,0 +1,26 @@
+{
+  "id": 11,
+  "as_of_date": "2026-12-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZMU_20261230.xlsx",
+  "created_at": "2026-12-31T21:20:56.196Z",
+  "partial": false,
+  "content_hash": "d3410eebdef063a9cd0b0ed9194d11903addea8d95c33d60a6819cef1fa11e5b",
+  "holdings": [
+    {
+      "t": "CA05577M1032",
+      "n": "BMO Mid-Term US IG Corporate Bond Index ETF",
+      "weight": 101.24,
+      "isin": "CA05577M1032",
+      "sector": "-",
+      "mv": 3244743869.11
+    },
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -1.24,
+      "sector": "-",
+      "mv": -39783537.91
+    }
+  ]
+}

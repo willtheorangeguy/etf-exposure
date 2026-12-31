@@ -1,0 +1,963 @@
+{
+  "id": 10,
+  "as_of_date": "2026-12-30",
+  "source": "url",
+  "source_url": "https://www.blackrock.com/ca/investors/en/products/307298/fund/1464253357814.ajax?fileType=csv&fileName=XESG_holdings&dataType=fund",
+  "created_at": "2026-12-31T21:20:56.196Z",
+  "partial": false,
+  "content_hash": "0e1f3f8bc818f948361457a83ad0ba24c010d3d55f59c2ccd665505b1bb1089d",
+  "holdings": [
+    {
+      "t": "AEM",
+      "n": "AGNICO EAGLE MINES",
+      "weight": 2.45,
+      "sector": "Materials",
+      "mv": 15409139.44,
+      "shares": 65188
+    },
+    {
+      "t": "AGI",
+      "n": "ALAMOS GOLD CLASS A",
+      "weight": 0.15,
+      "sector": "Materials",
+      "mv": 918746.01,
+      "shares": 23907
+    },
+    {
+      "t": "ALA",
+      "n": "ALTAGAS",
+      "weight": 0.95,
+      "sector": "Utilities",
+      "mv": 6002048.22,
+      "shares": 102459
+    },
+    {
+      "t": "ALS",
+      "n": "ALTIUS MINERALS CORP",
+      "weight": 0.22,
+      "sector": "Materials",
+      "mv": 1407795.65,
+      "shares": 30049
+    },
+    {
+      "t": "AQN",
+      "n": "ALGONQUIN POWER UTILITIES",
+      "weight": 0.21,
+      "sector": "Utilities",
+      "mv": 1298277.7,
+      "shares": 156419
+    },
+    {
+      "t": "ARE",
+      "n": "AECON GROUP",
+      "weight": 0.14,
+      "sector": "Industrials",
+      "mv": 908566.56,
+      "shares": 15389
+    },
+    {
+      "t": "ATD",
+      "n": "ALIMENTATION COUCHE TARD INC",
+      "weight": 1.39,
+      "sector": "Consumer Staples",
+      "mv": 8734731.13,
+      "shares": 97693
+    },
+    {
+      "t": "ATRL",
+      "n": "ATKINSREALIS GROUP INC",
+      "weight": 0.36,
+      "sector": "Industrials",
+      "mv": 2250492.48,
+      "shares": 23326
+    },
+    {
+      "t": "ATS",
+      "n": "ATS",
+      "weight": 0.05,
+      "sector": "Industrials",
+      "mv": 309339.36,
+      "shares": 11916
+    },
+    {
+      "t": "ATZ",
+      "n": "ARITZIA SUBORDINATE VOTING",
+      "weight": 0.27,
+      "sector": "Consumer Discretionary",
+      "mv": 1682901.36,
+      "shares": 10728
+    },
+    {
+      "t": "BB",
+      "n": "BLACKBERRY",
+      "weight": 0.24,
+      "sector": "Information Technology",
+      "mv": 1504247.12,
+      "shares": 72008
+    },
+    {
+      "t": "BBD.B",
+      "n": "BOMBARDIER CLASS B",
+      "weight": 0.25,
+      "sector": "Industrials",
+      "mv": 1586868.36,
+      "shares": 4571
+    },
+    {
+      "t": "BDGI",
+      "n": "BADGER INFRASTRUCTURE SOLUTIONS LT",
+      "weight": 0.23,
+      "sector": "Industrials",
+      "mv": 1458962.34,
+      "shares": 18269
+    },
+    {
+      "t": "BDT",
+      "n": "BIRD CONSTRUCTION",
+      "weight": 0.19,
+      "sector": "Industrials",
+      "mv": 1193723.94,
+      "shares": 13866
+    },
+    {
+      "t": "BEP",
+      "n": "BROOKFIELD RENEWABLE PARTNERS CLAS",
+      "weight": 0.44,
+      "sector": "Utilities",
+      "mv": 2798503.11,
+      "shares": 52377
+    },
+    {
+      "t": "BHC",
+      "n": "BAUSCH HEALTH COMPANIES",
+      "weight": 0.07,
+      "sector": "Health Care",
+      "mv": 464791.68,
+      "shares": 37696
+    },
+    {
+      "t": "BIP",
+      "n": "BROOKFIELD INFRASTRUCTURE PARTNERS",
+      "weight": 0.89,
+      "sector": "Utilities",
+      "mv": 5585919.84,
+      "shares": 76061
+    },
+    {
+      "t": "BMO",
+      "n": "BANK OF MONTREAL",
+      "weight": 2.65,
+      "sector": "Financials",
+      "mv": 16700531.2,
+      "shares": 78080
+    },
+    {
+      "t": "BN",
+      "n": "BROOKFIELD CLASS A",
+      "weight": 2.13,
+      "sector": "Financials",
+      "mv": 13413678.3,
+      "shares": 218535
+    },
+    {
+      "t": "BNS",
+      "n": "BANK OF NOVA SCOTIA",
+      "weight": 3.61,
+      "sector": "Financials",
+      "mv": 22726568.13,
+      "shares": 195531
+    },
+    {
+      "t": "BTE",
+      "n": "BAYTEX ENERGY",
+      "weight": 0.11,
+      "sector": "Energy",
+      "mv": 697549.44,
+      "shares": 122808
+    },
+    {
+      "t": "BTO",
+      "n": "B2GOLD",
+      "weight": 0.33,
+      "sector": "Materials",
+      "mv": 2107646.32,
+      "shares": 311782
+    },
+    {
+      "t": "BYD",
+      "n": "BOYD GROUP SERVICES INC",
+      "weight": 0.29,
+      "sector": "Industrials",
+      "mv": 1850326.44,
+      "shares": 16194
+    },
+    {
+      "t": "CAD",
+      "n": "CAD CASH",
+      "weight": 0.21,
+      "sector": "Cash and/or Derivatives",
+      "mv": 1318622.5,
+      "shares": 1318622
+    },
+    {
+      "t": "CAE",
+      "n": "CAE",
+      "weight": 0.79,
+      "sector": "Industrials",
+      "mv": 4973653.8,
+      "shares": 115398
+    },
+    {
+      "t": "CAS",
+      "n": "CASCADES",
+      "weight": 0.07,
+      "sector": "Materials",
+      "mv": 460158.01,
+      "shares": 29861
+    },
+    {
+      "t": "CCA",
+      "n": "COGECO COMMUNICATIONS SUBORDINATE",
+      "weight": 0.06,
+      "sector": "Communication",
+      "mv": 406454.76,
+      "shares": 6822
+    },
+    {
+      "t": "CCO",
+      "n": "CAMECO",
+      "weight": 0.98,
+      "sector": "Energy",
+      "mv": 6188042.25,
+      "shares": 65475
+    },
+    {
+      "t": "CFP",
+      "n": "CANFOR",
+      "weight": 0.16,
+      "sector": "Materials",
+      "mv": 1006591.74,
+      "shares": 73689
+    },
+    {
+      "t": "CLS",
+      "n": "CELESTICA",
+      "weight": 0.88,
+      "sector": "Information Technology",
+      "mv": 5564218.65,
+      "shares": 17097
+    },
+    {
+      "t": "CM",
+      "n": "CANADIAN IMPERIAL BANK OF COMMERCE",
+      "weight": 3.39,
+      "sector": "Financials",
+      "mv": 21330309,
+      "shares": 142060
+    },
+    {
+      "t": "CNQ",
+      "n": "CANADIAN NATURAL RESOURCES LTD",
+      "weight": 2.91,
+      "sector": "Energy",
+      "mv": 18344088.51,
+      "shares": 274571
+    },
+    {
+      "t": "CNR",
+      "n": "CANADIAN NATIONAL RAILWAY",
+      "weight": 2.27,
+      "sector": "Industrials",
+      "mv": 14292557.7,
+      "shares": 80030
+    },
+    {
+      "t": "CP",
+      "n": "CANADIAN PACIFIC KANSAS CITY",
+      "weight": 1.53,
+      "sector": "Industrials",
+      "mv": 9652016.93,
+      "shares": 72197
+    },
+    {
+      "t": "CS",
+      "n": "CAPSTONE COPPER CORP",
+      "weight": 0.08,
+      "sector": "Materials",
+      "mv": 515036.8,
+      "shares": 59888
+    },
+    {
+      "t": "CSU",
+      "n": "CONSTELLATION SOFTWARE",
+      "weight": 0.95,
+      "sector": "Information Technology",
+      "mv": 5961200,
+      "shares": 2129
+    },
+    {
+      "t": "CVE",
+      "n": "CENOVUS ENERGY",
+      "weight": 0.84,
+      "sector": "Energy",
+      "mv": 5312643.16,
+      "shares": 139586
+    },
+    {
+      "t": "DFY",
+      "n": "DEFINITY FINANCIAL",
+      "weight": 0.38,
+      "sector": "Financials",
+      "mv": 2391201.81,
+      "shares": 32283
+    },
+    {
+      "t": "DML",
+      "n": "DENISON MINES CORP",
+      "weight": 0.07,
+      "sector": "Energy",
+      "mv": 426571.69,
+      "shares": 153997
+    },
+    {
+      "t": "DOL",
+      "n": "DOLLARAMA",
+      "weight": 0.81,
+      "sector": "Consumer Discretionary",
+      "mv": 5075094.64,
+      "shares": 22792
+    },
+    {
+      "t": "DPM",
+      "n": "DPM METALS",
+      "weight": 0.17,
+      "sector": "Materials",
+      "mv": 1097136.04,
+      "shares": 25652
+    },
+    {
+      "t": "DSG",
+      "n": "DESCARTES SYSTEMS GROUP",
+      "weight": 0.32,
+      "sector": "Information Technology",
+      "mv": 1988903.97,
+      "shares": 15443
+    },
+    {
+      "t": "DSV",
+      "n": "DISCOVERY MINING LTD",
+      "weight": 0.07,
+      "sector": "Materials",
+      "mv": 464269.48,
+      "shares": 51131
+    },
+    {
+      "t": "EDR",
+      "n": "ENDEAVOUR SILVER CORP",
+      "weight": 0.15,
+      "sector": "Materials",
+      "mv": 917603.61,
+      "shares": 80421
+    },
+    {
+      "t": "EFN",
+      "n": "ELEMENT FLEET MANAGEMENT",
+      "weight": 0.68,
+      "sector": "Industrials",
+      "mv": 4262093.19,
+      "shares": 191211
+    },
+    {
+      "t": "EFX",
+      "n": "ENERFLEX",
+      "weight": 0.18,
+      "sector": "Energy",
+      "mv": 1117357.74,
+      "shares": 33921
+    },
+    {
+      "t": "ELD",
+      "n": "ELDORADO GOLD",
+      "weight": 0.24,
+      "sector": "Materials",
+      "mv": 1532290.13,
+      "shares": 39893
+    },
+    {
+      "t": "EMA",
+      "n": "EMERA INC",
+      "weight": 0.77,
+      "sector": "Utilities",
+      "mv": 4856101.06,
+      "shares": 65783
+    },
+    {
+      "t": "ENB",
+      "n": "ENBRIDGE",
+      "weight": 4.01,
+      "sector": "Energy",
+      "mv": 25218287.94,
+      "shares": 354538
+    },
+    {
+      "t": "EQB",
+      "n": "EQB",
+      "weight": 0.05,
+      "sector": "Financials",
+      "mv": 331463.74,
+      "shares": 3149
+    },
+    {
+      "t": "EQX",
+      "n": "EQUINOX GOLD",
+      "weight": 0.17,
+      "sector": "Materials",
+      "mv": 1059805.35,
+      "shares": 83515
+    },
+    {
+      "t": "FCR.UN",
+      "n": "FIRST CAPITAL REALTY REAL ESTATE I",
+      "weight": 0.47,
+      "sector": "Real Estate",
+      "mv": 2955724.22,
+      "shares": 125722
+    },
+    {
+      "t": "FFH",
+      "n": "FAIRFAX FINANCIAL HOLDINGS SUB VOT",
+      "weight": 0.3,
+      "sector": "Financials",
+      "mv": 1872623.2,
+      "shares": 620
+    },
+    {
+      "t": "FM",
+      "n": "FIRST QUANTUM MINERALS",
+      "weight": 0.24,
+      "sector": "Materials",
+      "mv": 1507877.32,
+      "shares": 55868
+    },
+    {
+      "t": "FNV",
+      "n": "FRANCO NEVADA",
+      "weight": 2.35,
+      "sector": "Materials",
+      "mv": 14789974.5,
+      "shares": 40845
+    },
+    {
+      "t": "FRU",
+      "n": "FREEHOLD ROYALTIES",
+      "weight": 0.05,
+      "sector": "Energy",
+      "mv": 312360.16,
+      "shares": 18256
+    },
+    {
+      "t": "FSV",
+      "n": "FIRSTSERVICE SUBORDINATE VOTING",
+      "weight": 0.15,
+      "sector": "Real Estate",
+      "mv": 975184.6,
+      "shares": 4420
+    },
+    {
+      "t": "FTS",
+      "n": "FORTIS",
+      "weight": 0.75,
+      "sector": "Utilities",
+      "mv": 4718153.72,
+      "shares": 55678
+    },
+    {
+      "t": "FTT",
+      "n": "FINNING INTERNATIONAL INC",
+      "weight": 0.19,
+      "sector": "Industrials",
+      "mv": 1174867.2,
+      "shares": 14040
+    },
+    {
+      "t": "GEI",
+      "n": "GIBSON ENERGY",
+      "weight": 0.96,
+      "sector": "Energy",
+      "mv": 6072472.2,
+      "shares": 171830
+    },
+    {
+      "t": "GIB.A",
+      "n": "CGI INC CLASS A",
+      "weight": 0.23,
+      "sector": "Information Technology",
+      "mv": 1479369.92,
+      "shares": 11872
+    },
+    {
+      "t": "GIL",
+      "n": "GILDAN ACTIVEWEAR",
+      "weight": 0.6,
+      "sector": "Consumer Discretionary",
+      "mv": 3766402.35,
+      "shares": 76787
+    },
+    {
+      "t": "GOOS",
+      "n": "CANADA GOOSE HOLDINGS SUB VOTING",
+      "weight": 0.13,
+      "sector": "Consumer Discretionary",
+      "mv": 806360,
+      "shares": 84880
+    },
+    {
+      "t": "HBM",
+      "n": "HUDBAY MINERALS",
+      "weight": 0.55,
+      "sector": "Materials",
+      "mv": 3432310.48,
+      "shares": 131708
+    },
+    {
+      "t": "IAG",
+      "n": "IA FINANCIAL INC",
+      "weight": 0.7,
+      "sector": "Financials",
+      "mv": 4438120.32,
+      "shares": 20544
+    },
+    {
+      "t": "IFC",
+      "n": "INTACT FINANCIAL",
+      "weight": 1.43,
+      "sector": "Financials",
+      "mv": 8984480.45,
+      "shares": 30997
+    },
+    {
+      "t": "IMG",
+      "n": "IAMGOLD CORP",
+      "weight": 0.5,
+      "sector": "Materials",
+      "mv": 3168824.49,
+      "shares": 134901
+    },
+    {
+      "t": "IMO",
+      "n": "IMPERIAL OIL LTD",
+      "weight": 0.08,
+      "sector": "Energy",
+      "mv": 508995.9,
+      "shares": 2961
+    },
+    {
+      "t": "IPCO",
+      "n": "INTERNATIONAL PETROLEUM",
+      "weight": 0.09,
+      "sector": "Energy",
+      "mv": 559019.48,
+      "shares": 15434
+    },
+    {
+      "t": "IVN",
+      "n": "IVANHOE MINES CLASS A",
+      "weight": 0.15,
+      "sector": "Materials",
+      "mv": 951468.75,
+      "shares": 159375
+    },
+    {
+      "t": "K",
+      "n": "KINROSS GOLD",
+      "weight": 0.91,
+      "sector": "Materials",
+      "mv": 5712464.64,
+      "shares": 222448
+    },
+    {
+      "t": "KEY",
+      "n": "KEYERA",
+      "weight": 0.93,
+      "sector": "Energy",
+      "mv": 5826135.92,
+      "shares": 101078
+    },
+    {
+      "t": "KXS",
+      "n": "KINAXIS INC",
+      "weight": 0.56,
+      "sector": "Information Technology",
+      "mv": 3520140.8,
+      "shares": 14080
+    },
+    {
+      "t": "L",
+      "n": "LOBLAW COMPANIES LTD",
+      "weight": 0.09,
+      "sector": "Consumer Staples",
+      "mv": 596480.02,
+      "shares": 8374
+    },
+    {
+      "t": "LAC",
+      "n": "LITHIUM AMERICAS",
+      "weight": 0.04,
+      "sector": "Materials",
+      "mv": 257317.64,
+      "shares": 156901
+    },
+    {
+      "t": "LUG",
+      "n": "LUNDIN GOLD",
+      "weight": 0.17,
+      "sector": "Materials",
+      "mv": 1096171.44,
+      "shares": 11364
+    },
+    {
+      "t": "LUN",
+      "n": "LUNDIN MINING",
+      "weight": 0.35,
+      "sector": "Materials",
+      "mv": 2212354.75,
+      "shares": 86725
+    },
+    {
+      "t": "MDA",
+      "n": "MDA SPACE",
+      "weight": 0.11,
+      "sector": "Industrials",
+      "mv": 668065.5,
+      "shares": 14367
+    },
+    {
+      "t": "MFC",
+      "n": "MANULIFE FINANCIAL",
+      "weight": 2.97,
+      "sector": "Financials",
+      "mv": 18729954.1,
+      "shares": 318266
+    },
+    {
+      "t": "MX",
+      "n": "METHANEX",
+      "weight": 0.06,
+      "sector": "Materials",
+      "mv": 371500.8,
+      "shares": 4224
+    },
+    {
+      "t": "NA",
+      "n": "NATIONAL BANK OF CANADA",
+      "weight": 2.55,
+      "sector": "Financials",
+      "mv": 16075324.18,
+      "shares": 77074
+    },
+    {
+      "t": "NPI",
+      "n": "NORTHLAND POWER INC",
+      "weight": 0.22,
+      "sector": "Utilities",
+      "mv": 1369605.24,
+      "shares": 54156
+    },
+    {
+      "t": "NTR",
+      "n": "NUTRIEN",
+      "weight": 1.15,
+      "sector": "Materials",
+      "mv": 7237543.86,
+      "shares": 75762
+    },
+    {
+      "t": "NXE",
+      "n": "NEXGEN ENERGY",
+      "weight": 0.06,
+      "sector": "Energy",
+      "mv": 404697.3,
+      "shares": 39291
+    },
+    {
+      "t": "OGC",
+      "n": "OCEANAGOLD CORPORATION CORP",
+      "weight": 0.18,
+      "sector": "Materials",
+      "mv": 1105685.7,
+      "shares": 33045
+    },
+    {
+      "t": "OR",
+      "n": "OR ROYALTIES INC",
+      "weight": 0.89,
+      "sector": "Materials",
+      "mv": 5605455.56,
+      "shares": 116756
+    },
+    {
+      "t": "OTEX",
+      "n": "OPEN TEXT",
+      "weight": 0.41,
+      "sector": "Information Technology",
+      "mv": 2551874.5,
+      "shares": 80374
+    },
+    {
+      "t": "PAAS",
+      "n": "PAN AMERICAN SILVER",
+      "weight": 0.36,
+      "sector": "Materials",
+      "mv": 2271212.26,
+      "shares": 49342
+    },
+    {
+      "t": "PMZ.UN",
+      "n": "PRIMARIS REAL ESTATE INVESTMENT UN",
+      "weight": 0.07,
+      "sector": "Real Estate",
+      "mv": 417634.92,
+      "shares": 16813
+    },
+    {
+      "t": "PPL",
+      "n": "PEMBINA PIPELINE",
+      "weight": 0.81,
+      "sector": "Energy",
+      "mv": 5098623.25,
+      "shares": 66955
+    },
+    {
+      "t": "PSK",
+      "n": "PRAIRIESKY ROYALTY",
+      "weight": 1.39,
+      "sector": "Energy",
+      "mv": 8748804.75,
+      "shares": 248475
+    },
+    {
+      "t": "QSR",
+      "n": "RESTAURANTS BRANDS INTERNATIONAL",
+      "weight": 0.39,
+      "sector": "Consumer Discretionary",
+      "mv": 2439480.3,
+      "shares": 21090
+    },
+    {
+      "t": "RBA",
+      "n": "RB GLOBAL",
+      "weight": 0.49,
+      "sector": "Industrials",
+      "mv": 3068863.93,
+      "shares": 23623
+    },
+    {
+      "t": "RBCFT",
+      "n": "CASH COLLATERAL CAD RBCFT",
+      "weight": 0.02,
+      "sector": "Cash and/or Derivatives",
+      "mv": 106000,
+      "shares": 106000
+    },
+    {
+      "t": "RCI.B",
+      "n": "ROGERS COMMUNICATIONS NON-VOTING I",
+      "weight": 0.06,
+      "sector": "Communication",
+      "mv": 352042.77,
+      "shares": 6243
+    },
+    {
+      "t": "REI.UN",
+      "n": "RIOCAN REAL ESTATE INVESTMENT TRUS",
+      "weight": 0.2,
+      "sector": "Real Estate",
+      "mv": 1257909.84,
+      "shares": 56232
+    },
+    {
+      "t": "RY",
+      "n": "ROYAL BANK OF CANADA",
+      "weight": 7.79,
+      "sector": "Financials",
+      "mv": 49053535.44,
+      "shares": 186771
+    },
+    {
+      "t": "SAP",
+      "n": "SAPUTO",
+      "weight": 0.05,
+      "sector": "Consumer Staples",
+      "mv": 295769.88,
+      "shares": 6762
+    },
+    {
+      "t": "SHOP",
+      "n": "SHOPIFY SUBORDINATE VOTING CLASS A",
+      "weight": 6.22,
+      "sector": "Information Technology",
+      "mv": 39153521.12,
+      "shares": 154172
+    },
+    {
+      "t": "SLF",
+      "n": "SUN LIFE FINANCIAL INC",
+      "weight": 2.03,
+      "sector": "Financials",
+      "mv": 12761079.66,
+      "shares": 128394
+    },
+    {
+      "t": "SU",
+      "n": "SUNCOR ENERGY",
+      "weight": 2.22,
+      "sector": "Energy",
+      "mv": 13963551,
+      "shares": 141260
+    },
+    {
+      "t": "SVM",
+      "n": "SILVERCORP METALS INC",
+      "weight": 0.06,
+      "sector": "Materials",
+      "mv": 389009.04,
+      "shares": 41784
+    },
+    {
+      "t": "TA",
+      "n": "TRANSALTA",
+      "weight": 0.12,
+      "sector": "Utilities",
+      "mv": 745846.86,
+      "shares": 33627
+    },
+    {
+      "t": "TD",
+      "n": "TORONTO DOMINION",
+      "weight": 5.78,
+      "sector": "Financials",
+      "mv": 36368212.04,
+      "shares": 230266
+    },
+    {
+      "t": "TECK.B",
+      "n": "TECK RESOURCES SUBORDINATE VOTING",
+      "weight": 0.79,
+      "sector": "Materials",
+      "mv": 4974315.84,
+      "shares": 71388
+    },
+    {
+      "t": "TFPM",
+      "n": "TRIPLE FLAG PRECIOUS METALS",
+      "weight": 0.39,
+      "sector": "Materials",
+      "mv": 2470110.12,
+      "shares": 57258
+    },
+    {
+      "t": "TIH",
+      "n": "TOROMONT INDUSTRIES",
+      "weight": 0.19,
+      "sector": "Industrials",
+      "mv": 1191318.48,
+      "shares": 6282
+    },
+    {
+      "t": "TRI",
+      "n": "THOMSON REUTERS CORP",
+      "weight": 0.36,
+      "sector": "Industrials",
+      "mv": 2273771.54,
+      "shares": 15406
+    },
+    {
+      "t": "TRP",
+      "n": "TC ENERGY",
+      "weight": 1.67,
+      "sector": "Energy",
+      "mv": 10524835.8,
+      "shares": 106290
+    },
+    {
+      "t": "TXR",
+      "n": "TOREX RESOURCES",
+      "weight": 0.06,
+      "sector": "Materials",
+      "mv": 401192.96,
+      "shares": 6176
+    },
+    {
+      "t": "USD",
+      "n": "USD CASH",
+      "weight": 0.03,
+      "sector": "Cash and/or Derivatives",
+      "mv": 211602.15,
+      "shares": 146977
+    },
+    {
+      "t": "VET",
+      "n": "VERMILION ENERGY",
+      "weight": 0.35,
+      "sector": "Energy",
+      "mv": 2192429.54,
+      "shares": 147539
+    },
+    {
+      "t": "VLE",
+      "n": "VALEURA ENERGY",
+      "weight": 0.14,
+      "sector": "Energy",
+      "mv": 893079.36,
+      "shares": 67048
+    },
+    {
+      "t": "WDO",
+      "n": "WESDOME GOLD MINES LTD",
+      "weight": 0.13,
+      "sector": "Materials",
+      "mv": 814805.12,
+      "shares": 34409
+    },
+    {
+      "t": "WFG",
+      "n": "WEST FRASER TIMBER",
+      "weight": 0.35,
+      "sector": "Materials",
+      "mv": 2205487.5,
+      "shares": 25750
+    },
+    {
+      "t": "WN",
+      "n": "GEORGE WESTON",
+      "weight": 0.77,
+      "sector": "Consumer Staples",
+      "mv": 4821982.2,
+      "shares": 40572
+    },
+    {
+      "t": "WPM",
+      "n": "WHEATON PRECIOUS METALS",
+      "weight": 2.92,
+      "sector": "Materials",
+      "mv": 18386307.68,
+      "shares": 95992
+    },
+    {
+      "t": "WSP",
+      "n": "WSP GLOBAL",
+      "weight": 0.66,
+      "sector": "Industrials",
+      "mv": 4144595.96,
+      "shares": 19948
+    },
+    {
+      "t": "X",
+      "n": "TMX GROUP LTD",
+      "weight": 0.75,
+      "sector": "Financials",
+      "mv": 4692105.32,
+      "shares": 71428
+    }
+  ]
+}

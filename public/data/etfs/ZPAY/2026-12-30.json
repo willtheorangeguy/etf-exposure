@@ -1,0 +1,406 @@
+{
+  "id": 11,
+  "as_of_date": "2026-12-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZPAY_20261230.xlsx",
+  "created_at": "2026-12-31T21:20:56.196Z",
+  "partial": false,
+  "content_hash": "6d99268ec68f975099bddc7773ebce4de03c8088c0a6eb517b71e4ed942861b7",
+  "holdings": [
+    {
+      "t": "AAPL",
+      "n": "Apple Inc.",
+      "weight": 2.3093072078376484,
+      "isin": "US0378331005",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 13979909.61,
+      "shares": 28500
+    },
+    {
+      "t": "ACN",
+      "n": "Accenture plc",
+      "weight": 0.8597420773767869,
+      "isin": "IE00B4BNMY34",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 5204901,
+      "shares": 15600
+    },
+    {
+      "t": "ADP",
+      "n": "Automatic Data Processing, Inc.",
+      "weight": 1.2096371088673397,
+      "isin": "US0530151036",
+      "sector": "INDUSTRIALS",
+      "mv": 7309736.39,
+      "shares": 15758
+    },
+    {
+      "t": "ALPHABET INC PUT OPTIONS",
+      "n": "ALPHABET INC PUT OPTIONS",
+      "weight": -0.00999700089973008,
+      "sector": "-"
+    },
+    {
+      "t": "APH",
+      "n": "Amphenol Corporation",
+      "weight": 0.3099070278916325,
+      "isin": "US0320951017",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 1862149.82,
+      "shares": 16600
+    },
+    {
+      "t": "APPLE INC PUT OPTIONS",
+      "n": "APPLE INC PUT OPTIONS",
+      "weight": -0.00999700089973008,
+      "sector": "-"
+    },
+    {
+      "t": "AUTOMATIC DATA PROCESSING INC CALL OPTIONS",
+      "n": "AUTOMATIC DATA PROCESSING INC CALL OPTIONS",
+      "weight": -0.00999700089973008,
+      "sector": "-"
+    },
+    {
+      "t": "BLK",
+      "n": "BlackRock, Inc.",
+      "weight": 0.5598320503848845,
+      "isin": "US09290D1019",
+      "sector": "FINANCIALS",
+      "mv": 3399343.57,
+      "shares": 2100
+    },
+    {
+      "t": "BROADCOM INC PUT OPTIONS",
+      "n": "BROADCOM INC PUT OPTIONS",
+      "weight": -0.029991002699190236,
+      "sector": "-"
+    },
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": 62.451264620613806,
+      "sector": "-",
+      "mv": 377723528.72,
+      "shares": 1
+    },
+    {
+      "t": "CATERPILLAR INC PUT OPTIONS",
+      "n": "CATERPILLAR INC PUT OPTIONS",
+      "weight": -0.029991002699190236,
+      "sector": "-"
+    },
+    {
+      "t": "CISCO SYSTEMS INC PUT OPTIONS",
+      "n": "CISCO SYSTEMS INC PUT OPTIONS",
+      "weight": -0.00999700089973008,
+      "sector": "-"
+    },
+    {
+      "t": "CSCO",
+      "n": "Cisco Systems, Inc.",
+      "weight": 0.5898230530840747,
+      "isin": "US17275R1023",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 3587634.74,
+      "shares": 18100
+    },
+    {
+      "t": "ELI LILLY & CO PUT OPTIONS",
+      "n": "ELI LILLY & CO PUT OPTIONS",
+      "weight": -0.00999700089973008,
+      "sector": "-"
+    },
+    {
+      "t": "FTNT",
+      "n": "Fortinet, Inc.",
+      "weight": 0.5398380485854244,
+      "isin": "US34959E1091",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 3285388.34,
+      "shares": 10600
+    },
+    {
+      "t": "GILEAD SCIENCES INC PUT OPTIONS",
+      "n": "GILEAD SCIENCES INC PUT OPTIONS",
+      "weight": -0.00999700089973008,
+      "sector": "-"
+    },
+    {
+      "t": "GOOGL",
+      "n": "Alphabet Inc.",
+      "weight": 3.2590222933120057,
+      "isin": "US02079K3059",
+      "sector": "COMMUNICATION SERVICES",
+      "mv": 19695980.22,
+      "shares": 48400
+    },
+    {
+      "t": "INTU",
+      "n": "Intuit Inc.",
+      "weight": 0.5498350494851544,
+      "isin": "US4612021034",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 3341351.67,
+      "shares": 8400
+    },
+    {
+      "t": "JNJ",
+      "n": "Johnson & Johnson",
+      "weight": 0.7997600719784064,
+      "isin": "US4781601046",
+      "sector": "HEALTH CARE",
+      "mv": 4837838.25,
+      "shares": 13000
+    },
+    {
+      "t": "JOHNSON & JOHNSON PUT OPTIONS",
+      "n": "JOHNSON & JOHNSON PUT OPTIONS",
+      "weight": -0.00999700089973008,
+      "sector": "-"
+    },
+    {
+      "t": "KO",
+      "n": "The Coca-Cola Company",
+      "weight": 0.3498950314905528,
+      "isin": "US1912161007",
+      "sector": "CONSUMER STAPLES",
+      "mv": 2091041.38,
+      "shares": 15400
+    },
+    {
+      "t": "LAM RESEARCH CORP PUT OPTIONS",
+      "n": "LAM RESEARCH CORP PUT OPTIONS",
+      "weight": -0.07997600719784063,
+      "sector": "-"
+    },
+    {
+      "t": "LIN",
+      "n": "Linde plc",
+      "weight": 0.8497450764770568,
+      "isin": "IE000S9YS762",
+      "sector": "MATERIALS",
+      "mv": 5149646.81,
+      "shares": 7050
+    },
+    {
+      "t": "LLY",
+      "n": "Eli Lilly and Company",
+      "weight": 2.1993401979406175,
+      "isin": "US5324571083",
+      "sector": "HEALTH CARE",
+      "mv": 13332662.32,
+      "shares": 6900
+    },
+    {
+      "t": "LRCX",
+      "n": "Lam Research Corporation",
+      "weight": 0.7297810656802958,
+      "isin": "US5128073062",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 4389043.77,
+      "shares": 17300
+    },
+    {
+      "t": "MA",
+      "n": "Mastercard Incorporated",
+      "weight": 1.26961911426572,
+      "isin": "US57636Q1040",
+      "sector": "FINANCIALS",
+      "mv": 7662251.99,
+      "shares": 7850
+    },
+    {
+      "t": "MASTERCARD INC PUT OPTIONS",
+      "n": "MASTERCARD INC PUT OPTIONS",
+      "weight": -0.00999700089973008,
+      "sector": "-"
+    },
+    {
+      "t": "META",
+      "n": "Meta Platforms, Inc.",
+      "weight": 4.1287613715885225,
+      "isin": "US30303M1027",
+      "sector": "COMMUNICATION SERVICES",
+      "mv": 24968177.17,
+      "shares": 24540
+    },
+    {
+      "t": "META PLATFORMS INC PUT OPTIONS",
+      "n": "META PLATFORMS INC PUT OPTIONS",
+      "weight": -0.01999400179946016,
+      "sector": "-"
+    },
+    {
+      "t": "MICROSOFT CORP PUT OPTIONS",
+      "n": "MICROSOFT CORP PUT OPTIONS",
+      "weight": -0.00999700089973008,
+      "sector": "-"
+    },
+    {
+      "t": "MSFT",
+      "n": "Microsoft Corporation",
+      "weight": 3.478956313106068,
+      "isin": "US5949181045",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 21071476.49,
+      "shares": 31600
+    },
+    {
+      "t": "NETFLIX INC PUT OPTIONS",
+      "n": "NETFLIX INC PUT OPTIONS",
+      "weight": -0.01999400179946016,
+      "sector": "-"
+    },
+    {
+      "t": "NVDA",
+      "n": "NVIDIA Corporation",
+      "weight": 2.5992202339298207,
+      "isin": "US67066G1040",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 15696123.1,
+      "shares": 79600
+    },
+    {
+      "t": "NVIDIA CORP PUT OPTIONS",
+      "n": "NVIDIA CORP PUT OPTIONS",
+      "weight": -0.01999400179946016,
+      "sector": "-"
+    },
+    {
+      "t": "PALANTIR TECHNOLOGIES INC PUT OPTIONS",
+      "n": "PALANTIR TECHNOLOGIES INC PUT OPTIONS",
+      "weight": -0.029991002699190236,
+      "sector": "-"
+    },
+    {
+      "t": "PARKER-HANNIFIN CORP PUT OPTIONS",
+      "n": "PARKER-HANNIFIN CORP PUT OPTIONS",
+      "weight": -0.00999700089973008,
+      "sector": "-"
+    },
+    {
+      "t": "PEP",
+      "n": "PepsiCo, Inc.",
+      "weight": 0.9297210836748975,
+      "isin": "US7134481081",
+      "sector": "CONSUMER STAPLES",
+      "mv": 5646536.31,
+      "shares": 28200
+    },
+    {
+      "t": "PG",
+      "n": "The Procter & Gamble Company",
+      "weight": 0.6697990602819154,
+      "isin": "US7427181091",
+      "sector": "CONSUMER STAPLES",
+      "mv": 4038375.56,
+      "shares": 16100
+    },
+    {
+      "t": "QUALCOMM INC PUT OPTIONS",
+      "n": "QUALCOMM INC PUT OPTIONS",
+      "weight": -0.01999400179946016,
+      "sector": "-"
+    },
+    {
+      "t": "TEXAS INSTRUMENTS INC PUT OPTIONS",
+      "n": "TEXAS INSTRUMENTS INC PUT OPTIONS",
+      "weight": -0.00999700089973008,
+      "sector": "-"
+    },
+    {
+      "t": "TJX",
+      "n": "The TJX Companies, Inc.",
+      "weight": 1.3395981205638308,
+      "isin": "US8725401090",
+      "sector": "CONSUMER DISCRETIONARY",
+      "mv": 8074485.92,
+      "shares": 40000
+    },
+    {
+      "t": "TXN",
+      "n": "Texas Instruments Incorporated",
+      "weight": 0.5898230530840747,
+      "isin": "US8825081040",
+      "sector": "INFORMATION TECHNOLOGY",
+      "mv": 3562111.61,
+      "shares": 8600
+    },
+    {
+      "t": "UNP",
+      "n": "Union Pacific Corporation",
+      "weight": 1.1996401079676096,
+      "isin": "US9078181081",
+      "sector": "INDUSTRIALS",
+      "mv": 7267980.92,
+      "shares": 17300
+    },
+    {
+      "t": "US46120E6023",
+      "n": "Intuitive Surgical, Inc.",
+      "weight": 0.9097270818754373,
+      "isin": "US46120E6023",
+      "sector": "HEALTH CARE",
+      "mv": 5518513.78,
+      "shares": 8900
+    },
+    {
+      "t": "US64110L1061",
+      "n": "Netflix, Inc.",
+      "weight": 0.5898230530840747,
+      "isin": "US64110L1061",
+      "sector": "COMMUNICATION SERVICES",
+      "mv": 3576331.84,
+      "shares": 39800
+    },
+    {
+      "t": "US912797XL68",
+      "n": "Treasury Bill 0.01 % 12/23/2027",
+      "weight": 2.279316205138458,
+      "isin": "US912797XL68",
+      "sector": "-",
+      "mv": 13782226.53,
+      "shares": 10000000
+    },
+    {
+      "t": "V",
+      "n": "Visa Inc.",
+      "weight": 1.5295411376587023,
+      "isin": "US92826C8394",
+      "sector": "FINANCIALS",
+      "mv": 9270127.07,
+      "shares": 14500
+    },
+    {
+      "t": "VERTEX PHARMACEUTICALS INC PUT OPTIONS",
+      "n": "VERTEX PHARMACEUTICALS INC PUT OPTIONS",
+      "weight": -0.00999700089973008,
+      "sector": "-"
+    },
+    {
+      "t": "VISA INC PUT OPTIONS",
+      "n": "VISA INC PUT OPTIONS",
+      "weight": -0.01999400179946016,
+      "sector": "-"
+    },
+    {
+      "t": "VRTX",
+      "n": "Vertex Pharmaceuticals Incorporated",
+      "weight": 0.27991602519244224,
+      "isin": "US92532F1003",
+      "sector": "HEALTH CARE",
+      "mv": 1668111.26,
+      "shares": 2250
+    },
+    {
+      "t": "WMT",
+      "n": "Walmart Inc.",
+      "weight": 1.0296910926721983,
+      "isin": "US9311421039",
+      "sector": "CONSUMER STAPLES",
+      "mv": 6244193.13,
+      "shares": 35100
+    }
+  ]
+}

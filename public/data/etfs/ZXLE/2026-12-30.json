@@ -1,0 +1,28 @@
+{
+  "id": 11,
+  "as_of_date": "2026-12-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZXLE_20261230.xlsx",
+  "created_at": "2026-12-31T21:20:56.196Z",
+  "partial": false,
+  "content_hash": "2f79bc75b6aa3e0e430d8482b5e0abe256bf7539f898b68501889d6766537aff",
+  "holdings": [
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -3.53,
+      "sector": "-",
+      "mv": -438891.54,
+      "shares": 1
+    },
+    {
+      "t": "US81369Y5069",
+      "n": "STATE STREET ENERGY SELECT SECTOR SPDR ETF",
+      "weight": 103.53,
+      "isin": "US81369Y5069",
+      "sector": "-",
+      "mv": 12864816.03,
+      "shares": 142278
+    }
+  ]
+}

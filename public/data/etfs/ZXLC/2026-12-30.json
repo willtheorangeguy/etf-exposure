@@ -1,0 +1,28 @@
+{
+  "id": 11,
+  "as_of_date": "2026-12-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZXLC_20261230.xlsx",
+  "created_at": "2026-12-31T21:20:56.196Z",
+  "partial": false,
+  "content_hash": "9e0d53660d9b0bf13dc400a4cd5ca6a84baf0d53d788db9e5a0ca18534fc210a",
+  "holdings": [
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -1.71,
+      "sector": "-",
+      "mv": -194345.9,
+      "shares": 1
+    },
+    {
+      "t": "US81369Y8527",
+      "n": "STATE STREET COMMUNICATION SERVICES SELECT SECTOR SPDR ETF",
+      "weight": 101.71,
+      "isin": "US81369Y8527",
+      "sector": "COMMUNICATION SERVICES",
+      "mv": 11591960.91,
+      "shares": 70169
+    }
+  ]
+}

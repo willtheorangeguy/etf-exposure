@@ -1,0 +1,28 @@
+{
+  "id": 11,
+  "as_of_date": "2026-12-30",
+  "source": "url",
+  "source_url": "https://df.bmogam.com/assets/static/reports/etf-funds-holdings/Holdings_Extract_en_US_ZXLI_20261230.xlsx",
+  "created_at": "2026-12-31T21:20:56.196Z",
+  "partial": false,
+  "content_hash": "011f59e0c8b4b683b81d796bc28a215db6e5e0c4cbcbb2e9c315a4f70dc70785",
+  "holdings": [
+    {
+      "t": "CASH.CAD",
+      "n": "Cash",
+      "weight": -1.24,
+      "sector": "-",
+      "mv": -434584.01,
+      "shares": 1
+    },
+    {
+      "t": "US81369Y7040",
+      "n": "STATE STREET INDUSTRIAL SELECT SECTOR SPDR ETF",
+      "weight": 101.24,
+      "isin": "US81369Y7040",
+      "sector": "-",
+      "mv": 35431714.07,
+      "shares": 146272
+    }
+  ]
+}
