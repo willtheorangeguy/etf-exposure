@@ -1,0 +1,32 @@
+{
+  "id": 13,
+  "as_of_date": "2027-01-01",
+  "source": "url",
+  "source_url": "https://www.td.com/ca/en/asset-management/funds/solutions/etfs/fundcard?fundId=6903",
+  "created_at": "2027-01-01T12:46:13.986Z",
+  "partial": false,
+  "content_hash": "2b0e026638a1bfbc1d43f5ff68aad862b71683dea16a89714852e9dbddc22537",
+  "holdings": [
+    {
+      "t": "CAD CURRENCY",
+      "n": "CAD Currency",
+      "weight": -1.65
+    },
+    {
+      "t": "CASH",
+      "n": "CASH",
+      "weight": 1.16
+    },
+    {
+      "t": "TD U.S. EQUITY INDEX ETF (TPU)",
+      "n": "TD U.S. Equity Index ETF (TPU)",
+      "weight": 100.38
+    },
+    {
+      "t": "USD CURRENCY",
+      "n": "USD Currency",
+      "weight": 0.11
+    }
+  ],
+  "date_basis": "retrieved"
+}

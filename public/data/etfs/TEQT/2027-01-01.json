@@ -1,0 +1,32 @@
+{
+  "id": 13,
+  "as_of_date": "2027-01-01",
+  "source": "url",
+  "source_url": "https://www.td.com/ca/en/asset-management/funds/solutions/etfs/fundcard?fundId=7418",
+  "created_at": "2027-01-01T12:46:13.986Z",
+  "partial": false,
+  "content_hash": "e2211fd875c48520c4f4fd1b925076907ad8fe8b90405224aa126faeb3f69a9a",
+  "holdings": [
+    {
+      "t": "CASH",
+      "n": "CASH",
+      "weight": 0.11
+    },
+    {
+      "t": "TD CANADIAN EQUITY INDEX ETF (TTP)",
+      "n": "TD Canadian Equity Index ETF (TTP)",
+      "weight": 24.77
+    },
+    {
+      "t": "TD INTERNATIONAL EQUITY INDEX ETF (TPE)",
+      "n": "TD International Equity Index ETF (TPE)",
+      "weight": 19.84
+    },
+    {
+      "t": "TD U.S. EQUITY INDEX ETF (TPU)",
+      "n": "TD U.S. Equity Index ETF (TPU)",
+      "weight": 55.28
+    }
+  ],
+  "date_basis": "retrieved"
+}
